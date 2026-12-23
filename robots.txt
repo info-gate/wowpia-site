@@ -1,6 +1,3 @@
-User-agent: *
-Allow: /
-
 # 크롤러 안내 — 모든 봇 환영 (Google, Bing, Naver, Daum 등)
 # 사이트맵 (다국어 ko/en/ja 통합)
 Sitemap: https://wowpia.kr/sitemap.xml
@@ -28,8 +25,9 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# 차단 디렉토리 (있는 경우만)
+# 모든 봇 — 짧은 앱 이동 주소(/m/ 등)만 제외
 User-agent: *
+Allow: /
 Disallow: /admin/
 Disallow: /api/
 Disallow: /m/

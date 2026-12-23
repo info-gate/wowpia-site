@@ -230,6 +230,12 @@
       letter-spacing: -1px;
     }
     .section-head h2 em { font-style: italic; color: var(--accent); font-weight: 500; }
+    .guide-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+    .guide-list li { border: 1px solid var(--rule, #E5E2D8); border-radius: 12px; padding: 18px 20px; background: #fff; }
+    .guide-list a { color: inherit; text-decoration: none; font-weight: 600; line-height: 1.5; display: block; }
+    .guide-list a:hover { color: var(--accent); }
+    .guide-list p { margin: 8px 0 0; font-size: 14px; color: var(--ink-mute); line-height: 1.6; }
+    .guide-list time { font-size: 12px; color: var(--ink-mute); }
     .section-head .cat-desc { color: var(--ink-mute); font-size: 14px; max-width: 420px; }
 
     /* Category strip */
@@ -424,7 +430,7 @@
         <a href="#mobile" class="hide-mobile">앱</a>
         <a href="#saas" class="hide-mobile">웹 서비스</a>
         <a href="/blog/" class="hide-mobile">블로그</a>
-        <a href="/ads/" class="hide-mobile">광고 문의</a>
+        <a href="/infogate/" class="hide-mobile">회사 소개</a>
       </div>
     </div>
   </nav>
@@ -457,7 +463,8 @@
       <div class="cat-nav">
         <a href="#mobile">📱 모바일 앱 7</a>
         <a href="#saas">🌐 웹 서비스 4</a>
-        <a href="/blog/">📖 블로그</a>
+        <a href="#guides">📖 보드게임 가이드</a>
+        <a href="/blog/">블로그</a>
         <a href="/infogate/#track-record">🏢 회사 실적</a>
       </div>
 
@@ -565,6 +572,29 @@
     </div>
   </section>
 
+  <!-- 보드게임 가이드 최신 글 (build-blog.mjs 가 GUIDES 표시 사이를 채움) -->
+  <section class="section" id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>Board game <em>guides.</em></h2>
+        </div>
+        <p class="cat-desc">오목·장기·바둑·체스를 처음 배우는 분을 위한 규칙과 기초 안내. wowpia가 직접 정리해 블로그에 올리고 있어요.</p>
+      </div>
+      <!-- GUIDES:START -->
+      <ul class="guide-list">
+        <li><time>2026-12-23</time><a href="/blog/ai-대국-복기/">AI와 대국하며 실력 늘리는 법 — 복기 습관 만들기</a><p>AI와 여러 판을 둬도 실력이 제자리라면 복기 습관을 점검해 보세요. 진 판을 다시 보는 순서, 실수 노트 쓰는 법, 난이도를 단계적으로 올리는 방법을 정리했어요.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/바둑-기본-규칙/">바둑 규칙 처음부터 — 활로, 따내기, 착수금지, 패 정리</a><p>바둑을 처음 배우는 분을 위해 활로와 따내기, 착수금지, 패까지 기본 규칙을 순서대로 정리했어요. 그림으로 모양을 보며 실제 대국에서 헷갈리는 부분을 짚어 봅니다.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/바둑-사활-기초/">바둑 사활 기초 — 두 눈이 있어야 사는 이유와 기본 모양</a><p>바둑에서 돌이 사는 조건인 두 눈을 그림과 함께 설명해요. 가짜 눈을 구별하는 법, 일자 3집과 굽은 4집 같은 기본 모양의 급소, 초보가 자주 하는 실수까지 정리했어요.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/바둑-집-계산/">바둑 집 계산하는 법 — 한국식 계가 순서와 덤 6.5집</a><p>대국이 끝난 뒤 집을 어떻게 세는지 막막한 초보를 위해 한국식 계가 순서를 정리했어요. 집과 사석, 덤 6.5집의 의미, 중국식 계산과의 차이까지 예시로 설명합니다.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/바둑-초보-원칙/">바둑 초보가 정석보다 먼저 알아야 할 원칙 6가지</a><p>정석을 외우기 전에 알아 두면 대국이 훨씬 편해지는 바둑 기본 원칙 6가지를 정리했어요. 귀부터 두는 이유, 단수 확인, 연결과 끊음, 약한 돌 돌보기를 예시와 함께 설명합니다.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/보드게임-비교/">오목·장기·바둑·체스 비교, 나에게 맞는 보드게임 고르는 법</a><p>오목, 장기, 바둑, 체스를 판 크기, 한 판에 걸리는 시간, 배우는 데 드는 노력, 각 게임의 매력으로 나눠 비교했어요. 처음 시작할 게임을 고를 때 참고해 보세요.</p></li>
+      </ul>
+      <!-- GUIDES:END -->
+      <p style="margin-top:28px"><a class="btn ghost" href="/blog/">블로그 전체 보기 →</a></p>
+    </div>
+  </section>
+
   <footer>
     <div class="wrap">
       <div class="brand-block">
@@ -590,9 +620,8 @@
         </ul>
       </div>
       <div>
-        <h5>광고·법적</h5>
+        <h5>정책·문의</h5>
         <ul>
-          <li><a href="/ads/">배너 광고 신청</a></li>
           <li><a href="/privacy/">개인정보처리방침</a></li>
           <li><a href="mailto:wowpia0127@gmail.com">문의 이메일</a></li>
         </ul>

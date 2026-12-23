@@ -204,7 +204,7 @@ function navHtml(activePage = 'blog', lang = 'ko') {
 function footerHtml() {
   return `<footer class="footer">
     <div>© ${new Date().getFullYear()} Info-Gate Inc. — wowpia</div>
-    <div><a href="https://wowpia.kr">wowpia.kr</a></div>
+    <div><a href="/infogate/">회사 소개</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/inquiry/">문의</a> · <a href="https://wowpia.kr">wowpia.kr</a></div>
   </footer>`;
 }
 
@@ -472,6 +472,16 @@ function main() {
     writeFileSync(resolve(dir, 'rss.xml'), renderRSS(listed, lang));
     console.log(`  ✓ /blog/${lang === 'ko' ? '' : lang + '/'} + rss.xml`);
   }
+
+  // 첫 화면 '보드게임 가이드' 칸: 보드게임 태그가 붙은 최신 한국어 글 6개
+  const GAME_TAGS = ['오목', '장기', '바둑', '체스', '보드게임', '렌주'];
+  const guides = listed.filter(p => p.lang === 'ko' && p.tags.some(t => GAME_TAGS.includes(t))).slice(0, 6);
+  const homePath = resolve(ROOT, 'index.html');
+  const home = readFileSync(homePath, 'utf-8');
+  const guideHtml = `<ul class="guide-list">\n${guides.map(p => `        <li><time>${p.date.toISOString().slice(0, 10)}</time><a href="${p.urlPath}">${escape(p.title)}</a><p>${escape(p.description)}</p></li>`).join('\n')}\n      </ul>`;
+  const nextHome = home.replace(/<!-- GUIDES:START -->[\s\S]*?<!-- GUIDES:END -->/, `<!-- GUIDES:START -->\n      ${guideHtml}\n      <!-- GUIDES:END -->`);
+  if (nextHome !== home) writeFileSync(homePath, nextHome);
+  console.log(`  ✓ / 보드게임 가이드 ${guides.length}개`);
 
   // 통합 sitemap (모든 언어)
   writeFileSync(resolve(ROOT, 'sitemap.xml'), renderSitemap(listed));

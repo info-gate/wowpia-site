@@ -23,7 +23,7 @@ jobs:
       - run: npm run build:blog
       - name: Commit if changed
         run: |
-          git add -A blog sitemap.xml
+          git add -A blog sitemap.xml index.html
           if git diff --cached --quiet; then
             echo "no new posts today"
             exit 0
