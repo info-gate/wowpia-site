@@ -3,6 +3,7 @@ title: "Korean HWP File Reader: 3 Methods That Actually Work"
 date: 2026-05-25
 description: "Can't open a Korean HWP file on your phone? Find the right HWP file reader app for Android and iPhone — free, fast, and no desktop required."
 tags: ["HWPFileReader", "KoreanDocuments", "OpenDocs", "HWPViewer", "MobileDocumentApp", "HangulWordProcessor", "OpenHWPFile"]
+noindex: true
 lang: en
 slug: korean-hwp-file-reader-3-methods
 translationKey: korean-hwp-file-reader

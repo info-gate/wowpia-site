@@ -3,6 +3,7 @@ title: "wowpia ブログ オープン — 毎日何かを作る人々へ"
 date: 2026-04-28
 description: "wowpia が作るアプリとツール、そしてその裏側のストーリー。"
 tags: [wowpia, hello-world, indiehacker]
+noindex: true
 lang: ja
 slug: hello-world-ja
 translationKey: hello-world

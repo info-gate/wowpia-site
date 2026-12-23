@@ -3,6 +3,7 @@ title: "How to Open HWP Files on Any Device: 3 Easy Ways"
 date: 2026-08-09
 description: "Got an HWP file you can't open? Learn how to open HWP files on iPhone, Android, and PC — no Hangul subscription required."
 tags: ["HWPFile", "OpenDocs", "HWPViewer", "HangulDocument", "DocumentViewer", "MobileOffice", "HWP"]
+noindex: true
 lang: en
 slug: how-to-open-hwp-files-on
 translationKey: hwp-file-how-to-open

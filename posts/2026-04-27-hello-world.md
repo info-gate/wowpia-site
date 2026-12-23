@@ -3,6 +3,7 @@ title: "wowpia 블로그 오픈 — 매일 무언가를 만드는 사람들에�
 date: 2026-04-27
 description: "wowpia가 만드는 앱과 도구, 그리고 그 뒤의 이야기."
 tags: [wowpia, hello-world, indiehacker]
+noindex: true
 lang: ko
 ---
 

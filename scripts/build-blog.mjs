@@ -66,6 +66,8 @@ function loadPosts() {
       // 같은 translationKey 다른 언어 = 번역 버전 (hreflang 자동 연결)
       translationKey: data.translationKey || slug,
       cover: data.cover || null,
+      // noindex: true = 검색·목록·sitemap·rss 에서 뺌 (URL 은 유지 · 2026-12-23 AdSense '가치 없는 콘텐츠' 대응: 비슷한 글 정리)
+      noindex: data.noindex === true,
       content,
     };
   });
@@ -233,7 +235,7 @@ function renderPost(post, allPosts) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escape(post.title)} — wowpia</title>
+  <title>${escape(post.title)} — wowpia</title>${post.noindex ? '\n  <meta name="robots" content="noindex, follow">' : ''}
   <meta name="description" content="${escape(post.description)}">
   <link rel="canonical" href="${url}">
   ${hreflangTags}
@@ -440,27 +442,29 @@ function main() {
 
   const posts = loadPosts();
   console.log(`▶ ${posts.length} posts loaded`);
+  const listed = posts.filter(p => !p.noindex);
 
   // 개별 post HTML — lang 별 디렉토리
   for (const post of posts) {
     const relPath = post.urlPath.replace(/^\//, '').replace(/\/$/, '');
     const dir = resolve(OUT_DIR, ...relPath.split('/').slice(1)); // blog/{slug} or blog/en/{slug}
     if (!existsSync(dir)) mkdirSync(dir, { recursive: true });
-    writeFileSync(resolve(dir, 'index.html'), renderPost(post, posts));
+    writeFileSync(resolve(dir, 'index.html'), renderPost(post, listed));
     console.log(`  ✓ ${post.urlPath} [${post.lang}]`);
   }
 
+  // 목록·sitemap·rss·번역 링크에는 noindex 글을 넣지 않는다 (listed)
   // 언어별 블로그 인덱스
   for (const lang of ['ko', 'en', 'ja']) {
     const dir = lang === 'ko' ? OUT_DIR : resolve(OUT_DIR, lang);
     if (!existsSync(dir)) mkdirSync(dir, { recursive: true });
-    writeFileSync(resolve(dir, 'index.html'), renderIndex(posts, lang));
-    writeFileSync(resolve(dir, 'rss.xml'), renderRSS(posts, lang));
+    writeFileSync(resolve(dir, 'index.html'), renderIndex(listed, lang));
+    writeFileSync(resolve(dir, 'rss.xml'), renderRSS(listed, lang));
     console.log(`  ✓ /blog/${lang === 'ko' ? '' : lang + '/'} + rss.xml`);
   }
 
   // 통합 sitemap (모든 언어)
-  writeFileSync(resolve(ROOT, 'sitemap.xml'), renderSitemap(posts));
+  writeFileSync(resolve(ROOT, 'sitemap.xml'), renderSitemap(listed));
   console.log(`  ✓ /sitemap.xml (all langs)`);
 
   // 언어별 통계
