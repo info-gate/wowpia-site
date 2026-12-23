@@ -71,7 +71,13 @@ function loadPosts() {
       content,
     };
   });
-  return posts.sort((a, b) => b.date - a.date);
+  // 예약 글: date 가 오늘(KST)보다 뒤면 아직 올리지 않는다.
+  // 매일 아침 GitHub Actions(.github/workflows/blog-scheduled.yml)가 다시 빌드해 그날 글을 올린다.
+  const todayKst = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  const due = posts.filter(p => p.date.toISOString().slice(0, 10) <= todayKst);
+  const waiting = posts.length - due.length;
+  if (waiting > 0) console.log(`⏳ ${waiting} scheduled post(s) waiting`);
+  return due.sort((a, b) => b.date - a.date);
 }
 
 const SHARED_HEAD = `
@@ -399,7 +405,7 @@ function renderRSS(posts, lang = 'ko') {
     <link>${indexUrl}</link>
     <description>${descByLang[lang]}</description>
     <language>${langCode[lang]}</language>
-    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+    <lastBuildDate>${(langPosts[0]?.date ?? new Date(0)).toUTCString()}</lastBuildDate>
 ${items}
   </channel>
 </rss>`;
