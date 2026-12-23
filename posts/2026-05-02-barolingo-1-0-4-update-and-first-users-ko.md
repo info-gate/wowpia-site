@@ -1,6 +1,7 @@
 ---
 title: "바로링고 1.0.4 업데이트 — 첫 학습자분들께 감사드립니다"
 slug: "barolingo-1-0-4-update-first-users"
+noindex: true
 lang: ko
 date: 2026-05-02
 description: "Barolingo 첫 실사용자 환영 + 1.0.4 업데이트 (온보딩 fix · 청크 4-layer LLM 해석 · 10개 언어 자동 지원)"

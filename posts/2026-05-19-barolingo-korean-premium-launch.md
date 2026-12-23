@@ -3,6 +3,7 @@ title: "Barolingo Korean Premium 출시 — K-pop·K-drama 로 한국어 배우�
 date: 2026-05-19
 description: "광고 없이 K-pop 가사와 K-drama 명장면으로 한국어 배우는 Premium 구독 출시. 친구·K-챌린지 무제한 + 독점 K-콘텐츠 시리즈."
 tags: [barolingo, korean, kpop, kdrama, premium, launch]
+noindex: true
 lang: ko
 ---
 

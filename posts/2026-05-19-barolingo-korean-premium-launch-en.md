@@ -3,6 +3,7 @@ title: "Barolingo Korean Premium launches — Learn Korean with K-pop and K-dram
 date: 2026-05-19
 description: "Premium subscription is now live. Ad-free, unlimited friends, unlimited K-Challenge, and exclusive K-pop & K-drama content series for global K-fans learning Korean."
 tags: [barolingo, korean, kpop, kdrama, premium, launch]
+noindex: true
 lang: en
 ---
 

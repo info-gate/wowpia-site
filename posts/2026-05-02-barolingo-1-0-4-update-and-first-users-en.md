@@ -1,6 +1,7 @@
 ---
 title: "Barolingo 1.0.4 — Thank You to Our First Learners"
 slug: "barolingo-1-0-4-update-first-users-en"
+noindex: true
 lang: en
 date: 2026-05-02
 description: "Barolingo 1.0.4 update — onboarding fix, AI chunk explanation in 10 languages (lazy LLM cache), email update"

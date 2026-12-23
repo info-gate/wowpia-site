@@ -3,6 +3,7 @@ title: "Habit Tracker App Kostenlos: 5 Free Picks That Deliver"
 date: 2026-05-25
 description: "Looking for a habit tracker app kostenlos? Discover the top free habit tracking apps of 2026, including AI-powered tools like Moodva that actually upgrade your routine."
 tags: ["HabitTracker", "KostenlosApp", "HabitTrackerApp", "Moodva", "FreeProductivity", "HabitBuilding", "MoodTracker"]
+noindex: true
 lang: en
 slug: habit-tracker-app-kostenlos-5-free
 translationKey: habit-tracker-app-kostenlos

@@ -1,6 +1,7 @@
 ---
 title: "Barolingo 1.0.4 — 最初の学習者の皆様へ感謝"
 slug: "barolingo-1-0-4-update-first-users-ja"
+noindex: true
 lang: ja
 date: 2026-05-02
 description: "Barolingo 1.0.4 アップデート — オンボーディング修正、AI チャンク解釈10言語自動対応、お問い合わせ更新"
