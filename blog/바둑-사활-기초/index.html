@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>바둑 사활 기초 — 두 눈이 있어야 사는 이유와 기본 모양 — wowpia</title>
+  <meta name="description" content="바둑에서 돌이 사는 조건인 두 눈을 그림과 함께 설명해요. 가짜 눈을 구별하는 법, 일자 3집과 굽은 4집 같은 기본 모양의 급소, 초보가 자주 하는 실수까지 정리했어요.">
+  <link rel="canonical" href="https://wowpia.kr/blog/바둑-사활-기초/">
+  <link rel="alternate" hreflang="ko" href="https://wowpia.kr/blog/바둑-사활-기초/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="바둑 사활 기초 — 두 눈이 있어야 사는 이유와 기본 모양">
+  <meta property="og:description" content="바둑에서 돌이 사는 조건인 두 눈을 그림과 함께 설명해요. 가짜 눈을 구별하는 법, 일자 3집과 굽은 4집 같은 기본 모양의 급소, 초보가 자주 하는 실수까지 정리했어요.">
+  <meta property="og:url" content="https://wowpia.kr/blog/바둑-사활-기초/">
+  <meta property="og:image" content="https://wowpia.kr/og-image.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-23T00:00:00.000Z">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "바둑 사활 기초 — 두 눈이 있어야 사는 이유와 기본 모양",
+  "description": "바둑에서 돌이 사는 조건인 두 눈을 그림과 함께 설명해요. 가짜 눈을 구별하는 법, 일자 3집과 굽은 4집 같은 기본 모양의 급소, 초보가 자주 하는 실수까지 정리했어요.",
+  "image": "https://wowpia.kr/og-image.png",
+  "datePublished": "2026-12-23T00:00:00.000Z",
+  "inLanguage": "ko",
+  "url": "https://wowpia.kr/blog/바둑-사활-기초/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "wowpia",
+    "url": "https://wowpia.kr"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "wowpia"
+  }
+}
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#1D9E75">
+  <style>
+    :root {
+      --bg: #FAFAF7; --ink: #0F1419; --ink-soft: #3A3F47; --ink-mute: #7A828C;
+      --rule: #E5E5E0; --accent: #1D9E75; --accent-dark: #157A5A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink);
+      font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+
+    .nav {
+      max-width: 760px; margin: 0 auto; padding: 24px 24px 16px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-brand {
+      font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600;
+      color: var(--ink); text-decoration: none;
+    }
+    .nav-brand em { color: var(--accent); font-style: italic; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 32px 24px 80px; }
+
+    .post-meta {
+      color: var(--ink-mute); font-size: 13px; margin-bottom: 8px;
+      display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    }
+    .post-meta time { font-family: 'JetBrains Mono', monospace; }
+    .post-meta .tag {
+      padding: 2px 8px; background: var(--rule); border-radius: 4px;
+      font-size: 11px; font-weight: 600; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.4px;
+    }
+
+    article h1 {
+      font-family: 'Fraunces', serif; font-size: 38px; line-height: 1.2;
+      margin-bottom: 8px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em;
+    }
+    article .post-desc {
+      font-size: 18px; color: var(--ink-soft); margin: 8px 0 32px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--rule); line-height: 1.5;
+    }
+    article h2 {
+      font-family: 'Fraunces', serif; font-size: 26px; margin: 36px 0 12px;
+      font-weight: 600; color: var(--ink);
+    }
+    article h3 { font-size: 20px; margin: 28px 0 10px; font-weight: 600; }
+    article p { margin-bottom: 18px; color: var(--ink); }
+    article ul, article ol { margin-bottom: 18px; padding-left: 24px; }
+    article li { margin-bottom: 6px; }
+    article code {
+      background: #F1F0EA; padding: 2px 6px; border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent-dark);
+    }
+    article pre {
+      /* 밝은 배경: 바둑·오목 그림에서 ● 흑 / ○ 백 이 제 색으로 보이게 */
+      background: #F6F4EC; color: #1A1D22; border: 1px solid var(--rule); padding: 18px; border-radius: 8px;
+      margin: 18px 0; overflow-x: auto;
+    }
+    article pre code { background: transparent; color: inherit; padding: 0; font-size: 16px; line-height: 1.5; }
+    article table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 15px; display: block; overflow-x: auto; }
+    article th, article td { border: 1px solid var(--rule); padding: 8px 12px; text-align: left; vertical-align: top; }
+    article th { background: #F1F0EA; font-weight: 600; }
+    article blockquote {
+      border-left: 3px solid var(--accent); padding-left: 18px;
+      color: var(--ink-soft); font-style: italic; margin: 18px 0;
+    }
+    article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+
+    .post-list { list-style: none; padding: 0; }
+    .post-list li {
+      padding: 24px 0; border-bottom: 1px solid var(--rule);
+    }
+    .post-list li:last-child { border-bottom: none; }
+    .post-list a {
+      text-decoration: none; color: inherit; display: block;
+    }
+    .post-list a:hover .post-title { color: var(--accent); }
+    .post-title {
+      font-family: 'Fraunces', serif; font-size: 22px; line-height: 1.3;
+      margin: 6px 0; color: var(--ink); transition: color 0.15s;
+    }
+    .post-card-desc { color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
+
+    .footer {
+      max-width: 760px; margin: 0 auto; padding: 32px 24px;
+      border-top: 1px solid var(--rule); color: var(--ink-mute); font-size: 13px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }</style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">wow<em>pia</em></a>
+    <div class="nav-links">
+      <a href="/" >Home</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <span style="color:var(--ink-mute);font-size:12px">|</span>
+      <a href="/blog/" style="font-size:12px;color:var(--accent)">KO</a>
+      <a href="/blog/en/" style="font-size:12px;color:var(--ink-mute)">EN</a>
+      <a href="/blog/ja/" style="font-size:12px;color:var(--ink-mute)">JA</a>
+    </div>
+  </nav>
+  <main class="container">
+    <article>
+      <div class="post-meta">
+        <time datetime="2026-12-23">2026-12-23</time>
+        <span class="tag">바둑</span><span class="tag">사활</span><span class="tag">두 눈</span><span class="tag">급소</span><span class="tag">바둑 입문</span>
+        
+      </div>
+      <h1>바둑 사활 기초 — 두 눈이 있어야 사는 이유와 기본 모양</h1>
+      <p class="post-desc">바둑에서 돌이 사는 조건인 두 눈을 그림과 함께 설명해요. 가짜 눈을 구별하는 법, 일자 3집과 굽은 4집 같은 기본 모양의 급소, 초보가 자주 하는 실수까지 정리했어요.</p>
+      <p><strong>핵심 요약</strong> 바둑에서 돌 덩어리가 끝까지 살아남으려면 서로 떨어진 &#39;눈&#39;이 두 개 있어야 해요. 눈이 하나뿐이면 상대가 바깥부터 활로를 메운 뒤 그 눈 안에 두어 돌을 따낼 수 있기 때문이에요. 이 글에서는 두 눈의 원리와 진짜 눈·가짜 눈의 차이, 기본 모양별 급소를 차례로 살펴봐요.</p>
+<h2>사활이란 무엇인가요</h2>
+<p>사활은 말 그대로 <strong>돌이 사느냐 죽느냐</strong>를 다루는 분야예요. 대국 중 상대 진영에 들어간 돌이나, 내 진영이 좁아 쫓기는 돌은 결국 살거나 잡히거나 둘 중 하나로 결론이 나요. 집 계산에서 죽은 돌은 사석이 되어 상대 점수가 되니, 사활을 모르면 집을 아무리 잘 지어도 한 번에 뒤집힐 수 있어요.</p>
+<p>활로와 따내기 규칙을 이미 알고 있다면 사활은 그 규칙을 조금 더 깊이 적용하는 것뿐이에요. 새로운 규칙이 생기는 게 아니라, 기존 규칙에서 자연스럽게 나오는 결과라는 점이 재미있는 부분이에요.</p>
+<h2>눈이란 무엇인가요</h2>
+<p><strong>눈</strong>은 내 돌로 둘러싸인 빈 점으로, 상대가 그 자리에 두면 곧바로 활로가 0이 되는 곳이에요. 착수금지 규칙 때문에 상대는 눈 안에 함부로 들어올 수 없어요.</p>
+<pre><code>・ ● ● ● ● ● ・
+● ● ・ ● ・ ● ●
+・ ● ● ● ● ● ・
+</code></pre>
+<p>위 그림의 흑 덩어리는 가운데 줄에 빈 점이 두 개 있어요. 두 빈 점 모두 위·아래·좌·우가 흑돌로 막혀 있으니 각각 하나의 눈이에요. 이 덩어리는 백이 아무리 바깥을 둘러싸도 잡히지 않아요.</p>
+<h2>왜 두 눈이어야 할까요</h2>
+<h3>눈이 하나일 때</h3>
+<p>눈이 하나뿐인 덩어리를 백이 바깥에서 완전히 둘러쌌다고 생각해 보세요. 바깥 활로가 모두 막히면 남은 활로는 눈 하나뿐이에요. 이때 백이 그 눈에 두면, 백돌 자체는 활로가 없지만 <strong>흑 덩어리의 마지막 활로를 막아 따낼 수 있으므로</strong> 둘 수 있어요. 착수금지의 예외 규칙이 적용되는 거예요. 결국 흑 덩어리는 통째로 잡혀요.</p>
+<h3>눈이 둘일 때</h3>
+<p>눈이 두 개면 상황이 달라져요. 백이 한쪽 눈에 두더라도 흑에게는 다른 눈이 활로로 남아 있어요. 그러면 백돌은 흑을 따내지 못한 채 자기 활로만 0이 되니 착수금지가 돼요. 백은 두 눈에 동시에 둘 수 없으니, 흑 덩어리는 영원히 잡히지 않아요. 이것이 &quot;두 눈이면 산다&quot;는 말의 정확한 의미예요.</p>
+<h2>진짜 눈과 가짜 눈</h2>
+<p>눈처럼 보이지만 실제로는 눈이 아닌 경우가 있어요. 이것을 <strong>가짜 눈</strong>(옥집)이라고 불러요.</p>
+<pre><code>○ ● ・
+● ・ ●
+・ ● ○
+</code></pre>
+<p>가운데 빈 점은 흑돌 네 개에 둘러싸여 있어 눈처럼 보여요. 하지만 대각선 두 곳을 백이 차지하고 있어서, 주변 흑돌들이 서로 이어지지 않은 상태예요. 백이 바깥에서 흑돌 하나를 단수로 몰면 흑은 그 빈 점에 이어야 하고, 그 순간 눈이 사라져요.</p>
+<p>가짜 눈을 구별하는 간단한 기준은 이래요.</p>
+<table>
+<thead>
+<tr>
+<th>위치</th>
+<th>가짜 눈이 되는 조건</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>판 한가운데</td>
+<td>대각선 네 곳 중 두 곳 이상을 상대가 차지</td>
+</tr>
+<tr>
+<td>변(가장자리)</td>
+<td>대각선 두 곳 중 한 곳을 상대가 차지</td>
+</tr>
+<tr>
+<td>귀(모서리)</td>
+<td>대각선 한 곳을 상대가 차지</td>
+</tr>
+</tbody></table>
+<p>이 기준은 초보가 빠르게 판단하기 위한 요령이에요. 실제 대국에서는 주변 돌의 활로 상황에 따라 결과가 달라질 수 있으니, 의심되면 직접 수를 읽어 보는 게 좋아요.</p>
+<h2>기본 모양과 급소</h2>
+<p>두 눈을 만들 수 있는지는 <strong>안쪽 빈 공간의 모양</strong>에 따라 정해지는 경우가 많아요. 아래는 바깥이 상대 돌로 완전히 둘러싸여 있다고 가정했을 때의 기본 모양이에요.</p>
+<h3>일자 3집과 굽은 3집</h3>
+<pre><code>● ● ● ● ●
+● ・ ・ ・ ●
+● ● ● ● ●
+</code></pre>
+<p>빈 점 세 개가 일자로 놓인 모양이에요. <strong>가운데가 급소</strong>예요. 흑이 먼저 가운데에 두면 양쪽에 눈이 하나씩 생겨 살고, 백이 먼저 가운데에 두면 흑은 눈을 하나밖에 만들 수 없어 죽어요. 세 칸이 ㄱ자로 꺾인 굽은 3집도 마찬가지로, 꺾인 모서리 점이 급소예요.</p>
+<h3>일자 4집과 굽은 4집</h3>
+<p>빈 점 네 개가 일자로 놓이면 급소가 두 군데 생겨요. 백이 한쪽을 차지하면 흑이 다른 쪽에 두어 두 눈을 만들 수 있으니, 이 모양은 <strong>손을 대지 않아도 살아 있어요.</strong> 중간에서 한 번 꺾인 굽은 4집도 같은 이유로 살아 있는 모양이에요. 다만 귀에서 생기는 특수한 굽은 4집은 예외가 있으니 나중에 따로 공부해 보세요.</p>
+<h3>네모 4집</h3>
+<pre><code>● ● ● ●
+● ・ ・ ●
+● ・ ・ ●
+● ● ● ●
+</code></pre>
+<p>빈 점 네 개가 2×2 네모로 모인 모양은 <strong>누가 먼저 두어도 두 눈이 생기지 않아요.</strong> 흑이 어디에 두어도 남은 세 칸이 굽은 3집이 되고, 백이 그 급소를 차지할 수 있기 때문이에요. 공간이 네 칸이라도 모양이 뭉쳐 있으면 오히려 약하다는 좋은 예예요.</p>
+<h3>그 밖에 알아 둘 모양</h3>
+<ul>
+<li><strong>ㅗ자 4집</strong>: 가운데 점이 급소예요. 먼저 차지하는 쪽이 사활을 정해요.</li>
+<li><strong>다섯 칸이 십자나 뭉친 모양</strong>: 역시 한가운데 급소를 먼저 두는 쪽이 유리해요.</li>
+<li><strong>2×3 직사각형 여섯 칸</strong>: 대체로 살아 있는 모양이지만, 귀나 바깥 활로가 모자란 상황에서는 예외가 생길 수 있어요.</li>
+</ul>
+<p>정리하면, <strong>빈 공간이 길고 퍼져 있을수록 살기 쉽고, 뭉쳐 있을수록 급소 하나에 무너지기 쉬워요.</strong></p>
+<h2>자주 하는 실수</h2>
+<ul>
+<li><strong>눈 하나로 안심하기</strong>: 큰 집 하나는 두 눈을 만들 공간이 있을 때만 의미가 있어요. 상대가 안에 들어와 공간을 줄이면 한 눈으로 끝날 수 있어요.</li>
+<li><strong>가짜 눈을 눈으로 세기</strong>: 대각선 자리를 확인하지 않으면 다 산 줄 알았던 돌이 잡혀요.</li>
+<li><strong>급소를 상대에게 내주기</strong>: 일자 3집처럼 급소가 하나뿐인 모양은 내 차례에 바로 두는 게 안전해요.</li>
+<li><strong>이미 산 돌에 한 수 더 두기</strong>: 일자 4집처럼 이미 산 모양에 덧붙이는 수는 다른 큰 곳을 놓치는 셈이에요.</li>
+</ul>
+<h2>연습 방법</h2>
+<p>9줄 판에 흑 덩어리 하나를 만들어 두고, 안쪽 빈 공간을 일자 3집, 굽은 3집, 네모 4집 등으로 바꿔 가며 직접 두어 보세요. 흑과 백을 번갈아 맡아 &quot;먼저 두면 사는가, 먼저 두면 잡는가&quot;를 확인하면 급소가 눈에 익어요. 짧은 사활 문제풀이를 하루 몇 개씩 꾸준히 푸는 것도 많이 권하는 방법이에요. 답을 보기 전에 상대의 응수까지 머릿속으로 끝까지 따라가 보는 게 핵심이에요.</p>
+<h2>자주 묻는 질문</h2>
+<h3>눈이 두 개 있으면 무조건 사나요?</h3>
+<p>진짜 눈 두 개가 서로 떨어져 있다면 살아 있어요. 하지만 그중 하나가 가짜 눈이면 사는 게 아니니, 대각선 자리까지 확인해야 해요.</p>
+<h3>눈이 없는데도 살아 있는 경우가 있나요?</h3>
+<p>네, <strong>빅</strong>이 그런 경우예요. 흑과 백이 서로의 활로를 공유하고 있어서 먼저 두는 쪽이 오히려 잡히는 모양이면 둘 다 손을 대지 못하고 함께 살아요.</p>
+<h3>사활 공부는 언제부터 하면 좋나요?</h3>
+<p>활로와 따내기 규칙을 이해했다면 바로 시작해도 좋아요. 사활 감각이 생기면 상대 진영에 들어가거나 내 진영을 지키는 판단이 훨씬 쉬워져요.</p>
+<p>AI와 바둑을 두며 연습하고 싶다면 한수의 달인(<a href="https://omoki.wowpia.kr/)에서" target="_blank" rel="noopener noreferrer">https://omoki.wowpia.kr/)에서</a> 해 볼 수 있어요.</p>
+
+    </article>
+  </main>
+  <footer class="footer">
+    <div>© 2026 Info-Gate Inc. — wowpia</div>
+    <div><a href="https://wowpia.kr">wowpia.kr</a></div>
+  </footer>
+  <style>
+    .pron-word { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; background: #e0f2fe; color: #0369a1; border-radius: 4px; cursor: pointer; font-weight: 600; transition: background 0.15s, transform 0.1s; user-select: none; }
+    .pron-word:hover { background: #bae6fd; }
+    .pron-word:active { transform: scale(0.98); }
+    .pron-word.playing { background: #1d9e75; color: #fff; }
+    .pron-icon { font-size: 0.85em; opacity: 0.7; }
+  </style>
+  <script>
+    (function() {
+      if (!('speechSynthesis' in window)) return;
+      document.querySelectorAll('.pron-word').forEach(el => {
+        const speak = () => {
+          const word = el.dataset.word;
+          if (!word) return;
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(word);
+          u.lang = 'en-US';
+          u.rate = 0.9;
+          el.classList.add('playing');
+          u.onend = () => el.classList.remove('playing');
+          u.onerror = () => el.classList.remove('playing');
+          window.speechSynthesis.speak(u);
+        };
+        el.addEventListener('click', speak);
+        el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); speak(); } });
+      });
+    })();
+  </script>
+</body>
+</html>

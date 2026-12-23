@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>장기 기물 움직임 정리: 궁·사·차·포·마·상·졸 한 번에 익히기 — wowpia</title>
+  <meta name="description" content="장기를 처음 배우는 분을 위해 궁·사·차·포·마·상·졸(병) 일곱 가지 기물의 움직임과 궁성 안 대각선 규칙, 마와 상이 막히는 경우, 포의 예외 규칙까지 예시와 함께 차근차근 정리했어요.">
+  <link rel="canonical" href="https://wowpia.kr/blog/장기-기물-움직임/">
+  <link rel="alternate" hreflang="ko" href="https://wowpia.kr/blog/장기-기물-움직임/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="장기 기물 움직임 정리: 궁·사·차·포·마·상·졸 한 번에 익히기">
+  <meta property="og:description" content="장기를 처음 배우는 분을 위해 궁·사·차·포·마·상·졸(병) 일곱 가지 기물의 움직임과 궁성 안 대각선 규칙, 마와 상이 막히는 경우, 포의 예외 규칙까지 예시와 함께 차근차근 정리했어요.">
+  <meta property="og:url" content="https://wowpia.kr/blog/장기-기물-움직임/">
+  <meta property="og:image" content="https://wowpia.kr/og-image.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-23T00:00:00.000Z">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "장기 기물 움직임 정리: 궁·사·차·포·마·상·졸 한 번에 익히기",
+  "description": "장기를 처음 배우는 분을 위해 궁·사·차·포·마·상·졸(병) 일곱 가지 기물의 움직임과 궁성 안 대각선 규칙, 마와 상이 막히는 경우, 포의 예외 규칙까지 예시와 함께 차근차근 정리했어요.",
+  "image": "https://wowpia.kr/og-image.png",
+  "datePublished": "2026-12-23T00:00:00.000Z",
+  "inLanguage": "ko",
+  "url": "https://wowpia.kr/blog/장기-기물-움직임/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "wowpia",
+    "url": "https://wowpia.kr"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "wowpia"
+  }
+}
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#1D9E75">
+  <style>
+    :root {
+      --bg: #FAFAF7; --ink: #0F1419; --ink-soft: #3A3F47; --ink-mute: #7A828C;
+      --rule: #E5E5E0; --accent: #1D9E75; --accent-dark: #157A5A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink);
+      font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+
+    .nav {
+      max-width: 760px; margin: 0 auto; padding: 24px 24px 16px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-brand {
+      font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600;
+      color: var(--ink); text-decoration: none;
+    }
+    .nav-brand em { color: var(--accent); font-style: italic; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 32px 24px 80px; }
+
+    .post-meta {
+      color: var(--ink-mute); font-size: 13px; margin-bottom: 8px;
+      display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    }
+    .post-meta time { font-family: 'JetBrains Mono', monospace; }
+    .post-meta .tag {
+      padding: 2px 8px; background: var(--rule); border-radius: 4px;
+      font-size: 11px; font-weight: 600; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.4px;
+    }
+
+    article h1 {
+      font-family: 'Fraunces', serif; font-size: 38px; line-height: 1.2;
+      margin-bottom: 8px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em;
+    }
+    article .post-desc {
+      font-size: 18px; color: var(--ink-soft); margin: 8px 0 32px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--rule); line-height: 1.5;
+    }
+    article h2 {
+      font-family: 'Fraunces', serif; font-size: 26px; margin: 36px 0 12px;
+      font-weight: 600; color: var(--ink);
+    }
+    article h3 { font-size: 20px; margin: 28px 0 10px; font-weight: 600; }
+    article p { margin-bottom: 18px; color: var(--ink); }
+    article ul, article ol { margin-bottom: 18px; padding-left: 24px; }
+    article li { margin-bottom: 6px; }
+    article code {
+      background: #F1F0EA; padding: 2px 6px; border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent-dark);
+    }
+    article pre {
+      /* 밝은 배경: 바둑·오목 그림에서 ● 흑 / ○ 백 이 제 색으로 보이게 */
+      background: #F6F4EC; color: #1A1D22; border: 1px solid var(--rule); padding: 18px; border-radius: 8px;
+      margin: 18px 0; overflow-x: auto;
+    }
+    article pre code { background: transparent; color: inherit; padding: 0; font-size: 16px; line-height: 1.5; }
+    article table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 15px; display: block; overflow-x: auto; }
+    article th, article td { border: 1px solid var(--rule); padding: 8px 12px; text-align: left; vertical-align: top; }
+    article th { background: #F1F0EA; font-weight: 600; }
+    article blockquote {
+      border-left: 3px solid var(--accent); padding-left: 18px;
+      color: var(--ink-soft); font-style: italic; margin: 18px 0;
+    }
+    article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+
+    .post-list { list-style: none; padding: 0; }
+    .post-list li {
+      padding: 24px 0; border-bottom: 1px solid var(--rule);
+    }
+    .post-list li:last-child { border-bottom: none; }
+    .post-list a {
+      text-decoration: none; color: inherit; display: block;
+    }
+    .post-list a:hover .post-title { color: var(--accent); }
+    .post-title {
+      font-family: 'Fraunces', serif; font-size: 22px; line-height: 1.3;
+      margin: 6px 0; color: var(--ink); transition: color 0.15s;
+    }
+    .post-card-desc { color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
+
+    .footer {
+      max-width: 760px; margin: 0 auto; padding: 32px 24px;
+      border-top: 1px solid var(--rule); color: var(--ink-mute); font-size: 13px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }</style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">wow<em>pia</em></a>
+    <div class="nav-links">
+      <a href="/" >Home</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <span style="color:var(--ink-mute);font-size:12px">|</span>
+      <a href="/blog/" style="font-size:12px;color:var(--accent)">KO</a>
+      <a href="/blog/en/" style="font-size:12px;color:var(--ink-mute)">EN</a>
+      <a href="/blog/ja/" style="font-size:12px;color:var(--ink-mute)">JA</a>
+    </div>
+  </nav>
+  <main class="container">
+    <article>
+      <div class="post-meta">
+        <time datetime="2026-12-23">2026-12-23</time>
+        <span class="tag">장기</span><span class="tag">장기 규칙</span><span class="tag">장기 기물</span><span class="tag">장기 초보</span><span class="tag">궁성</span>
+        
+      </div>
+      <h1>장기 기물 움직임 정리: 궁·사·차·포·마·상·졸 한 번에 익히기</h1>
+      <p class="post-desc">장기를 처음 배우는 분을 위해 궁·사·차·포·마·상·졸(병) 일곱 가지 기물의 움직임과 궁성 안 대각선 규칙, 마와 상이 막히는 경우, 포의 예외 규칙까지 예시와 함께 차근차근 정리했어요.</p>
+      <p><strong>핵심 요약</strong> 장기 기물은 일곱 종류이고, 각 기물은 정해진 길로만 움직여요. 처음에는 차·포·마·상의 움직임이 헷갈리는데, 특히 마와 상은 길이 막히면 못 가고 포는 반드시 다른 기물 하나를 넘어야 한다는 점만 확실히 기억하면 대부분의 실수를 피할 수 있어요. 궁성 안에는 대각선 길이 따로 있어서 궁·사뿐 아니라 차·포·졸도 그 선을 쓸 수 있다는 점도 함께 알아 두세요.</p>
+<h2>장기판과 궁성부터 알아 두기</h2>
+<p>장기판은 가로 9줄, 세로 10줄의 선으로 이루어져 있고, 기물은 칸 안이 아니라 <strong>선이 만나는 점</strong> 위에 놓여요. 양쪽 진영 아래쪽 가운데에는 가로 3줄, 세로 3줄로 된 작은 사각형이 있는데, 이것을 <strong>궁성</strong>이라고 불러요. 궁성 안에는 X자 모양의 대각선이 그어져 있어요.</p>
+<p>이 대각선이 중요한 이유는, 장기판 전체에서 대각선 방향으로 선을 따라 움직일 수 있는 곳이 궁성 안뿐이기 때문이에요. 궁성 안 대각선은 다음 다섯 점을 잇고 있어요.</p>
+<table>
+<thead>
+<tr>
+<th>위치</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>궁성 네 모서리</td>
+<td>대각선의 양 끝</td>
+</tr>
+<tr>
+<td>궁성 한가운데</td>
+<td>두 대각선이 만나는 점</td>
+</tr>
+</tbody></table>
+<p>그래서 궁성의 변 가운데 점(위·아래·왼쪽·오른쪽 가운데)에서는 대각선으로 움직일 수 없어요. 이 부분이 초보분들이 가장 자주 헷갈리는 곳이에요.</p>
+<p>양쪽은 <strong>초</strong>와 <strong>한</strong>으로 나뉘어요. 흔히 초는 푸른색(또는 초록색), 한은 붉은색 글씨로 표시해요.</p>
+<h2>궁(왕): 궁성 밖으로 나갈 수 없어요</h2>
+<p>궁은 장기에서 지키지 못하면 지는 기물이에요. 움직임은 단순해요.</p>
+<ul>
+<li>궁성 안에서 <strong>선을 따라 한 칸</strong>씩 움직여요.</li>
+<li>궁성 안 대각선이 그어진 곳에서는 대각선으로도 한 칸 움직일 수 있어요.</li>
+<li><strong>궁성 밖으로는 절대 나갈 수 없어요.</strong></li>
+</ul>
+<p>처음 시작할 때 궁은 궁성 한가운데에 놓여 있어요. 한가운데는 대각선이 지나가는 점이라 여덟 방향 모두로 갈 수 있지만, 궁성 변 가운데 점으로 옮기면 그곳에서는 상하좌우로만 움직일 수 있어요.</p>
+<h2>사(士): 궁 옆을 지키는 호위</h2>
+<p>사는 궁과 움직임이 똑같아요. 궁성 안에서 선을 따라 한 칸, 대각선이 있는 곳에서는 대각선으로도 한 칸 움직이고, 궁성 밖으로 나갈 수 없어요. 처음에는 궁 양옆 아래, 궁성 아래쪽 모서리 두 곳에 놓여요.</p>
+<p>사는 공격에는 거의 쓰이지 않지만, 궁 주변 빈자리를 메워 상대 마나 차가 들어오는 길을 막아 주는 역할을 해요. 사를 아무 이유 없이 움직이면 궁 주변에 구멍이 생기기 쉬워요.</p>
+<h2>차(車): 가장 힘이 센 기물</h2>
+<p>차는 <strong>가로나 세로 직선으로, 막히지 않는 한 몇 칸이든</strong> 움직일 수 있어요. 가는 길에 상대 기물이 있으면 그 기물을 잡고 멈추고, 자기 기물이 있으면 그 앞에서 멈춰요.</p>
+<p>차는 궁성 안 대각선도 쓸 수 있어요. 예를 들어 상대 궁성 모서리에 내 차가 들어가 있고 궁성 한가운데가 비어 있다면, 대각선을 따라 반대쪽 모서리까지 갈 수 있어요. 이 길은 초보 단계에서 자주 놓치는 공격로예요.</p>
+<h2>포(包): 하나를 넘어야만 움직여요</h2>
+<p>포는 처음 배울 때 가장 낯선 기물이에요. 규칙을 순서대로 정리하면 이래요.</p>
+<ol>
+<li>가로나 세로 직선으로 움직이는데, <strong>반드시 기물 하나를 뛰어넘어야</strong> 해요. 넘을 기물이 없으면 움직일 수 없어요.</li>
+<li>넘는 기물은 내 기물이든 상대 기물이든 상관없어요. 다만 <strong>딱 하나만</strong> 넘을 수 있어요.</li>
+<li><strong>포는 포를 넘을 수 없어요.</strong> 내 포든 상대 포든 마찬가지예요.</li>
+<li><strong>포는 포를 잡을 수 없어요.</strong></li>
+<li>기물을 넘은 뒤에는 빈 곳 어디든 멈출 수 있고, 처음 만나는 상대 기물(포 제외)을 잡을 수 있어요.</li>
+</ol>
+<p>궁성 안 대각선에서도 포를 쓸 수 있어요. 궁성 한가운데에 기물이 하나 있으면, 포는 궁성 모서리에서 그 기물을 넘어 반대편 모서리로 이동하거나 그곳의 상대 기물을 잡을 수 있어요.</p>
+<p><strong>예시:</strong> 내 포가 세로줄 맨 아래에 있고, 위로 두 칸 떨어진 곳에 내 졸이 있으며, 그 위 다섯 칸에 상대 마가 있다고 해 볼게요. 포는 졸을 넘은 뒤 상대 마까지 직선으로 가서 마를 잡을 수 있어요. 그런데 졸 자리에 상대 포가 있었다면 넘을 수 없으니 이 공격은 불가능해요.</p>
+<h2>마(馬): 한 칸 곧게, 한 칸 비스듬히</h2>
+<p>마는 <strong>직선으로 한 칸 간 뒤, 바깥쪽 대각선으로 한 칸</strong> 움직여요. 한자 &#39;日&#39; 모양을 생각하면 쉬워요. 한 자리에서 최대 여덟 곳으로 갈 수 있어요.</p>
+<p>중요한 것은 <strong>멱</strong>이에요. 마가 처음 곧게 가는 한 칸에 기물(내 것이든 상대 것이든)이 있으면, 그 방향으로는 갈 수 없어요. 이것을 흔히 &quot;마의 멱이 막혔다&quot;고 해요.</p>
+<table>
+<thead>
+<tr>
+<th>상황</th>
+<th>마가 갈 수 있나요?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>첫 직선 한 칸이 비어 있음</td>
+<td>갈 수 있어요</td>
+</tr>
+<tr>
+<td>첫 직선 한 칸에 내 졸이 있음</td>
+<td>그 방향은 못 가요</td>
+</tr>
+<tr>
+<td>첫 직선 한 칸에 상대 기물이 있음</td>
+<td>그 방향은 못 가요</td>
+</tr>
+</tbody></table>
+<h2>상(象): 한 칸 곧게, 두 칸 비스듬히</h2>
+<p>상은 <strong>직선으로 한 칸 간 뒤, 같은 바깥쪽 대각선으로 두 칸</strong> 움직여요. 마보다 한 칸 더 멀리 가는 셈이에요.</p>
+<p>상도 길이 막히면 못 가요. 처음 직선 한 칸, 그리고 대각선 첫 번째 칸 중 어느 한 곳이라도 기물이 있으면 그 방향으로는 이동할 수 없어요. 마지막 도착점에 상대 기물이 있으면 잡을 수 있어요. 상은 멀리 뛰지만 막히는 곳이 두 군데라서, 판이 복잡해질수록 움직이기 어려워지는 경우가 많아요.</p>
+<h2>졸(卒)·병(兵): 앞과 옆으로 한 칸</h2>
+<p>초의 것은 졸, 한의 것은 병이라고 불러요. 움직임은 같아요.</p>
+<ul>
+<li><strong>앞으로 한 칸, 또는 옆으로 한 칸</strong> 움직여요.</li>
+<li><strong>뒤로는 갈 수 없어요.</strong></li>
+<li>상대 궁성 안에 들어가면 궁성 대각선을 따라 <strong>앞쪽 대각선으로</strong> 한 칸 갈 수 있어요.</li>
+</ul>
+<p>졸은 약해 보이지만 여러 개가 나란히 서면 서로를 지켜 주고, 상대 궁성 가까이 가면 궁을 압박하는 데 큰 역할을 해요.</p>
+<h2>기물 점수로 가치 비교하기</h2>
+<p>대회에서 쓰는 점수제를 보면 기물마다 대략의 가치를 알 수 있어요. 대한장기협회 방식에서 흔히 쓰는 점수는 아래와 같아요.</p>
+<table>
+<thead>
+<tr>
+<th>기물</th>
+<th>점수</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>차</td>
+<td>13점</td>
+</tr>
+<tr>
+<td>포</td>
+<td>7점</td>
+</tr>
+<tr>
+<td>마</td>
+<td>5점</td>
+</tr>
+<tr>
+<td>상</td>
+<td>3점</td>
+</tr>
+<tr>
+<td>사</td>
+<td>3점</td>
+</tr>
+<tr>
+<td>졸·병</td>
+<td>2점</td>
+</tr>
+</tbody></table>
+<p>점수는 판 전체를 평가하는 기준일 뿐이고, 실제 판에서는 위치에 따라 마가 포보다 더 쓸모 있을 때도 있어요. 다만 &quot;차를 포나 마와 쉽게 바꾸지 않는다&quot; 정도는 초보 단계에서 꼭 지키면 좋아요.</p>
+<h2>연습 방법</h2>
+<ol>
+<li><strong>기물 하나만 놓고 움직여 보기</strong>: 빈 판에 마 하나만 놓고 갈 수 있는 점을 손가락으로 모두 짚어 보세요. 그다음 주변에 졸을 하나씩 놓으며 어느 방향이 막히는지 확인해 보세요.</li>
+<li><strong>포 넘기 연습</strong>: 포와 다른 기물 두세 개를 일렬로 놓고, 어디까지 갈 수 있는지 말로 설명해 보세요. 중간에 포를 놓았을 때 막히는 것까지 확인하면 좋아요.</li>
+<li><strong>궁성 대각선 짚기</strong>: 궁성 아홉 점 중 대각선이 지나가는 다섯 점을 직접 표시해 보세요.</li>
+</ol>
+<h2>자주 묻는 질문</h2>
+<h3>궁끼리 서로 잡을 수 있나요?</h3>
+<p>궁은 궁성 밖으로 나갈 수 없기 때문에 두 궁이 직접 만나 잡는 일은 생기지 않아요. 다만 두 궁이 같은 세로줄에서 사이에 아무것도 없이 마주보는 상황을 &#39;빅장&#39;이라고 하는데, 이 경우 처리 방식은 규정마다 달라요.</p>
+<h3>포가 상대 궁을 넘어 이동할 수도 있나요?</h3>
+<p>넘는 기물은 내 것이든 상대 것이든 포만 아니면 되기 때문에, 일반적인 규칙에서는 궁도 넘을 수 있는 기물로 봐요. 실제 판에서는 드문 상황이고, 친선 대국에서 헷갈리면 시작 전에 서로 확인해 두는 것이 좋아요.</p>
+<h3>졸이 맨 끝줄까지 가면 다른 기물로 바뀌나요?</h3>
+<p>장기에서는 체스처럼 기물이 바뀌는 규칙이 없어요. 졸이 끝줄에 닿으면 앞으로는 더 갈 수 없고 옆으로만 움직일 수 있어요.</p>
+<p>AI와 장기를 두며 연습하고 싶다면 한수의 달인(<a href="https://omoki.wowpia.kr/)에서" target="_blank" rel="noopener noreferrer">https://omoki.wowpia.kr/)에서</a> 해 볼 수 있어요.</p>
+
+    </article>
+  </main>
+  <footer class="footer">
+    <div>© 2026 Info-Gate Inc. — wowpia</div>
+    <div><a href="https://wowpia.kr">wowpia.kr</a></div>
+  </footer>
+  <style>
+    .pron-word { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; background: #e0f2fe; color: #0369a1; border-radius: 4px; cursor: pointer; font-weight: 600; transition: background 0.15s, transform 0.1s; user-select: none; }
+    .pron-word:hover { background: #bae6fd; }
+    .pron-word:active { transform: scale(0.98); }
+    .pron-word.playing { background: #1d9e75; color: #fff; }
+    .pron-icon { font-size: 0.85em; opacity: 0.7; }
+  </style>
+  <script>
+    (function() {
+      if (!('speechSynthesis' in window)) return;
+      document.querySelectorAll('.pron-word').forEach(el => {
+        const speak = () => {
+          const word = el.dataset.word;
+          if (!word) return;
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(word);
+          u.lang = 'en-US';
+          u.rate = 0.9;
+          el.classList.add('playing');
+          u.onend = () => el.classList.remove('playing');
+          u.onerror = () => el.classList.remove('playing');
+          window.speechSynthesis.speak(u);
+        };
+        el.addEventListener('click', speak);
+        el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); speak(); } });
+      });
+    })();
+  </script>
+</body>
+</html>

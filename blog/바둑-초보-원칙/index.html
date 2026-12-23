@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>바둑 초보가 정석보다 먼저 알아야 할 원칙 6가지 — wowpia</title>
+  <meta name="description" content="정석을 외우기 전에 알아 두면 대국이 훨씬 편해지는 바둑 기본 원칙 6가지를 정리했어요. 귀부터 두는 이유, 단수 확인, 연결과 끊음, 약한 돌 돌보기를 예시와 함께 설명합니다.">
+  <link rel="canonical" href="https://wowpia.kr/blog/바둑-초보-원칙/">
+  <link rel="alternate" hreflang="ko" href="https://wowpia.kr/blog/바둑-초보-원칙/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="바둑 초보가 정석보다 먼저 알아야 할 원칙 6가지">
+  <meta property="og:description" content="정석을 외우기 전에 알아 두면 대국이 훨씬 편해지는 바둑 기본 원칙 6가지를 정리했어요. 귀부터 두는 이유, 단수 확인, 연결과 끊음, 약한 돌 돌보기를 예시와 함께 설명합니다.">
+  <meta property="og:url" content="https://wowpia.kr/blog/바둑-초보-원칙/">
+  <meta property="og:image" content="https://wowpia.kr/og-image.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-23T00:00:00.000Z">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "바둑 초보가 정석보다 먼저 알아야 할 원칙 6가지",
+  "description": "정석을 외우기 전에 알아 두면 대국이 훨씬 편해지는 바둑 기본 원칙 6가지를 정리했어요. 귀부터 두는 이유, 단수 확인, 연결과 끊음, 약한 돌 돌보기를 예시와 함께 설명합니다.",
+  "image": "https://wowpia.kr/og-image.png",
+  "datePublished": "2026-12-23T00:00:00.000Z",
+  "inLanguage": "ko",
+  "url": "https://wowpia.kr/blog/바둑-초보-원칙/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "wowpia",
+    "url": "https://wowpia.kr"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "wowpia"
+  }
+}
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#1D9E75">
+  <style>
+    :root {
+      --bg: #FAFAF7; --ink: #0F1419; --ink-soft: #3A3F47; --ink-mute: #7A828C;
+      --rule: #E5E5E0; --accent: #1D9E75; --accent-dark: #157A5A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink);
+      font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+
+    .nav {
+      max-width: 760px; margin: 0 auto; padding: 24px 24px 16px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-brand {
+      font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600;
+      color: var(--ink); text-decoration: none;
+    }
+    .nav-brand em { color: var(--accent); font-style: italic; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 32px 24px 80px; }
+
+    .post-meta {
+      color: var(--ink-mute); font-size: 13px; margin-bottom: 8px;
+      display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    }
+    .post-meta time { font-family: 'JetBrains Mono', monospace; }
+    .post-meta .tag {
+      padding: 2px 8px; background: var(--rule); border-radius: 4px;
+      font-size: 11px; font-weight: 600; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.4px;
+    }
+
+    article h1 {
+      font-family: 'Fraunces', serif; font-size: 38px; line-height: 1.2;
+      margin-bottom: 8px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em;
+    }
+    article .post-desc {
+      font-size: 18px; color: var(--ink-soft); margin: 8px 0 32px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--rule); line-height: 1.5;
+    }
+    article h2 {
+      font-family: 'Fraunces', serif; font-size: 26px; margin: 36px 0 12px;
+      font-weight: 600; color: var(--ink);
+    }
+    article h3 { font-size: 20px; margin: 28px 0 10px; font-weight: 600; }
+    article p { margin-bottom: 18px; color: var(--ink); }
+    article ul, article ol { margin-bottom: 18px; padding-left: 24px; }
+    article li { margin-bottom: 6px; }
+    article code {
+      background: #F1F0EA; padding: 2px 6px; border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent-dark);
+    }
+    article pre {
+      /* 밝은 배경: 바둑·오목 그림에서 ● 흑 / ○ 백 이 제 색으로 보이게 */
+      background: #F6F4EC; color: #1A1D22; border: 1px solid var(--rule); padding: 18px; border-radius: 8px;
+      margin: 18px 0; overflow-x: auto;
+    }
+    article pre code { background: transparent; color: inherit; padding: 0; font-size: 16px; line-height: 1.5; }
+    article table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 15px; display: block; overflow-x: auto; }
+    article th, article td { border: 1px solid var(--rule); padding: 8px 12px; text-align: left; vertical-align: top; }
+    article th { background: #F1F0EA; font-weight: 600; }
+    article blockquote {
+      border-left: 3px solid var(--accent); padding-left: 18px;
+      color: var(--ink-soft); font-style: italic; margin: 18px 0;
+    }
+    article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+
+    .post-list { list-style: none; padding: 0; }
+    .post-list li {
+      padding: 24px 0; border-bottom: 1px solid var(--rule);
+    }
+    .post-list li:last-child { border-bottom: none; }
+    .post-list a {
+      text-decoration: none; color: inherit; display: block;
+    }
+    .post-list a:hover .post-title { color: var(--accent); }
+    .post-title {
+      font-family: 'Fraunces', serif; font-size: 22px; line-height: 1.3;
+      margin: 6px 0; color: var(--ink); transition: color 0.15s;
+    }
+    .post-card-desc { color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
+
+    .footer {
+      max-width: 760px; margin: 0 auto; padding: 32px 24px;
+      border-top: 1px solid var(--rule); color: var(--ink-mute); font-size: 13px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }</style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">wow<em>pia</em></a>
+    <div class="nav-links">
+      <a href="/" >Home</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <span style="color:var(--ink-mute);font-size:12px">|</span>
+      <a href="/blog/" style="font-size:12px;color:var(--accent)">KO</a>
+      <a href="/blog/en/" style="font-size:12px;color:var(--ink-mute)">EN</a>
+      <a href="/blog/ja/" style="font-size:12px;color:var(--ink-mute)">JA</a>
+    </div>
+  </nav>
+  <main class="container">
+    <article>
+      <div class="post-meta">
+        <time datetime="2026-12-23">2026-12-23</time>
+        <span class="tag">바둑</span><span class="tag">바둑 입문</span><span class="tag">바둑 원칙</span><span class="tag">포석</span><span class="tag">바둑 공부</span>
+        
+      </div>
+      <h1>바둑 초보가 정석보다 먼저 알아야 할 원칙 6가지</h1>
+      <p class="post-desc">정석을 외우기 전에 알아 두면 대국이 훨씬 편해지는 바둑 기본 원칙 6가지를 정리했어요. 귀부터 두는 이유, 단수 확인, 연결과 끊음, 약한 돌 돌보기를 예시와 함께 설명합니다.</p>
+      <p><strong>핵심 요약</strong> 정석은 귀에서 서로 무난하게 갈리는 수순을 정리한 것이라, 원리를 모르고 외우면 상대가 정석에서 벗어나는 순간 길을 잃기 쉬워요. 그보다 먼저 귀부터 두기, 단수 확인, 연결과 끊음, 약한 돌 돌보기 같은 원칙을 익히면 어떤 장면에서도 판단의 기준이 생겨요. 이 글은 초보가 바로 써먹을 수 있는 원칙 여섯 가지를 정리했어요.</p>
+<h2>왜 정석보다 원칙이 먼저일까요</h2>
+<p>바둑을 조금 배우면 &quot;정석을 외워야 한다&quot;는 말을 자주 듣게 돼요. 정석은 분명 유용하지만, 수순마다 왜 그렇게 두는지 이해하지 못하면 외운 내용을 실전에 연결하기 어려워요. 상대가 한 수만 다르게 둬도 다음 수를 찾지 못하게 되죠.</p>
+<p>반면 원칙은 판 전체에 적용돼요. 아래 여섯 가지는 초보 단계에서 자주 나오는 실수를 줄이는 데 초점을 맞췄어요. 하나씩 의식하며 두다 보면 정석을 배울 때도 &quot;아, 이 수가 이 원칙 때문이구나&quot; 하고 이해가 빨라져요.</p>
+<h2>원칙 1. 귀, 변, 중앙 순서로 두기</h2>
+<p>바둑 격언에 &quot;금귀 은변 초복&quot;이라는 말이 있어요. 귀는 금, 변은 은, 중앙(복판)은 풀처럼 가치가 낮다는 뜻이에요. 이유는 집을 짓는 효율 때문이에요.</p>
+<p>같은 크기의 집을 지을 때 귀에서는 판의 두 모서리가 벽 역할을 해 줘서 돌이 적게 들어요. 변에서는 한쪽 벽만 도움을 받고, 중앙에서는 네 방향을 모두 내 돌로 막아야 해요. 그래서 대국 초반에는 귀를 먼저 차지하고, 그다음 변으로 벌리고, 중앙은 나중에 다투는 흐름이 자연스러워요.</p>
+<h3>3선과 4선</h3>
+<p>귀와 변에서는 보통 3선이나 4선에 두어요. <strong>3선</strong>은 실리, 즉 확실한 집을 챙기기 좋고, <strong>4선</strong>은 바깥으로 영향력을 넓히기 좋아요. 2선은 집이 너무 작고, 5선 이상은 상대가 아래로 들어오기 쉬워서 초반에는 잘 두지 않아요.</p>
+<h2>원칙 2. 매 수마다 단수부터 확인하기</h2>
+<p>상대가 수를 두면 가장 먼저 **&quot;내 돌 중에 활로가 하나 남은 돌이 있나&quot;**를 확인하세요. 초보 대국에서는 단수를 못 봐서 돌을 그냥 잡히는 장면이 자주 나와요.</p>
+<p>반대로 내가 상대 돌을 단수로 만들 수 있는지도 함께 살펴보세요. 다만 단수를 칠 수 있다고 무조건 치는 건 좋지 않아요. 상대가 한 칸 늘어서 오히려 튼튼해지고 내 돌만 약해지는 경우도 많거든요. 단수를 친 뒤 상대가 어떻게 받을지까지 한 수 더 생각하는 습관을 들여 보세요.</p>
+<h2>원칙 3. 끊는 점과 잇는 점 보기</h2>
+<p>바둑에서 돌은 <strong>이어져 있을수록 강하고, 끊어지면 약해져요.</strong> 두 덩어리로 갈라진 돌은 각각 눈 두 개를 따로 만들어야 하니 부담이 두 배가 돼요.</p>
+<pre><code>・ ・ ・ ・ ・
+・ ● ・ ・ ・
+・ ・ ● ・ ・
+・ ・ ・ ・ ・
+</code></pre>
+<p>위 그림처럼 흑돌 두 개가 대각선으로 놓인 모양은 아직 연결된 게 아니에요. 그렇지만 백이 빈 점 하나에 두면 흑이 나머지 빈 점에 이을 수 있으니, 실제로는 쉽게 끊기지 않는 모양이에요. 이처럼 &quot;상대가 끊으려 할 때 내가 이을 수 있는가&quot;를 기준으로 보면 연결 상태를 판단하기 쉬워요.</p>
+<p>내 모양에 상대가 끊을 수 있는 점이 두 군데 이상 생기면 한 군데는 미리 이어 두는 게 안전해요. 반대로 상대 돌에 끊을 점이 보이면 그곳이 공격의 출발점이 될 수 있어요.</p>
+<h2>원칙 4. 약한 돌을 먼저 돌보기</h2>
+<p>판 위에 아직 눈 두 개를 만들지 못한 돌이 있다면, 큰 곳에 두기 전에 그 돌부터 살펴보세요. 약한 돌을 방치하면 상대가 그 돌을 공격하면서 주변에 집을 짓고, 결국 돌도 잃고 집도 잃게 돼요.</p>
+<p>특히 <strong>약한 돌을 두 개 이상 동시에 만들지 않는 것</strong>이 중요해요. 약한 돌이 하나면 어떻게든 수습할 수 있지만, 둘이 되면 상대는 한쪽을 공격하며 다른 쪽까지 노릴 수 있어요. 상대 진영에 들어가는 수를 두기 전에 &quot;지금 내 판에 약한 돌이 몇 개인가&quot;를 먼저 세어 보세요.</p>
+<h2>원칙 5. 상대의 급소는 나의 급소</h2>
+<p>이것도 오래된 격언이에요. 상대가 두고 싶어 하는 자리는 대개 나에게도 중요한 자리라는 뜻이에요. 예를 들어 상대가 그 점에 두면 내 돌이 끊기거나 눈을 잃는다면, 그 점은 내가 먼저 두어도 가치가 커요.</p>
+<p>다음 수가 떠오르지 않을 때는 **&quot;내가 상대라면 어디에 두고 싶을까&quot;**를 생각해 보세요. 그 자리가 지금 바로 둘 만한 곳인 경우가 많아요. 사활에서 급소를 먼저 차지하는 쪽이 결과를 정하는 것도 같은 원리예요.</p>
+<h2>원칙 6. 큰 곳보다 급한 곳</h2>
+<p>초반에는 빈 귀나 넓은 변처럼 <strong>큰 곳</strong>이 눈에 잘 띄어요. 하지만 내 돌이 잡힐 위기에 있거나, 상대가 한 수만 더 두면 내 집이 크게 깨지는 자리가 있다면 그곳이 <strong>급한 곳</strong>이에요. 급한 곳을 먼저 해결하고 나서 큰 곳으로 가는 것이 순서예요.</p>
+<p>어느 쪽이 급한지 판단하는 간단한 질문이 있어요. &quot;이 자리를 상대에게 주면 무엇을 잃는가?&quot; 잃는 것이 돌 한 덩어리 전체라면 대부분 그쪽이 급해요.</p>
+<h3>버릴 돌은 과감하게</h3>
+<p>모든 돌을 살리려고 하면 오히려 전체가 약해져요. 중요한 역할을 하지 않는 돌 한두 개는 상대에게 내주고, 그 대가로 다른 곳에서 이득을 보는 판단도 필요해요. 살릴 돌과 버릴 돌을 구분하는 눈이 생기면 대국이 한결 편해져요.</p>
+<h2>자주 하는 실수</h2>
+<ul>
+<li><strong>상대 수를 그대로 따라 두기</strong>: 상대가 둔 곳 옆에만 계속 두면 판 전체를 보지 못해요. 가끔은 다른 큰 곳이나 급한 곳을 찾아보세요.</li>
+<li><strong>처음부터 중앙에 두기</strong>: 중앙은 집을 짓기 어려운 곳이에요. 초반에는 귀와 변을 먼저 챙기세요.</li>
+<li><strong>모든 단수에 바로 응하기</strong>: 단수에 걸린 돌이 중요하지 않다면 버리고 다른 곳을 두는 것도 방법이에요.</li>
+<li><strong>정석 수순만 외우기</strong>: 왜 그 수를 두는지 함께 이해해야 상대가 다르게 둘 때도 대응할 수 있어요.</li>
+</ul>
+<h2>연습 방법</h2>
+<p>9줄이나 13줄 판에서 한 판에 원칙 하나씩만 의식하며 두어 보세요. 첫 판은 &quot;매 수마다 단수 확인&quot;, 다음 판은 &quot;약한 돌 개수 세기&quot;처럼 주제를 정하면 부담 없이 습관을 만들 수 있어요. 대국이 끝나면 지거나 크게 손해 본 장면 두세 곳만 다시 놓아 보며 어떤 원칙을 놓쳤는지 확인하는 것도 도움이 돼요.</p>
+<h2>자주 묻는 질문</h2>
+<h3>정석은 아예 외우지 않아도 되나요?</h3>
+<p>그렇지는 않아요. 원칙이 어느 정도 익숙해지면 자주 나오는 정석 몇 가지를 배워 보세요. 원칙을 알고 배우면 수순의 이유가 보여서 훨씬 빨리 익혀져요.</p>
+<h3>원칙끼리 서로 부딪칠 때는 어떻게 하나요?</h3>
+<p>예를 들어 큰 곳과 약한 돌 돌보기가 동시에 떠오를 때가 있어요. 이럴 때는 원칙 6처럼 &quot;이 자리를 놓치면 무엇을 잃는가&quot;를 비교해 보세요. 실전 경험이 쌓이면 판단이 점점 자연스러워져요.</p>
+<h3>이 원칙들은 19줄에서만 통하나요?</h3>
+<p>9줄과 13줄에서도 그대로 적용돼요. 판이 작을수록 귀와 변의 구분이 좁아지고 싸움이 빨리 시작되니, 단수 확인과 약한 돌 돌보기를 연습하기에 오히려 좋아요.</p>
+<p>AI와 바둑을 두며 연습하고 싶다면 한수의 달인(<a href="https://omoki.wowpia.kr/)에서" target="_blank" rel="noopener noreferrer">https://omoki.wowpia.kr/)에서</a> 해 볼 수 있어요.</p>
+
+    </article>
+  </main>
+  <footer class="footer">
+    <div>© 2026 Info-Gate Inc. — wowpia</div>
+    <div><a href="https://wowpia.kr">wowpia.kr</a></div>
+  </footer>
+  <style>
+    .pron-word { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; background: #e0f2fe; color: #0369a1; border-radius: 4px; cursor: pointer; font-weight: 600; transition: background 0.15s, transform 0.1s; user-select: none; }
+    .pron-word:hover { background: #bae6fd; }
+    .pron-word:active { transform: scale(0.98); }
+    .pron-word.playing { background: #1d9e75; color: #fff; }
+    .pron-icon { font-size: 0.85em; opacity: 0.7; }
+  </style>
+  <script>
+    (function() {
+      if (!('speechSynthesis' in window)) return;
+      document.querySelectorAll('.pron-word').forEach(el => {
+        const speak = () => {
+          const word = el.dataset.word;
+          if (!word) return;
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(word);
+          u.lang = 'en-US';
+          u.rate = 0.9;
+          el.classList.add('playing');
+          u.onend = () => el.classList.remove('playing');
+          u.onerror = () => el.classList.remove('playing');
+          window.speechSynthesis.speak(u);
+        };
+        el.addEventListener('click', speak);
+        el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); speak(); } });
+      });
+    })();
+  </script>
+</body>
+</html>

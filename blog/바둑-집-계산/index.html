@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>바둑 집 계산하는 법 — 한국식 계가 순서와 덤 6.5집 — wowpia</title>
+  <meta name="description" content="대국이 끝난 뒤 집을 어떻게 세는지 막막한 초보를 위해 한국식 계가 순서를 정리했어요. 집과 사석, 덤 6.5집의 의미, 중국식 계산과의 차이까지 예시로 설명합니다.">
+  <link rel="canonical" href="https://wowpia.kr/blog/바둑-집-계산/">
+  <link rel="alternate" hreflang="ko" href="https://wowpia.kr/blog/바둑-집-계산/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="바둑 집 계산하는 법 — 한국식 계가 순서와 덤 6.5집">
+  <meta property="og:description" content="대국이 끝난 뒤 집을 어떻게 세는지 막막한 초보를 위해 한국식 계가 순서를 정리했어요. 집과 사석, 덤 6.5집의 의미, 중국식 계산과의 차이까지 예시로 설명합니다.">
+  <meta property="og:url" content="https://wowpia.kr/blog/바둑-집-계산/">
+  <meta property="og:image" content="https://wowpia.kr/og-image.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-23T00:00:00.000Z">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "바둑 집 계산하는 법 — 한국식 계가 순서와 덤 6.5집",
+  "description": "대국이 끝난 뒤 집을 어떻게 세는지 막막한 초보를 위해 한국식 계가 순서를 정리했어요. 집과 사석, 덤 6.5집의 의미, 중국식 계산과의 차이까지 예시로 설명합니다.",
+  "image": "https://wowpia.kr/og-image.png",
+  "datePublished": "2026-12-23T00:00:00.000Z",
+  "inLanguage": "ko",
+  "url": "https://wowpia.kr/blog/바둑-집-계산/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "wowpia",
+    "url": "https://wowpia.kr"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "wowpia"
+  }
+}
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#1D9E75">
+  <style>
+    :root {
+      --bg: #FAFAF7; --ink: #0F1419; --ink-soft: #3A3F47; --ink-mute: #7A828C;
+      --rule: #E5E5E0; --accent: #1D9E75; --accent-dark: #157A5A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink);
+      font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+
+    .nav {
+      max-width: 760px; margin: 0 auto; padding: 24px 24px 16px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-brand {
+      font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600;
+      color: var(--ink); text-decoration: none;
+    }
+    .nav-brand em { color: var(--accent); font-style: italic; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 32px 24px 80px; }
+
+    .post-meta {
+      color: var(--ink-mute); font-size: 13px; margin-bottom: 8px;
+      display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    }
+    .post-meta time { font-family: 'JetBrains Mono', monospace; }
+    .post-meta .tag {
+      padding: 2px 8px; background: var(--rule); border-radius: 4px;
+      font-size: 11px; font-weight: 600; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.4px;
+    }
+
+    article h1 {
+      font-family: 'Fraunces', serif; font-size: 38px; line-height: 1.2;
+      margin-bottom: 8px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em;
+    }
+    article .post-desc {
+      font-size: 18px; color: var(--ink-soft); margin: 8px 0 32px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--rule); line-height: 1.5;
+    }
+    article h2 {
+      font-family: 'Fraunces', serif; font-size: 26px; margin: 36px 0 12px;
+      font-weight: 600; color: var(--ink);
+    }
+    article h3 { font-size: 20px; margin: 28px 0 10px; font-weight: 600; }
+    article p { margin-bottom: 18px; color: var(--ink); }
+    article ul, article ol { margin-bottom: 18px; padding-left: 24px; }
+    article li { margin-bottom: 6px; }
+    article code {
+      background: #F1F0EA; padding: 2px 6px; border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent-dark);
+    }
+    article pre {
+      /* 밝은 배경: 바둑·오목 그림에서 ● 흑 / ○ 백 이 제 색으로 보이게 */
+      background: #F6F4EC; color: #1A1D22; border: 1px solid var(--rule); padding: 18px; border-radius: 8px;
+      margin: 18px 0; overflow-x: auto;
+    }
+    article pre code { background: transparent; color: inherit; padding: 0; font-size: 16px; line-height: 1.5; }
+    article table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 15px; display: block; overflow-x: auto; }
+    article th, article td { border: 1px solid var(--rule); padding: 8px 12px; text-align: left; vertical-align: top; }
+    article th { background: #F1F0EA; font-weight: 600; }
+    article blockquote {
+      border-left: 3px solid var(--accent); padding-left: 18px;
+      color: var(--ink-soft); font-style: italic; margin: 18px 0;
+    }
+    article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+
+    .post-list { list-style: none; padding: 0; }
+    .post-list li {
+      padding: 24px 0; border-bottom: 1px solid var(--rule);
+    }
+    .post-list li:last-child { border-bottom: none; }
+    .post-list a {
+      text-decoration: none; color: inherit; display: block;
+    }
+    .post-list a:hover .post-title { color: var(--accent); }
+    .post-title {
+      font-family: 'Fraunces', serif; font-size: 22px; line-height: 1.3;
+      margin: 6px 0; color: var(--ink); transition: color 0.15s;
+    }
+    .post-card-desc { color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
+
+    .footer {
+      max-width: 760px; margin: 0 auto; padding: 32px 24px;
+      border-top: 1px solid var(--rule); color: var(--ink-mute); font-size: 13px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }</style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">wow<em>pia</em></a>
+    <div class="nav-links">
+      <a href="/" >Home</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <span style="color:var(--ink-mute);font-size:12px">|</span>
+      <a href="/blog/" style="font-size:12px;color:var(--accent)">KO</a>
+      <a href="/blog/en/" style="font-size:12px;color:var(--ink-mute)">EN</a>
+      <a href="/blog/ja/" style="font-size:12px;color:var(--ink-mute)">JA</a>
+    </div>
+  </nav>
+  <main class="container">
+    <article>
+      <div class="post-meta">
+        <time datetime="2026-12-23">2026-12-23</time>
+        <span class="tag">바둑</span><span class="tag">계가</span><span class="tag">집 계산</span><span class="tag">덤</span><span class="tag">바둑 입문</span>
+        
+      </div>
+      <h1>바둑 집 계산하는 법 — 한국식 계가 순서와 덤 6.5집</h1>
+      <p class="post-desc">대국이 끝난 뒤 집을 어떻게 세는지 막막한 초보를 위해 한국식 계가 순서를 정리했어요. 집과 사석, 덤 6.5집의 의미, 중국식 계산과의 차이까지 예시로 설명합니다.</p>
+      <p><strong>핵심 요약</strong> 한국식 바둑에서는 &quot;내가 둘러싼 빈 점(집)&quot;과 &quot;내가 잡은 상대 돌(사석)&quot;을 더해 점수를 내요. 백은 나중에 두는 불리함을 보상받기 위해 19줄 기준으로 덤 6.5집을 더 받아요. 계가는 공배 메우기, 사석 정리, 집 세기의 세 단계로 하면 헷갈리지 않아요.</p>
+<h2>바둑의 승패는 집으로 정해요</h2>
+<p>바둑은 돌을 많이 잡은 사람이 아니라 <strong>집이 많은 사람</strong>이 이겨요. 집은 내 살아 있는 돌로 완전히 둘러싼 빈 점이에요. 상대 돌을 잡는 것도 점수에 들어가지만, 결국 모든 계산은 집 단위로 이루어져요.</p>
+<p>대국이 끝나는 시점은 두 사람이 &quot;이제 더 둘 곳이 없다&quot;고 합의할 때예요. 이후 판 위를 정리하고 집을 세는 과정을 <strong>계가</strong>라고 해요. 형세 차이가 커서 한쪽이 기권하면 계가 없이 끝나는데, 이것은 <strong>불계승</strong>이라고 불러요.</p>
+<h2>한국식 계산의 기본 공식</h2>
+<p>한국 규칙(한국기원 기준)의 계산은 이렇게 정리할 수 있어요.</p>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>흑</th>
+<th>백</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>집</td>
+<td>흑 돌로 둘러싼 빈 점 수</td>
+<td>백 돌로 둘러싼 빈 점 수</td>
+</tr>
+<tr>
+<td>사석</td>
+<td>흑이 따낸 백돌 + 흑 집 안의 죽은 백돌</td>
+<td>백이 따낸 흑돌 + 백 집 안의 죽은 흑돌</td>
+</tr>
+<tr>
+<td>덤</td>
+<td>없음</td>
+<td>6.5집 (19줄 기준)</td>
+</tr>
+<tr>
+<td>합계</td>
+<td>집 + 사석</td>
+<td>집 + 사석 + 덤</td>
+</tr>
+</tbody></table>
+<p>여기서 <strong>사석</strong>은 대국 중에 따낸 돌과, 대국이 끝났을 때 상대 집 안에 남아 있지만 살 수 없는 돌(죽은 돌)을 함께 가리켜요. 사석 하나는 한 집과 같은 가치를 가져요.</p>
+<h2>덤 6.5집은 왜 있을까요</h2>
+<p>바둑은 흑이 먼저 두기 때문에 흑이 조금 유리해요. 이 차이를 맞추기 위해 백에게 미리 주는 점수가 <strong>덤</strong>이에요. 현재 한국 프로 대국과 대부분의 공식 대국에서는 19줄 기준 6.5집을 써요.</p>
+<p>0.5집이 붙는 이유는 <strong>무승부를 없애기 위해서</strong>예요. 집은 항상 정수로 세기 때문에 덤에 0.5를 더하면 동점이 나올 수 없어요.</p>
+<p>덤은 판 크기와 규칙에 따라 달라요. 9줄이나 13줄 판에서는 대국 장소나 앱마다 덤을 다르게 정하는 경우가 많으니, 시작 전에 확인해 두면 좋아요. 실력 차이가 나는 사람끼리 두는 <strong>접바둑</strong>에서는 약한 쪽이 흑을 잡고 미리 돌을 몇 개 놓고 시작하며, 이때는 덤을 주지 않거나 따로 정하는 게 보통이에요.</p>
+<h2>계가 순서 세 단계</h2>
+<h3>1단계: 공배 메우기</h3>
+<p><strong>공배</strong>는 흑 집도 백 집도 아닌, 양쪽 돌 사이에 낀 빈 점이에요. 한국식 계산에서 공배는 누구의 점수도 아니에요. 그래도 공배를 남겨 두면 집의 경계가 흐려지니 서로 번갈아 돌을 놓아 모두 메워요. 공배를 메우다 보면 숨어 있던 단수가 드러날 때가 있으니, 대국이 끝났다고 방심하지 말고 차례를 지켜 메우세요.</p>
+<h3>2단계: 죽은 돌과 따낸 돌 정리</h3>
+<p>상대 집 안에 남아 있는 죽은 돌을 두 사람이 함께 확인하고 들어내요. 들어낸 돌은 대국 중에 따낸 돌과 합쳐 보관해요. 죽은 돌인지 의견이 다르면 실제로 이어서 두어 보며 확인하는 게 보통이에요.</p>
+<p>그다음 보관한 사석을 <strong>상대의 집 안에 메워 넣어요.</strong> 예를 들어 흑이 백돌 5개를 잡았다면, 그 백돌 5개를 백 집 안의 빈 점에 놓아요. 그러면 백 집이 5집 줄어드는데, 이것은 흑 점수를 5 더한 것과 같은 효과예요. 이렇게 하면 집만 세면 되니 계산이 단순해져요.</p>
+<h3>3단계: 집 세기</h3>
+<p>집 모양을 반듯하게 다듬어 세기 쉽게 만들어요. 보통 10집 단위로 직사각형 모양이 되도록 돌을 옮겨 정리해요. 이때 집의 크기가 바뀌지 않도록 두 사람이 함께 확인하는 게 예의예요. 마지막으로 흑 집과 백 집을 세고, 백에 덤을 더해 비교하면 끝이에요.</p>
+<h2>예시로 계산해 보기</h2>
+<p>19줄 대국이 끝나고 이런 결과가 나왔다고 해 볼게요.</p>
+<ul>
+<li>흑 집 58, 흑이 잡은 백돌(따낸 돌 + 죽은 돌) 7개</li>
+<li>백 집 52, 백이 잡은 흑돌 4개</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>집</th>
+<th>사석</th>
+<th>덤</th>
+<th>합계</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>흑</td>
+<td>58</td>
+<td>7</td>
+<td>0</td>
+<td>65</td>
+</tr>
+<tr>
+<td>백</td>
+<td>52</td>
+<td>4</td>
+<td>6.5</td>
+<td>62.5</td>
+</tr>
+</tbody></table>
+<p>흑이 65, 백이 62.5이므로 <strong>흑 2.5집 승</strong>이에요. 사석을 상대 집에 메워 넣는 방식으로 계산해도 결과는 똑같아요. 흑 집은 백이 잡은 흑돌 4개만큼 줄어 54, 백 집은 흑이 잡은 백돌 7개만큼 줄어 45가 되고, 54 대 45에 덤 6.5를 더하면 54 대 51.5로 역시 흑이 2.5집 앞서요.</p>
+<h2>중국식 계산과 무엇이 다른가요</h2>
+<p>중국 규칙은 <strong>집 + 판 위에 살아 있는 내 돌 수</strong>를 더하는 방식이에요. 따낸 돌의 수는 따로 세지 않아요. 그래서 공배를 메우는 것도 점수가 되고, 계산 방식에 맞춰 덤도 7.5집으로 정해져 있어요. 일본 규칙은 한국과 마찬가지로 집과 사석을 세는 방식이고 덤도 6.5집이에요.</p>
+<p>대부분의 대국에서는 어느 방식으로 계산해도 승패가 같거나 반 집 정도 차이가 나는 데 그쳐요. 다만 해외 바둑 사이트나 앱에서 둘 때는 어떤 규칙을 쓰는지 한 번 확인해 두면 결과를 이해하기 쉬워요.</p>
+<h2>자주 하는 실수</h2>
+<ul>
+<li><strong>공배를 집으로 세기</strong>: 한국식에서는 공배가 점수에 들어가지 않아요.</li>
+<li><strong>죽은 돌을 그냥 두고 세기</strong>: 상대 집 안의 죽은 돌은 들어내 사석으로 처리해야 해요.</li>
+<li><strong>사석을 내 집에 메우기</strong>: 사석은 상대 집에 메워 넣어요. 반대로 하면 점수가 거꾸로 계산돼요.</li>
+<li><strong>집 정리 중 크기 바꾸기</strong>: 돌을 옮길 때 경계선을 건드리지 않도록 조심하세요.</li>
+</ul>
+<h2>연습 방법</h2>
+<p>9줄 판으로 대국을 마친 뒤 직접 계가를 해 보는 게 가장 빨라요. 처음에는 공배 메우기, 사석 정리, 집 세기를 소리 내어 순서대로 해 보세요. 앱에서 둔다면 앱이 계산한 결과와 내가 센 결과를 비교해 보는 것도 좋은 연습이에요. 몇 번만 해 보면 대국 중에도 대략의 형세를 세는 눈이 생겨요.</p>
+<h2>자주 묻는 질문</h2>
+<h3>덤은 항상 6.5집인가요?</h3>
+<p>19줄 한국식 대국에서는 6.5집이 일반적이에요. 하지만 중국 규칙은 7.5집이고, 9줄·13줄이나 친선 대국에서는 다르게 정하기도 해요. 시작 전에 정해 두면 다툼이 없어요.</p>
+<h3>빅이 나오면 집은 어떻게 세나요?</h3>
+<p>빅은 흑과 백이 서로 잡지 못하고 함께 사는 모양이에요. 한국식 계산에서는 빅 안의 빈 점은 누구의 집으로도 세지 않아요.</p>
+<h3>계가 중에 상대가 죽은 돌이 아니라고 하면요?</h3>
+<p>서로 의견이 다르면 실제로 이어서 두어 보고 판단해요. 친선 대국이라면 그 장면을 함께 복기하며 왜 죽었는지 확인하는 것도 좋은 공부가 돼요.</p>
+<p>AI와 바둑을 두며 연습하고 싶다면 한수의 달인(<a href="https://omoki.wowpia.kr/)에서" target="_blank" rel="noopener noreferrer">https://omoki.wowpia.kr/)에서</a> 해 볼 수 있어요.</p>
+
+    </article>
+  </main>
+  <footer class="footer">
+    <div>© 2026 Info-Gate Inc. — wowpia</div>
+    <div><a href="https://wowpia.kr">wowpia.kr</a></div>
+  </footer>
+  <style>
+    .pron-word { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; background: #e0f2fe; color: #0369a1; border-radius: 4px; cursor: pointer; font-weight: 600; transition: background 0.15s, transform 0.1s; user-select: none; }
+    .pron-word:hover { background: #bae6fd; }
+    .pron-word:active { transform: scale(0.98); }
+    .pron-word.playing { background: #1d9e75; color: #fff; }
+    .pron-icon { font-size: 0.85em; opacity: 0.7; }
+  </style>
+  <script>
+    (function() {
+      if (!('speechSynthesis' in window)) return;
+      document.querySelectorAll('.pron-word').forEach(el => {
+        const speak = () => {
+          const word = el.dataset.word;
+          if (!word) return;
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(word);
+          u.lang = 'en-US';
+          u.rate = 0.9;
+          el.classList.add('playing');
+          u.onend = () => el.classList.remove('playing');
+          u.onerror = () => el.classList.remove('playing');
+          window.speechSynthesis.speak(u);
+        };
+        el.addEventListener('click', speak);
+        el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); speak(); } });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>체스 체크메이트 기본 패턴 5가지 — 칸 이름으로 익히는 마무리 — wowpia</title>
+  <meta name="description" content="백랭크 메이트, 퀸과 킹, 룩과 킹, 두 룩의 사다리 메이트, 스머더드 메이트까지 체스 입문자가 먼저 알아 둘 체크메이트 모양 다섯 가지를 실제 칸 배치로 설명해요.">
+  <link rel="canonical" href="https://wowpia.kr/blog/체스-체크메이트-패턴/">
+  <link rel="alternate" hreflang="ko" href="https://wowpia.kr/blog/체스-체크메이트-패턴/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="체스 체크메이트 기본 패턴 5가지 — 칸 이름으로 익히는 마무리">
+  <meta property="og:description" content="백랭크 메이트, 퀸과 킹, 룩과 킹, 두 룩의 사다리 메이트, 스머더드 메이트까지 체스 입문자가 먼저 알아 둘 체크메이트 모양 다섯 가지를 실제 칸 배치로 설명해요.">
+  <meta property="og:url" content="https://wowpia.kr/blog/체스-체크메이트-패턴/">
+  <meta property="og:image" content="https://wowpia.kr/og-image.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-23T00:00:00.000Z">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "체스 체크메이트 기본 패턴 5가지 — 칸 이름으로 익히는 마무리",
+  "description": "백랭크 메이트, 퀸과 킹, 룩과 킹, 두 룩의 사다리 메이트, 스머더드 메이트까지 체스 입문자가 먼저 알아 둘 체크메이트 모양 다섯 가지를 실제 칸 배치로 설명해요.",
+  "image": "https://wowpia.kr/og-image.png",
+  "datePublished": "2026-12-23T00:00:00.000Z",
+  "inLanguage": "ko",
+  "url": "https://wowpia.kr/blog/체스-체크메이트-패턴/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "wowpia",
+    "url": "https://wowpia.kr"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "wowpia"
+  }
+}
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#1D9E75">
+  <style>
+    :root {
+      --bg: #FAFAF7; --ink: #0F1419; --ink-soft: #3A3F47; --ink-mute: #7A828C;
+      --rule: #E5E5E0; --accent: #1D9E75; --accent-dark: #157A5A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink);
+      font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+
+    .nav {
+      max-width: 760px; margin: 0 auto; padding: 24px 24px 16px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-brand {
+      font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600;
+      color: var(--ink); text-decoration: none;
+    }
+    .nav-brand em { color: var(--accent); font-style: italic; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 32px 24px 80px; }
+
+    .post-meta {
+      color: var(--ink-mute); font-size: 13px; margin-bottom: 8px;
+      display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    }
+    .post-meta time { font-family: 'JetBrains Mono', monospace; }
+    .post-meta .tag {
+      padding: 2px 8px; background: var(--rule); border-radius: 4px;
+      font-size: 11px; font-weight: 600; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.4px;
+    }
+
+    article h1 {
+      font-family: 'Fraunces', serif; font-size: 38px; line-height: 1.2;
+      margin-bottom: 8px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em;
+    }
+    article .post-desc {
+      font-size: 18px; color: var(--ink-soft); margin: 8px 0 32px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--rule); line-height: 1.5;
+    }
+    article h2 {
+      font-family: 'Fraunces', serif; font-size: 26px; margin: 36px 0 12px;
+      font-weight: 600; color: var(--ink);
+    }
+    article h3 { font-size: 20px; margin: 28px 0 10px; font-weight: 600; }
+    article p { margin-bottom: 18px; color: var(--ink); }
+    article ul, article ol { margin-bottom: 18px; padding-left: 24px; }
+    article li { margin-bottom: 6px; }
+    article code {
+      background: #F1F0EA; padding: 2px 6px; border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent-dark);
+    }
+    article pre {
+      /* 밝은 배경: 바둑·오목 그림에서 ● 흑 / ○ 백 이 제 색으로 보이게 */
+      background: #F6F4EC; color: #1A1D22; border: 1px solid var(--rule); padding: 18px; border-radius: 8px;
+      margin: 18px 0; overflow-x: auto;
+    }
+    article pre code { background: transparent; color: inherit; padding: 0; font-size: 16px; line-height: 1.5; }
+    article table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 15px; display: block; overflow-x: auto; }
+    article th, article td { border: 1px solid var(--rule); padding: 8px 12px; text-align: left; vertical-align: top; }
+    article th { background: #F1F0EA; font-weight: 600; }
+    article blockquote {
+      border-left: 3px solid var(--accent); padding-left: 18px;
+      color: var(--ink-soft); font-style: italic; margin: 18px 0;
+    }
+    article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+
+    .post-list { list-style: none; padding: 0; }
+    .post-list li {
+      padding: 24px 0; border-bottom: 1px solid var(--rule);
+    }
+    .post-list li:last-child { border-bottom: none; }
+    .post-list a {
+      text-decoration: none; color: inherit; display: block;
+    }
+    .post-list a:hover .post-title { color: var(--accent); }
+    .post-title {
+      font-family: 'Fraunces', serif; font-size: 22px; line-height: 1.3;
+      margin: 6px 0; color: var(--ink); transition: color 0.15s;
+    }
+    .post-card-desc { color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
+
+    .footer {
+      max-width: 760px; margin: 0 auto; padding: 32px 24px;
+      border-top: 1px solid var(--rule); color: var(--ink-mute); font-size: 13px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }</style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">wow<em>pia</em></a>
+    <div class="nav-links">
+      <a href="/" >Home</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <span style="color:var(--ink-mute);font-size:12px">|</span>
+      <a href="/blog/" style="font-size:12px;color:var(--accent)">KO</a>
+      <a href="/blog/en/" style="font-size:12px;color:var(--ink-mute)">EN</a>
+      <a href="/blog/ja/" style="font-size:12px;color:var(--ink-mute)">JA</a>
+    </div>
+  </nav>
+  <main class="container">
+    <article>
+      <div class="post-meta">
+        <time datetime="2026-12-23">2026-12-23</time>
+        <span class="tag">체스</span><span class="tag">체크메이트</span><span class="tag">체스입문</span><span class="tag">엔드게임</span><span class="tag">체스전술</span>
+        
+      </div>
+      <h1>체스 체크메이트 기본 패턴 5가지 — 칸 이름으로 익히는 마무리</h1>
+      <p class="post-desc">백랭크 메이트, 퀸과 킹, 룩과 킹, 두 룩의 사다리 메이트, 스머더드 메이트까지 체스 입문자가 먼저 알아 둘 체크메이트 모양 다섯 가지를 실제 칸 배치로 설명해요.</p>
+      <p><strong>핵심 요약</strong> 체크메이트는 상대 킹이 체크를 받고 있고, 그 체크를 피하거나 막거나 잡을 방법이 하나도 없는 상태예요. 몇 가지 대표 모양을 눈에 익혀 두면 대국 중에 기회를 알아보기 쉬워지고, 반대로 내 킹이 같은 모양에 걸리는 것도 미리 막을 수 있어요. 아래 다섯 가지 패턴을 칸 이름과 함께 살펴볼게요.</p>
+<h2>체크메이트를 확인하는 세 가지 질문</h2>
+<p>어떤 체크가 메이트인지 판단할 때는 상대 입장에서 다음 세 가지를 차례로 확인해요.</p>
+<ol>
+<li><strong>피하기</strong>: 킹이 공격받지 않는 칸으로 움직일 수 있나?</li>
+<li><strong>막기</strong>: 체크하는 말과 킹 사이에 다른 말을 끼워 넣을 수 있나? (나이트의 체크는 막을 수 없어요)</li>
+<li><strong>잡기</strong>: 체크하는 말을 킹이나 다른 말로 잡을 수 있나?</li>
+</ol>
+<p>셋 다 &quot;아니요&quot;라면 체크메이트예요. 아래 예시도 모두 이 순서로 확인해 보세요.</p>
+<h2>패턴 1: 백랭크 메이트</h2>
+<h3>배치</h3>
+<ul>
+<li>흑: 킹 g8, 폰 f7·g7·h7</li>
+<li>백: 룩 e1 (판의 다른 말은 이 장면과 관계없다고 가정)</li>
+</ul>
+<p>백이 Re8을 두면 체크메이트예요.</p>
+<h3>왜 메이트일까</h3>
+<ul>
+<li><strong>피하기</strong>: 앞쪽 f7, g7, h7은 자기 폰이 막고 있어요. 옆의 f8은 룩이 공격하고, h8도 룩의 가로줄 위라서 갈 수 없어요.</li>
+<li><strong>막기</strong>: 룩과 킹 사이의 f8에 흑 말을 놓을 수 있다면 막을 수 있지만, 이 배치에서는 없어요.</li>
+<li><strong>잡기</strong>: e8의 룩을 잡을 흑 말이 없어요.</li>
+</ul>
+<p>캐슬링한 뒤 킹 앞 폰 세 개를 그대로 두는 경우가 많아서, 초보자 대국에서 아주 자주 나오는 모양이에요.</p>
+<h3>막는 방법</h3>
+<p>여유가 있을 때 h3(흑은 h6) 같은 폰 한 칸 전진으로 킹이 빠져나갈 칸을 만들어 두면 돼요. 또는 룩이나 퀸이 마지막 줄을 지키게 해도 돼요.</p>
+<h2>패턴 2: 퀸과 킹 메이트</h2>
+<h3>배치</h3>
+<ul>
+<li>흑: 킹 e8</li>
+<li>백: 킹 e6, 퀸 (어딘가에서 e7로 이동)</li>
+</ul>
+<p>백이 Qe7을 두면 체크메이트예요.</p>
+<h3>왜 메이트일까</h3>
+<ul>
+<li><strong>피하기</strong>: d8과 f8은 퀸이 대각선으로, d7과 f7은 퀸이 가로로 공격해요.</li>
+<li><strong>잡기</strong>: 킹이 e7의 퀸을 잡고 싶어도 e6의 백 킹이 지키고 있어서 잡을 수 없어요.</li>
+</ul>
+<p>핵심은 <strong>퀸이 상대 킹 바로 앞에 붙고, 내 킹이 그 퀸을 지키는 모양</strong>이에요. 같은 원리로 흑 킹 h8, 백 킹 g6일 때 Qg7이나 Qh7도 메이트가 돼요.</p>
+<h3>주의: 스테일메이트</h3>
+<p>흑 킹 h8, 백 킹 f7, 백 퀸 g6인 상태에서 흑 차례라면, 흑 킹은 체크를 받고 있지 않은데 갈 수 있는 칸이 하나도 없어요. 흑에게 다른 말이 없다면 이건 <strong>스테일메이트로 무승부</strong>예요. 퀸으로 상대 킹을 몰 때는 항상 상대에게 움직일 칸이 남아 있는지 확인해야 해요.</p>
+<h2>패턴 3: 룩과 킹 메이트</h2>
+<h3>배치</h3>
+<ul>
+<li>흑: 킹 e8</li>
+<li>백: 킹 e6, 룩 (어딘가에서 h8로 이동)</li>
+</ul>
+<p>백이 Rh8을 두면 체크메이트예요.</p>
+<h3>왜 메이트일까</h3>
+<ul>
+<li><strong>피하기</strong>: d7, e7, f7은 백 킹이 공격해요. f8은 룩이 공격하고, d8은 룩의 가로줄이 킹을 지나 이어지는 칸이라 갈 수 없어요.</li>
+<li><strong>막기·잡기</strong>: 흑에게 다른 말이 없으니 불가능해요.</li>
+</ul>
+<p>룩 메이트의 요령은 <strong>두 킹이 같은 세로줄에서 한 칸 띄우고 마주 보게 만든 뒤</strong> 룩으로 가장자리 줄을 체크하는 거예요. 이렇게 킹끼리 마주 보는 관계를 &quot;오포지션&quot;이라고 불러요. 처음에는 룩으로 상대 킹이 움직일 수 있는 구역을 한 줄씩 줄여 나가고, 내 킹을 가까이 데려오는 순서로 연습해요.</p>
+<h2>패턴 4: 두 룩의 사다리 메이트</h2>
+<h3>배치</h3>
+<ul>
+<li>흑: 킹 d8</li>
+<li>백: 룩 a7, 룩 (어딘가에서 h8로 이동)</li>
+</ul>
+<p>백이 Rh8을 두면 체크메이트예요. 이 경우에는 백 킹의 도움이 필요 없어요.</p>
+<h3>왜 메이트일까</h3>
+<ul>
+<li>a7의 룩이 7번째 줄 전체를 막고 있어서 c7, d7, e7로 올라올 수 없어요.</li>
+<li>h8의 룩이 8번째 줄을 체크하고 있어서 c8, e8로도 갈 수 없어요.</li>
+<li>h8의 룩은 흑 킹에서 멀리 떨어져 있어 잡히지 않아요.</li>
+</ul>
+<p>두 룩이 번갈아 한 줄씩 밀어붙이는 모습이 사다리를 오르는 것 같다고 해서 이런 이름이 붙었어요. 주의할 점은 상대 킹이 내 룩에 가까이 다가오면 룩을 반대편 끝으로 멀리 옮겨 두고 다시 이어 가야 한다는 거예요. 퀸과 룩, 또는 두 퀸으로도 같은 방식이 통해요.</p>
+<h2>패턴 5: 스머더드 메이트</h2>
+<h3>배치</h3>
+<ul>
+<li>흑: 킹 h8, 룩 g8, 폰 g7·h7</li>
+<li>백: 나이트 (어딘가에서 f7로 이동)</li>
+</ul>
+<p>백이 Nf7을 두면 체크메이트예요.</p>
+<h3>왜 메이트일까</h3>
+<ul>
+<li><strong>피하기</strong>: g8, g7, h7이 모두 흑 자기 말로 막혀 있어요.</li>
+<li><strong>막기</strong>: 나이트의 체크는 뛰어넘어 오는 공격이라 막을 수 없어요.</li>
+<li><strong>잡기</strong>: g8의 룩은 대각선으로 움직이지 못해 f7을 잡을 수 없어요.</li>
+</ul>
+<p>&quot;스머더드(smothered)&quot;는 숨이 막힌다는 뜻이에요. 자기 말에 둘러싸여 움직이지 못하는 킹을 나이트 하나로 끝내는 모양이라, 킹 주변을 너무 빽빽하게 막아 두는 것이 위험하다는 점을 잘 보여 줘요.</p>
+<h2>다섯 패턴 한눈에 보기</h2>
+<table>
+<thead>
+<tr>
+<th>패턴</th>
+<th>필요한 말</th>
+<th>핵심 모양</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>백랭크 메이트</td>
+<td>룩 또는 퀸</td>
+<td>자기 폰에 갇힌 킹의 마지막 줄 공격</td>
+</tr>
+<tr>
+<td>퀸과 킹</td>
+<td>퀸 + 킹</td>
+<td>킹이 지키는 퀸이 상대 킹에 붙음</td>
+</tr>
+<tr>
+<td>룩과 킹</td>
+<td>룩 + 킹</td>
+<td>킹끼리 마주 보고 룩이 가장자리 체크</td>
+</tr>
+<tr>
+<td>사다리 메이트</td>
+<td>룩 두 개</td>
+<td>한 룩이 줄을 막고 다른 룩이 체크</td>
+</tr>
+<tr>
+<td>스머더드 메이트</td>
+<td>나이트</td>
+<td>자기 말에 둘러싸인 킹</td>
+</tr>
+</tbody></table>
+<h2>자주 하는 실수</h2>
+<ul>
+<li><strong>체크만 하고 끝났다고 생각하기</strong>: 세 가지 질문(피하기·막기·잡기)을 모두 확인하지 않으면 상대가 쉽게 빠져나가요.</li>
+<li><strong>스테일메이트 만들기</strong>: 이기는 상황에서 상대 킹을 너무 꽉 조여서 무승부가 되는 경우가 많아요. 특히 퀸으로 몰 때 조심하세요.</li>
+<li><strong>지켜지지 않은 말로 붙기</strong>: 퀸이나 룩을 상대 킹 바로 옆에 놓았는데 아무도 지키지 않으면 그냥 잡혀요.</li>
+<li><strong>내 백랭크 잊기</strong>: 공격에 집중하다가 내 쪽 마지막 줄이 비어 있는 것을 놓치는 경우가 많아요.</li>
+</ul>
+<h2>연습 방법</h2>
+<ol>
+<li>실제 판이나 앱의 분석 모드에서 위 배치를 그대로 놓고, 메이트까지 두어 보세요.</li>
+<li>퀸과 킹, 룩과 킹 메이트는 상대 킹을 판 가운데에 두고 시작해서 시간 제한 없이 끝까지 몰아 보는 연습이 좋아요.</li>
+<li>대국이 끝난 뒤 기보를 다시 보면서 &quot;이 장면에 백랭크 메이트 기회가 있었나?&quot;처럼 패턴 이름으로 되짚어 보세요.</li>
+</ol>
+<h2>자주 묻는 질문</h2>
+<h3>킹과 나이트 하나만 남으면 이길 수 있나요?</h3>
+<p>상대 킹만 남아 있다면 킹과 나이트 하나로는 체크메이트를 만들 수 없어요. 그래서 이 경우는 무승부가 돼요. 비숍 하나만 남은 경우도 마찬가지예요.</p>
+<h3>체크메이트를 할 때 &quot;체크&quot;라고 말해야 하나요?</h3>
+<p>공식 규칙에서는 말할 의무가 없어요. 친선 대국에서 습관적으로 말하는 경우가 있을 뿐이에요.</p>
+<h3>퀸과 킹 메이트는 몇 수 안에 끝내야 하나요?</h3>
+<p>정해진 수는 없지만, 폰 이동이나 잡기 없이 양쪽이 50수씩 두면 무승부를 요구할 수 있는 50수 규칙이 있어요. 연습을 통해 그 안에 끝내는 순서를 익혀 두면 좋아요.</p>
+<p>패턴은 직접 판에 놓고 여러 번 두어 볼 때 오래 기억에 남아요. AI와 체스를 두며 연습하고 싶다면 한수의 달인(<a href="https://omoki.wowpia.kr/)에서" target="_blank" rel="noopener noreferrer">https://omoki.wowpia.kr/)에서</a> 해 볼 수 있어요.</p>
+
+    </article>
+  </main>
+  <footer class="footer">
+    <div>© 2026 Info-Gate Inc. — wowpia</div>
+    <div><a href="https://wowpia.kr">wowpia.kr</a></div>
+  </footer>
+  <style>
+    .pron-word { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; background: #e0f2fe; color: #0369a1; border-radius: 4px; cursor: pointer; font-weight: 600; transition: background 0.15s, transform 0.1s; user-select: none; }
+    .pron-word:hover { background: #bae6fd; }
+    .pron-word:active { transform: scale(0.98); }
+    .pron-word.playing { background: #1d9e75; color: #fff; }
+    .pron-icon { font-size: 0.85em; opacity: 0.7; }
+  </style>
+  <script>
+    (function() {
+      if (!('speechSynthesis' in window)) return;
+      document.querySelectorAll('.pron-word').forEach(el => {
+        const speak = () => {
+          const word = el.dataset.word;
+          if (!word) return;
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(word);
+          u.lang = 'en-US';
+          u.rate = 0.9;
+          el.classList.add('playing');
+          u.onend = () => el.classList.remove('playing');
+          u.onerror = () => el.classList.remove('playing');
+          window.speechSynthesis.speak(u);
+        };
+        el.addEventListener('click', speak);
+        el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); speak(); } });
+      });
+    })();
+  </script>
+</body>
+</html>

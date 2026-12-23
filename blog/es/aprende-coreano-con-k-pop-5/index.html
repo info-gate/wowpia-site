@@ -105,10 +105,14 @@
       font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent-dark);
     }
     article pre {
-      background: #1A1D22; color: #F1F0EA; padding: 18px; border-radius: 8px;
+      /* 밝은 배경: 바둑·오목 그림에서 ● 흑 / ○ 백 이 제 색으로 보이게 */
+      background: #F6F4EC; color: #1A1D22; border: 1px solid var(--rule); padding: 18px; border-radius: 8px;
       margin: 18px 0; overflow-x: auto;
     }
-    article pre code { background: transparent; color: inherit; padding: 0; font-size: 14px; }
+    article pre code { background: transparent; color: inherit; padding: 0; font-size: 16px; line-height: 1.5; }
+    article table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 15px; display: block; overflow-x: auto; }
+    article th, article td { border: 1px solid var(--rule); padding: 8px 12px; text-align: left; vertical-align: top; }
+    article th { background: #F1F0EA; font-weight: 600; }
     article blockquote {
       border-left: 3px solid var(--accent); padding-left: 18px;
       color: var(--ink-soft); font-style: italic; margin: 18px 0;
