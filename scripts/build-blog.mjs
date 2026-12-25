@@ -43,6 +43,29 @@ function escape(s) {
   return String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 }
 
+// 한수의 달인 '배우기' 강의로 가는 안내 칸 (ko 게임 글 끝 · 2026-12-25 대표 승인)
+const LEARN_GAMES = [
+  { tags: ['오목', '렌주'], slug: 'omok', name: '오목' },
+  { tags: ['장기'], slug: 'janggi', name: '장기' },
+  { tags: ['바둑'], slug: 'baduk', name: '바둑' },
+  { tags: ['체스'], slug: 'chess', name: '체스' },
+];
+function learnBoxHtml(post) {
+  if (post.lang !== 'ko') return '';
+  const tags = post.tags || [];
+  const games = LEARN_GAMES.filter(g => g.tags.some(t => tags.includes(t)));
+  if (games.length === 0 && !tags.includes('보드게임')) return '';
+  const one = games.length === 1 ? games[0] : null;
+  const href = one ? `https://omoki.wowpia.kr/learn/${one.slug}` : 'https://omoki.wowpia.kr/learn';
+  const title = one ? `${one.name}, 그림과 연습 문제로 차근차근` : '오목·장기·바둑·체스, 그림과 연습 문제로 차근차근';
+  return `
+      <aside class="learn-box">
+        <p class="learn-title">${title}</p>
+        <p class="learn-desc">한수의 달인 '배우기'에서 입문 8강과 초급 8강을 무료로 볼 수 있어요. 한 강은 3~5분이면 끝나요.</p>
+        <a class="learn-link" href="${href}" target="_blank" rel="noopener">강의 보러 가기 →</a>
+      </aside>`;
+}
+
 function loadPosts() {
   if (!existsSync(POSTS_DIR)) return [];
   const files = readdirSync(POSTS_DIR).filter(f => f.endsWith('.md'));
@@ -284,11 +307,15 @@ function renderPost(post, allPosts) {
       </div>
       <h1>${escape(post.title)}</h1>
       ${post.description ? `<p class="post-desc">${escape(post.description)}</p>` : ''}
-      ${html}
+      ${html}${learnBoxHtml(post)}
     </article>
   </main>
   ${footerHtml()}
   <style>
+    .learn-box { margin: 40px 0 8px; padding: 20px 22px; border: 1px solid var(--rule); border-radius: 12px; background: #fff; }
+    .learn-box .learn-title { margin: 0; font-weight: 700; font-size: 17px; color: var(--ink); }
+    .learn-box .learn-desc { margin: 6px 0 12px; font-size: 15px; color: var(--ink-soft); line-height: 1.6; }
+    .learn-box .learn-link { font-weight: 600; }
     .pron-word { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; background: #e0f2fe; color: #0369a1; border-radius: 4px; cursor: pointer; font-weight: 600; transition: background 0.15s, transform 0.1s; user-select: none; }
     .pron-word:hover { background: #bae6fd; }
     .pron-word:active { transform: scale(0.98); }
