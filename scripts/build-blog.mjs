@@ -61,7 +61,7 @@ function learnBoxHtml(post) {
   return `
       <aside class="learn-box">
         <p class="learn-title">${title}</p>
-        <p class="learn-desc">한수의 달인 '배우기'에서 입문부터 중급까지 24강을 무료로 볼 수 있어요. 한 강은 3~5분이면 끝나요.</p>
+        <p class="learn-desc">한수의 달인 '배우기'에서 입문부터 고급까지 32강을 무료로 볼 수 있어요. 한 강은 3~5분이면 끝나요.</p>
         <a class="learn-link" href="${href}" target="_blank" rel="noopener">강의 보러 가기 →</a>
       </aside>`;
 }
