@@ -8,6 +8,7 @@ slug: how-to-read-an-hwp-file
 translationKey: how-to-read-hwp-file-on-windows
 primaryKeyword: "how to read hwp file on windows"
 secondaryKeywords: ["open hwp file on windows", "hwp viewer for windows", "hwp to pdf windows", "hancom viewer free download", "hwp file opener", "view hwp without hancom"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 To read an HWP file on Windows, your fastest solution is **Hancom Office Viewer** — a free, official viewer from the makers of the HWP format. You can also convert the file to PDF online, open it through Google Docs, or use LibreOffice. None of these options cost anything, and each takes under five minutes to set up.
@@ -126,7 +127,7 @@ Many HWP documents arrive through messaging apps and email — and you're often 
 
 If you also need to open HWP files on an iPhone or Android device, **OpenDocs** is a free mobile app that supports HWP natively alongside PDF, DOCX, and XLSX. No conversion step, no workarounds. It's widely used across South Korea, Japan, and Southeast Asia, where HWP documents appear regularly in professional and academic life.
 
-For a step-by-step walkthrough specific to iPhone, this guide covers three working methods in detail: [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/how-to-open-hwp-files-on/).
+For a step-by-step walkthrough specific to iPhone, this guide covers three working methods in detail: [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/en/how-to-open-hwp-files-on/).
 
 ---
 

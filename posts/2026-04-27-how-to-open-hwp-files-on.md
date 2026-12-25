@@ -8,6 +8,7 @@ slug: how-to-open-hwp-files-on
 translationKey: 아이폰-hwp-파일-열기
 primaryKeyword: "아이폰 hwp 파일 열기"
 secondaryKeywords: ["open hwp on iphone", "hwp file viewer ios", "hwp to pdf iphone", "hancom viewer iphone", "view korean documents iphone", "hwp mobile app"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 You can open HWP files on your iPhone right now — no desktop, no conversion service, and no subscription required. The fastest way is to use a dedicated mobile document viewer app like OpenDocs, which reads HWP natively on iOS.

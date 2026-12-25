@@ -8,6 +8,7 @@ slug: aprende-coreano-con-k-pop-5
 translationKey: aprende-coreano-con-k-pop
 primaryKeyword: "aprende coreano con K-pop"
 secondaryKeywords: ["aprender coreano para principiantes", "coreano con música", "hangul para fans kpop", "pronunciación coreana", "aprender idiomas con música"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 Sí, se puede aprender coreano con K-pop, y no es solo un mito de fans. La música activa la memoria emocional, mejora la pronunciación y construye vocabulario de forma orgánica. Pero hay una diferencia real entre escuchar canciones en bucle y progresar en el idioma de verdad.
@@ -121,6 +122,6 @@ Empieza con el Hangul. Elige una canción que ya conozcas bien. Trabaja la letra
 
 ## 📱 Descarga Barolingo Korean
 
-👉 [**wowpia.kr/k**](https://wowpia.kr/k) — Instala con un clic
+👉 [**Google Play**](https://play.google.com/store/apps/details?id=com.barolingo.korean) — Instala con un clic
 
 [Google Play](https://play.google.com/store/apps/details?id=com.barolingo.korean) · [App Store](https://apps.apple.com/app/id6765983772)

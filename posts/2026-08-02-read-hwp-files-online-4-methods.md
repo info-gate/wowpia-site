@@ -108,7 +108,7 @@ Native apps process HWP files directly on your device. There's no upload step, n
 
 **OpenDocs** is a free document viewer for iOS and Android that supports HWP files along with PDF, DOCX, and XLSX. It's built for mobile users who regularly deal with Korean document formats — the kind of app you install once and reach for whenever an unfamiliar file attachment shows up.
 
-For a step-by-step walkthrough of opening HWP files on an iPhone specifically, [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/how-to-open-hwp-files-on/) covers the full process.
+For a step-by-step walkthrough of opening HWP files on an iPhone specifically, [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/en/how-to-open-hwp-files-on/) covers the full process.
 
 ---
 

@@ -8,6 +8,7 @@ slug: nail-salon-crm-retain-more-clients
 translationKey: nail-salon-crm
 primaryKeyword: "nail salon crm"
 secondaryKeywords: ["nail salon client management", "beauty salon scheduling software", "appointment reminder for nail salon", "solo nail technician tools", "salon rebooking system", "no-show prevention", "client retention salon"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 A nail salon CRM helps you track clients, automate appointment reminders, and build steady repeat business — all from one place. For solo nail technicians and small studios, the right CRM is the difference between a fully booked calendar and a stream of forgotten clients.

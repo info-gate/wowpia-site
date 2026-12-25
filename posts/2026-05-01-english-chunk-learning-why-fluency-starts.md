@@ -8,6 +8,7 @@ slug: english-chunk-learning-why-fluency-starts
 translationKey: english-chunk-learning
 primaryKeyword: "english chunk learning"
 secondaryKeywords: ["lexical chunks", "chunk-based learning", "english fluency", "segmented listening", "shadowing practice", "formulaic language", "english speaking skills"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 English chunk learning is the practice of memorizing and using natural word combinations — like "give it a shot" or "as far as I know" — rather than individual words. It's one of the fastest and most research-backed ways to sound natural, think in English, and finally hold a real conversation with confidence.

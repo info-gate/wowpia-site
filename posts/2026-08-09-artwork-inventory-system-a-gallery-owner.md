@@ -8,6 +8,7 @@ slug: artwork-inventory-system-a-gallery-owner
 translationKey: artwork-inventory-system
 primaryKeyword: "artwork inventory system"
 secondaryKeywords: ["art collection management", "gallery management software", "artwork tracking software", "art inventory database", "artwork catalog", "exhibition tracking"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 An **artwork inventory system** is a structured database that records every detail about each piece in a gallery's collection — from acquisition cost and provenance to exhibition history and current location. Without one, galleries lose time, make avoidable errors, and struggle to scale.

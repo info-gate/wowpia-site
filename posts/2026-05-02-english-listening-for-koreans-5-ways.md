@@ -8,6 +8,7 @@ slug: english-listening-for-koreans-5-ways
 translationKey: english-listening-for-koreans
 primaryKeyword: "english listening for koreans"
 secondaryKeywords: ["improve english listening skills", "connected speech english", "chunk listening method", "english listening practice", "korean english learner tips", "english listening comprehension"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 English listening is the #1 struggle for Korean learners — and it's not a talent problem. The gap between what you study and what you can actually hear comes down to your training method. Here's how to close it.

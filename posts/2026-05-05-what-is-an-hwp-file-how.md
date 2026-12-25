@@ -8,6 +8,7 @@ slug: what-is-an-hwp-file-how
 translationKey: what-is-hwp-file
 primaryKeyword: "what is hwp file"
 secondaryKeywords: ["hwp file format", "open hwp file on mobile", "hwp viewer", "hancom hwp", "hwp vs docx", "hwp file android", "hwp file iphone"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 An **HWP file** is a proprietary word processing document created by Hancom Office, a South Korean software company. Think of it as Korea's equivalent of Microsoft Word — except it's deeply embedded in government, education, and business workflows across the country.
@@ -76,7 +77,7 @@ The free, open-source LibreOffice suite includes partial HWP support. It works r
 ### 4. Mobile HWP Viewer Apps
 For mobile users who just need to **view** (not edit) HWP files, dedicated viewer apps are the fastest and most practical option. Apps like **OpenDocs** support HWP along with PDF, DOCX, and XLSX — all in one free app — making them ideal when you're on the go and need to quickly read a document.
 
-If you specifically need to open HWP files on an iPhone, check out this step-by-step walkthrough: [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/how-to-open-hwp-files-on/).
+If you specifically need to open HWP files on an iPhone, check out this step-by-step walkthrough: [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/en/how-to-open-hwp-files-on/).
 
 ---
 

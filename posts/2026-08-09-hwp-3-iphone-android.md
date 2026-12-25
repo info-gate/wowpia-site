@@ -8,6 +8,7 @@ slug: hwp-3-iphone-android
 translationKey: hwp
 primaryKeyword: "hwp ファイル"
 secondaryKeywords: ["hwp 開き方", "hwpファイル 開けない", "ハンコムオフィス", "hwpx ファイル", "韓国文書 スマホ", "文書ビューア 無料"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 hwpファイルは、韓国の文書作成ソフト「ハンコムオフィス」が作る独自フォーマットです。PDFやWordとは構造がまったく異なるため、対応アプリがないとスマホでは一切開けません。しかし、iPhone・Android両対応の無料ビューアアプリをインストールするだけで、受け取ったその場でレイアウトを保ったまま閲覧できます。
@@ -64,7 +65,7 @@ iPhoneはAppleのファイル管理が厳格なため、hwpファイルの扱い
 
 ファイルが外部サーバーにアップロードされないため、個人情報や社外秘が含まれる文書でも安心して使えます。
 
-iPhoneでのhwpファイルの詳しい開き方は、[How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/how-to-open-hwp-files-on/)でも手順を画像付きで解説しています。
+iPhoneでのhwpファイルの詳しい開き方は、[How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/en/how-to-open-hwp-files-on/)でも手順を画像付きで解説しています。
 
 ### 方法2：オンラインコンバーターでPDFに変換する
 

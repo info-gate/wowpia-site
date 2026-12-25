@@ -8,6 +8,7 @@ slug: the-21-day-habit-myth-debunked
 translationKey: 21-day-habit-myth
 primaryKeyword: "21 day habit myth"
 secondaryKeywords: ["habit formation science", "how long to form a habit", "66 day habit", "habit loop", "behavior change", "habit automaticity", "daily habit tracker"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 The 21-day habit myth is false. Research shows it takes an average of **66 days** to form a new habit — not 21 — and anywhere from 18 to 254 days depending on the person and the behavior.

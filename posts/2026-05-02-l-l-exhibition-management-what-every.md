@@ -8,6 +8,7 @@ slug: l-l-exhibition-management-what-every
 translationKey: ll-exhibition-management
 primaryKeyword: "l&l exhibition management"
 secondaryKeywords: ["exhibition management software", "gallery operations", "art exhibition planning", "exhibition logistics", "artwork management", "gallery management system"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 Running a professional art exhibition requires systems, not just vision. L&L exhibition management brings a structured, end-to-end approach to gallery shows — and understanding how it works can meaningfully upgrade how you plan, execute, and close every exhibition you run.

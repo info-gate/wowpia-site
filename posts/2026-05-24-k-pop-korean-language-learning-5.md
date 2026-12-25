@@ -8,6 +8,7 @@ slug: k-pop-korean-language-learning-5
 translationKey: k-pop-korean-language-learning
 primaryKeyword: "K-pop Korean language learning"
 secondaryKeywords: ["learn Korean through K-pop", "Korean for K-pop fans", "how to learn Korean from music", "Korean pronunciation practice", "Hangul for beginners", "K-drama Korean learning", "Korean listening practice"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 K-pop Korean language learning works — and it can work faster than most traditional methods. If you already listen to Korean music every day, you have a head start most textbook students don't. Here's how to turn that passion into real fluency.
@@ -151,6 +152,6 @@ Your favorite songs have been teaching you Korean this whole time. Now it's time
 
 ## 📱 Download Barolingo Korean
 
-👉 [**wowpia.kr/k**](https://wowpia.kr/k) — One-tap install
+👉 [**Google Play**](https://play.google.com/store/apps/details?id=com.barolingo.korean) — One-tap install
 
 [Google Play](https://play.google.com/store/apps/details?id=com.barolingo.korean) · [App Store](https://apps.apple.com/app/id6765983772)

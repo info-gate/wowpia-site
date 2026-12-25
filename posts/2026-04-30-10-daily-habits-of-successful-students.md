@@ -8,6 +8,7 @@ slug: 10-daily-habits-of-successful-students
 translationKey: daily-habits-of-students
 primaryKeyword: "daily habits of students"
 secondaryKeywords: ["student daily routine", "morning routine for students", "good habits for college students", "study habits", "student productivity", "habit tracking for students"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 The daily habits of students who consistently perform well — academically and mentally — come down to a handful of repeatable behaviors, not raw talent or willpower. Structure your day around a few key routines, and almost everything else improves.

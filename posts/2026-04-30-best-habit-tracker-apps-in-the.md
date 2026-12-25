@@ -8,6 +8,7 @@ slug: best-habit-tracker-apps-in-the
 translationKey: best-habit-tracker-app-uk
 primaryKeyword: "best habit tracker app uk"
 secondaryKeywords: ["habit tracking app uk", "mood and habit tracker", "AI habit tracker uk", "best habit building app 2026", "daily habit tracker"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 The best habit tracker apps in the UK right now include Moodva, Habitica, Streaks, and Finch — but the right choice depends on your goals, lifestyle, and how much behavioural insight you want from your data.

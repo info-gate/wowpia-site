@@ -8,6 +8,7 @@ slug: apple-pdf-viewer-on-iphone-what
 translationKey: apple-pdf-viewer-iphone
 primaryKeyword: "apple pdf viewer iphone"
 secondaryKeywords: ["iphone pdf reader", "ios pdf viewer", "view pdf on iphone", "open pdf on iphone", "pdf viewer ios", "iphone document viewer", "best pdf app iphone"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 The iPhone has a built-in PDF viewer — Apple's Files app, Safari, and Mail can all open PDFs without any extra download. But if you regularly deal with HWP, DOCX, or complex formatted files, Apple's native tool hits a wall fast.
@@ -64,7 +65,7 @@ Here's where things get complicated, particularly for users in South Korea, Japa
 
 HWP is South Korea's dominant office document format, used by government agencies, universities, and businesses nationwide. Apple's native viewer cannot open HWP files at all — you'll see an error or a blank screen.
 
-If you regularly receive HWP documents from Korean sources, the built-in viewer simply isn't an option. For a detailed walkthrough of your alternatives, [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/how-to-open-hwp-files-on/) covers the topic thoroughly.
+If you regularly receive HWP documents from Korean sources, the built-in viewer simply isn't an option. For a detailed walkthrough of your alternatives, [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/en/how-to-open-hwp-files-on/) covers the topic thoroughly.
 
 ### Unreliable DOCX and XLSX Rendering
 

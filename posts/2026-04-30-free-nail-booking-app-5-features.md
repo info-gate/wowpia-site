@@ -8,6 +8,7 @@ slug: free-nail-booking-app-5-features
 translationKey: free-nail-booking-app
 primaryKeyword: "free nail booking app"
 secondaryKeywords: ["nail salon scheduling app", "nail appointment app", "booking software for nail techs", "client management for nail salons", "nail salon CRM app"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 The short answer: yes, solid free nail booking apps exist — and the right one handles appointments, client records, and revenue tracking without charging a monthly fee. But not every free tool is built for how a solo nail studio actually runs.

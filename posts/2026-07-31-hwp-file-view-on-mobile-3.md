@@ -62,7 +62,7 @@ OpenDocs is a free app available on both iOS and Android that handles HWP files 
 
 On iPhone, if the "Open With" menu doesn't show your app, go to the Files app, long-press the HWP file, and choose "Share" → then select the app. On Android, tap the file in your file manager and choose your viewer from the intent picker.
 
-For a deeper walkthrough of the iPhone-specific steps, [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/how-to-open-hwp-files-on/) covers the process in detail.
+For a deeper walkthrough of the iPhone-specific steps, [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/en/how-to-open-hwp-files-on/) covers the process in detail.
 
 ---
 

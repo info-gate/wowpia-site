@@ -208,6 +208,8 @@ const SHARED_CSS = `
     }`;
 
 const LANG_LABELS = { ko: '한국어', en: 'English', ja: '日本語' };
+// 목록에 보일 글이 있는 언어만 메뉴·sitemap 에 노출 (12-26 AdSense: 보드게임 외 글 noindex 후 빈 언어 목록 숨김)
+let ACTIVE_LANGS = ['ko', 'en', 'ja'];
 
 function navHtml(activePage = 'blog', lang = 'ko') {
   const blogIndex = lang === 'ko' ? '/blog/' : `/blog/${lang}/`;
@@ -216,10 +218,8 @@ function navHtml(activePage = 'blog', lang = 'ko') {
     <div class="nav-links">
       <a href="/" ${activePage === 'home' ? 'aria-current="page"' : ''}>Home</a>
       <a href="${blogIndex}" ${activePage === 'blog' ? 'aria-current="page"' : ''}>Blog</a>
-      <span style="color:var(--ink-mute);font-size:12px">|</span>
-      <a href="/blog/" style="font-size:12px;color:${lang === 'ko' ? 'var(--accent)' : 'var(--ink-mute)'}">KO</a>
-      <a href="/blog/en/" style="font-size:12px;color:${lang === 'en' ? 'var(--accent)' : 'var(--ink-mute)'}">EN</a>
-      <a href="/blog/ja/" style="font-size:12px;color:${lang === 'ja' ? 'var(--accent)' : 'var(--ink-mute)'}">JA</a>
+      ${ACTIVE_LANGS.length > 1 ? `<span style="color:var(--ink-mute);font-size:12px">|</span>
+      ${ACTIVE_LANGS.map(l => `<a href="${l === 'ko' ? '/blog/' : `/blog/${l}/`}" style="font-size:12px;color:${lang === l ? 'var(--accent)' : 'var(--ink-mute)'}">${l.toUpperCase()}</a>`).join('\n      ')}` : ''}
     </div>
   </nav>`;
 }
@@ -291,7 +291,7 @@ function renderPost(post, allPosts) {
     "inLanguage": post.lang,
     "url": url,
     "publisher": { "@type": "Organization", "name": "wowpia", "url": SITE_URL },
-    "author": { "@type": "Organization", "name": "wowpia" },
+    "author": { "@type": "Organization", "name": "wowpia 편집팀 · Info-Gate Inc.", "url": `${SITE_URL}/infogate/` },
   }, null, 2)}
   </script>${SHARED_HEAD}
   <style>${SHARED_CSS}</style>
@@ -302,6 +302,7 @@ function renderPost(post, allPosts) {
     <article>
       <div class="post-meta">
         <time datetime="${dateStr}">${dateStr}</time>
+        <span class="byline">글 · <a href="/infogate/">wowpia 편집팀 ((주)인포게이트)</a></span>
         ${(post.tags || []).map(t => `<span class="tag">${escape(t)}</span>`).join('')}
         ${translations.length > 0 ? translations.map(t => `<a href="${t.urlPath}" class="tag" style="background:var(--accent-soft,#d8f3e6);color:var(--accent-dark)">${LANG_LABELS[t.lang]}</a>`).join('') : ''}
       </div>
@@ -312,6 +313,8 @@ function renderPost(post, allPosts) {
   </main>
   ${footerHtml()}
   <style>
+    .byline { font-size: 13px; color: var(--ink-mute); }
+    .byline a { color: inherit; }
     .learn-box { margin: 40px 0 8px; padding: 20px 22px; border: 1px solid var(--rule); border-radius: 12px; background: #fff; }
     .learn-box .learn-title { margin: 0; font-weight: 700; font-size: 17px; color: var(--ink); }
     .learn-box .learn-desc { margin: 6px 0 12px; font-size: 15px; color: var(--ink-soft); line-height: 1.6; }
@@ -364,7 +367,7 @@ function renderIndex(posts, lang = 'ko') {
   }).join('') || `<li style="color:var(--ink-mute);text-align:center;padding:60px 0;">No posts yet in ${LANG_LABELS[lang]}.</li>`;
 
   const indexUrl = lang === 'ko' ? `${SITE_URL}/blog/` : `${SITE_URL}/blog/${lang}/`;
-  const titleByLang = { ko: 'Blog — wowpia', en: 'Blog — wowpia', ja: 'ブログ — wowpia' };
+  const titleByLang = { ko: '블로그 — wowpia', en: 'Blog (English) — wowpia', ja: 'ブログ — wowpia' };
   const descByLang = {
     ko: 'wowpia 블로그 — 앱 출시 노트, 개발 일기, 사용 팁.',
     en: 'wowpia blog — app release notes, dev journal, how-to tips.',
@@ -444,7 +447,7 @@ function renderSitemap(posts) {
     { loc: `${SITE_URL}/blog/`, hreflang: 'ko' },
     { loc: `${SITE_URL}/blog/en/`, hreflang: 'en' },
     { loc: `${SITE_URL}/blog/ja/`, hreflang: 'ja' },
-  ];
+  ].filter(u => !u.hreflang || ACTIVE_LANGS.includes(u.hreflang));
 
   // post URLs with hreflang alternates
   const postsByKey = {};
@@ -480,6 +483,7 @@ function main() {
   const posts = loadPosts();
   console.log(`▶ ${posts.length} posts loaded`);
   const listed = posts.filter(p => !p.noindex);
+  ACTIVE_LANGS = ['ko', 'en', 'ja'].filter(l => l === 'ko' || listed.some(p => p.lang === l));
 
   // 개별 post HTML — lang 별 디렉토리
   for (const post of posts) {
@@ -495,7 +499,10 @@ function main() {
   for (const lang of ['ko', 'en', 'ja']) {
     const dir = lang === 'ko' ? OUT_DIR : resolve(OUT_DIR, lang);
     if (!existsSync(dir)) mkdirSync(dir, { recursive: true });
-    writeFileSync(resolve(dir, 'index.html'), renderIndex(listed, lang));
+    let indexHtml = renderIndex(listed, lang);
+    // 보일 글이 없는 언어 목록: 주소는 남기되 검색에서 뺌
+    if (!ACTIVE_LANGS.includes(lang)) indexHtml = indexHtml.replace('<title>', '<meta name="robots" content="noindex, follow">\n  <title>');
+    writeFileSync(resolve(dir, 'index.html'), indexHtml);
     writeFileSync(resolve(dir, 'rss.xml'), renderRSS(listed, lang));
     console.log(`  ✓ /blog/${lang === 'ko' ? '' : lang + '/'} + rss.xml`);
   }

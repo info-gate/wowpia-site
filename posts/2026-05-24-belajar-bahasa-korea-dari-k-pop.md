@@ -8,6 +8,7 @@ slug: belajar-bahasa-korea-dari-k-pop
 translationKey: aprende-coreano-con-k-pop
 primaryKeyword: "aprende coreano con K-pop"
 secondaryKeywords: ["belajar bahasa Korea dengan K-pop", "cara belajar bahasa Korea", "Korean language learning", "K-pop untuk belajar bahasa Korea", "belajar Korea untuk pemula"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 Belajar bahasa Korea dengan K-pop bukan sekadar strategi belajar yang menyenangkan — ini adalah pendekatan berbasis ilmu kognitif yang terbukti mempercepat penguasaan kosakata, pelafalan, dan pemahaman budaya secara bersamaan. Jutaan fans K-pop di seluruh dunia, dari Indonesia hingga Amerika Latin yang mencari *aprende coreano con K-pop*, sudah membuktikan bahwa playlist favoritmu adalah buku pelajaran paling efektif yang pernah ada.
@@ -133,6 +134,6 @@ Mulailah dari lagu yang sudah kamu cintai. Satu frasa. Satu hari. Satu langkah k
 
 ## 📱 Unduh Barolingo Korean
 
-👉 [**wowpia.kr/k**](https://wowpia.kr/k) — Instal sekali klik
+👉 [**Google Play**](https://play.google.com/store/apps/details?id=com.barolingo.korean) — Instal sekali klik
 
 [Google Play](https://play.google.com/store/apps/details?id=com.barolingo.korean) · [App Store](https://apps.apple.com/app/id6765983772)

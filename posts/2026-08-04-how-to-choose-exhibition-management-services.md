@@ -8,6 +8,7 @@ slug: how-to-choose-exhibition-management-services
 translationKey: exhibition-management-services
 primaryKeyword: "exhibition management services"
 secondaryKeywords: ["gallery management software", "art exhibition planning", "artwork inventory management", "art show management", "gallery scheduling software", "exhibition logistics"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 Exhibition management services help gallery owners plan, coordinate, and track every phase of a show — from artwork intake and scheduling to sales reporting and artist payouts. The right platform saves dozens of hours per exhibition cycle and significantly reduces costly errors.

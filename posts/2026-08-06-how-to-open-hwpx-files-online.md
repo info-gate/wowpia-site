@@ -8,6 +8,7 @@ slug: how-to-open-hwpx-files-online
 translationKey: open-hwpx-file-online
 primaryKeyword: "open hwpx file online"
 secondaryKeywords: ["hwpx viewer online", "hwpx file reader", "open hwpx on mobile", "hwpx to pdf", "hwp vs hwpx", "hancom office alternative", "view hwpx without software"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 You can open an HWPX file online using a browser-based converter, a compatible mobile document app, or by converting it to PDF first. No paid software required — all three methods are free and work on any device.
@@ -79,7 +80,7 @@ A purpose-built document viewer processes the HWPX format locally on your device
 
 **OpenDocs** is a free mobile viewer built specifically for formats that mainstream apps ignore — including HWPX, HWP, PDF, DOCX, and XLSX. It's available for both iOS and Android, and it handles Korean documents (including those with special fonts and form layouts) more accurately than most general-purpose apps.
 
-If you're on an iPhone and often deal with Korean document formats, the workflow covered in [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/how-to-open-hwp-files-on/) applies directly to HWPX files as well — the process is nearly identical.
+If you're on an iPhone and often deal with Korean document formats, the workflow covered in [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/en/how-to-open-hwp-files-on/) applies directly to HWPX files as well — the process is nearly identical.
 
 ### Step-by-step: opening an HWPX file from email on mobile
 

@@ -8,6 +8,7 @@ slug: nail-salon-management-5-systems-every
 translationKey: nail-salon-management
 primaryKeyword: "nail salon management"
 secondaryKeywords: ["solo nail salon", "client retention", "salon booking system", "no-show prevention", "salon revenue tracking", "appointment management", "nail technician tips"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 Effective nail salon management comes down to five things: organized scheduling, strong client records, no-show prevention, revenue tracking, and rebooking systems. Get these right and your solo business runs smoother — even without extra staff.

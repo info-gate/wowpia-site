@@ -8,6 +8,7 @@ slug: daily-habit-planner-template-build-habits
 translationKey: daily-habit-planner-template
 primaryKeyword: "daily habit planner template"
 secondaryKeywords: ["habit tracker template", "daily routine planner", "habit stacking", "habit tracking system", "productivity planner", "habit formation", "daily planner printable"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 A well-designed daily habit planner template gives you three things: clarity on what to track, a low-friction check-in process, and a visual record that makes quitting feel costly. Most people don't fail at habits because they lack willpower — they fail because their system is too complicated.

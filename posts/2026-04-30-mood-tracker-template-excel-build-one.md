@@ -8,6 +8,7 @@ slug: mood-tracker-template-excel-build-one
 translationKey: mood-tracker-template-excel
 primaryKeyword: "mood tracker template excel"
 secondaryKeywords: ["mood tracking spreadsheet", "daily mood log", "emotion tracker template", "habit tracker excel", "mood journal template", "free mood tracker"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 A mood tracker template in Excel is one of the fastest ways to start logging your emotional patterns — no apps, no subscriptions, just a spreadsheet you control. Here's everything you need to build one that actually works.

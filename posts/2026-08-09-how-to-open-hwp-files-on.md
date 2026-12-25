@@ -5,7 +5,7 @@ description: "Got an HWP file you can't open? Learn how to open HWP files on iPh
 tags: ["HWPFile", "OpenDocs", "HWPViewer", "HangulDocument", "DocumentViewer", "MobileOffice", "HWP"]
 noindex: true
 lang: en
-slug: how-to-open-hwp-files-on
+slug: how-to-open-hwp-files-on-2
 translationKey: hwp-file-how-to-open
 primaryKeyword: "hwp file how to open"
 secondaryKeywords: ["open hwp file on android", "open hwp file on iphone", "hwp file viewer", "hwp to pdf", "open hwp without hangul", "hangul document viewer", "hwp file format"]
@@ -42,7 +42,7 @@ OpenDocs is a free iOS app that reads HWP files directly — no conversion neede
 
 OpenDocs handles the character encoding and font rendering that trips up most generic viewers. For iPhone users who regularly receive HWP files, it's the most friction-free option available.
 
-For a deeper walkthrough of iPhone-specific scenarios — including how to handle HWP files sent over KakaoTalk — check out [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/how-to-open-hwp-files-on/).
+For a deeper walkthrough of iPhone-specific scenarios — including how to handle HWP files sent over KakaoTalk — check out [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/en/how-to-open-hwp-files-on/).
 
 ### Alternative: Convert first, then open
 

@@ -8,6 +8,7 @@ slug: how-to-change-default-pdf-viewer
 translationKey: change-default-pdf-viewer-iphone
 primaryKeyword: "change default pdf viewer iphone"
 secondaryKeywords: ["open pdf in different app iphone", "ios default app settings", "iphone pdf viewer app", "pdf app iphone", "ios share sheet pdf", "best pdf viewer iphone"]
+noindex: true  # 2026-12-26 AdSense 재심사: 보드게임 외 주제는 검색·목록에서 뺌 (URL 유지, 되돌리기 쉬움)
 ---
 
 iPhone doesn't let you set a default PDF viewer through Settings — but with a few simple tricks built into iOS, you can control exactly which app opens your PDFs every single time.
@@ -108,7 +109,7 @@ Not every PDF app integrates cleanly with iOS. Here's a quick checklist for eval
 
 One thing worth noting: if your document workflow includes Korean HWP files, Japanese office formats, or XLSX spreadsheets alongside PDFs, a multi-format viewer saves you from installing three or four separate apps. OpenDocs covers PDF, HWP, DOCX, and XLSX in one free app — so the Share Sheet routes every document type to one place regardless of format.
 
-If HWP files are part of your regular workflow, the steps in [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/how-to-open-hwp-files-on/) cover the exact process for that format specifically.
+If HWP files are part of your regular workflow, the steps in [How to Open HWP Files on iPhone: 3 Easy Methods](https://wowpia.kr/blog/en/how-to-open-hwp-files-on/) cover the exact process for that format specifically.
 
 ## Troubleshooting: Your PDF App Isn't Showing in Share Sheet
 
