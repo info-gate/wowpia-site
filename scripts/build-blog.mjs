@@ -215,7 +215,8 @@ const LANG_LABELS = { ko: '한국어', en: 'English', ja: '日本語' };
 let ACTIVE_LANGS = ['ko', 'en', 'ja'];
 
 function navHtml(activePage = 'blog', lang = 'ko') {
-  const blogIndex = lang === 'ko' ? '/blog/' : `/blog/${lang}/`;
+  // 목록 페이지가 없는 언어(es·id 등)는 한국어 목록으로
+  const blogIndex = ACTIVE_LANGS.includes(lang) && lang !== 'ko' ? `/blog/${lang}/` : '/blog/';
   return `<nav class="nav">
     <a class="nav-brand" href="/">wow<em>pia</em></a>
     <div class="nav-links">
@@ -467,6 +468,8 @@ function renderSitemap(posts) {
     { loc: `${SITE_URL}/blog/en/`, hreflang: 'en' },
     { loc: `${SITE_URL}/blog/ja/`, hreflang: 'ja' },
   ].filter(u => !u.hreflang || ACTIVE_LANGS.includes(u.hreflang));
+  // 회사 소개·문의·방침 — 심사·검색에 운영 주체가 보이도록 (12-26)
+  for (const p of ['infogate/', 'inquiry/', 'privacy/', 'terms/']) indexUrls.push({ loc: `${SITE_URL}/${p}`, hreflang: null });
 
   // post URLs with hreflang alternates
   const postsByKey = {};
