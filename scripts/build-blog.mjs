@@ -533,8 +533,19 @@ function main() {
   const home = readFileSync(homePath, 'utf-8');
   const guideHtml = `<ul class="guide-list">\n${guides.map(p => `        <li><time>${p.date.toISOString().slice(0, 10)}</time><a href="${p.urlPath}">${escape(p.title)}</a><p>${escape(p.description)}</p></li>`).join('\n')}\n      </ul>`;
   const nextHome = home.replace(/<!-- GUIDES:START -->[\s\S]*?<!-- GUIDES:END -->/, `<!-- GUIDES:START -->\n      ${guideHtml}\n      <!-- GUIDES:END -->`);
-  if (nextHome !== home) writeFileSync(homePath, nextHome);
-  console.log(`  ✓ / 보드게임 가이드 ${guides.length}개`);
+  // 첫 화면 게임별 칸: 게임마다 글 수 + 최신 글 2개 + 무료 강의 링크 (2026-12-26)
+  const gameCards = LEARN_GAMES.map(g => {
+    const ps = listed.filter(p => p.lang === 'ko' && p.tags.some(t => g.tags.includes(t)));
+    // 이 게임만 다룬 글을 먼저 (여러 게임을 함께 다룬 글은 뒤로)
+    const only = p => LEARN_GAMES.filter(x => p.tags.some(t => x.tags.includes(t))).length === 1;
+    const picked = [...ps.filter(only), ...ps.filter(p => !only(p))];
+    const items = picked.slice(0, 2).map(p => `<li><a href="${p.urlPath}">${escape(p.title)}</a></li>`).join('');
+    return `        <li><h3>${g.name}</h3><p class="count">가이드 ${ps.length}편</p><ul>${items}</ul><a class="learn" href="https://omoki.wowpia.kr/learn/${g.slug}" target="_blank" rel="noopener">${g.name} 무료 강의 32강 →</a></li>`;
+  }).join('\n');
+  const gamesHtml = `<ul class="game-cards">\n${gameCards}\n      </ul>`;
+  const nextHome2 = nextHome.replace(/<!-- GAMES:START -->[\s\S]*?<!-- GAMES:END -->/, `<!-- GAMES:START -->\n      ${gamesHtml}\n      <!-- GAMES:END -->`);
+  if (nextHome2 !== home) writeFileSync(homePath, nextHome2);
+  console.log(`  ✓ / 보드게임 가이드 ${guides.length}개 · 게임별 칸 ${LEARN_GAMES.length}개`);
 
   // 통합 sitemap (모든 언어)
   writeFileSync(resolve(ROOT, 'sitemap.xml'), renderSitemap(listed));

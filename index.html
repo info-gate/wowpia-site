@@ -231,6 +231,17 @@
       letter-spacing: -1px;
     }
     .section-head h2 em { font-style: italic; color: var(--accent); font-weight: 500; }
+    .game-cards { list-style: none; padding: 0; margin: 36px auto 0; max-width: 980px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: left; }
+    .game-cards li { background: #fff; border: 1px solid var(--rule, #E5E2D8); border-radius: 12px; padding: 18px 18px 16px; display: flex; flex-direction: column; }
+    .game-cards h3 { font-size: 19px; margin: 0 0 4px; }
+    .game-cards .count { font-size: 12.5px; color: var(--ink-mute); margin: 0 0 10px; }
+    .game-cards ul { list-style: none; padding: 0; margin: 0 0 12px; flex: 1; }
+    .game-cards ul li { border: 0; padding: 0; background: none; display: block; margin: 0 0 8px; font-size: 14px; line-height: 1.5; }
+    .game-cards ul a { color: var(--ink-soft); text-decoration: none; }
+    .game-cards ul a:hover { color: var(--accent); }
+    .game-cards .learn { font-size: 13.5px; font-weight: 600; color: var(--accent-dark); text-decoration: none; }
+    @media (max-width: 860px) { .game-cards { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .game-cards { grid-template-columns: 1fr; } .hero { padding: 48px 0 40px; } }
     .guide-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
     .guide-list li { border: 1px solid var(--rule, #E5E2D8); border-radius: 12px; padding: 18px 20px; background: #fff; }
     .guide-list a { color: inherit; text-decoration: none; font-weight: 600; line-height: 1.5; display: block; }
@@ -428,6 +439,7 @@
     <div class="wrap">
       <a href="/" class="logo">wow<em>pia</em></a>
       <div class="nav-links">
+        <a href="#guides">보드게임 가이드</a>
         <a href="#mobile" class="hide-mobile">앱</a>
         <a href="#saas" class="hide-mobile">웹 서비스</a>
         <a href="/blog/" class="hide-mobile">블로그</a>
@@ -436,20 +448,51 @@
     </div>
   </nav>
 
-  <!-- Hero -->
+  <!-- Hero (2026-12-26 보드게임 가이드 중심으로 개편) -->
   <section class="hero">
     <div class="wrap">
-      <div class="hero-eyebrow">wowpia.kr · Engineering everyday wonder</div>
-      <h1>매일 쓰는 앱과 서비스,<br/><em>한 곳에서.</em></h1>
-      <p class="sub">영어·한국어 학습부터 네일샵 CRM, 습관 트래커, 문서 뷰어, 갤러리 CRM, 폐쇄형 마켓까지 — wowpia가 만든 도구를 한 곳에서 만나보세요.</p>
-      <p class="sub-ko">오목·장기·바둑·체스 게임 앱 한수의 달인도 wowpia가 만들고 운영합니다.</p>
+      <div class="hero-eyebrow">wowpia 보드게임 가이드</div>
+      <h1>오목·장기·바둑·체스,<br/><em>규칙부터 차근차근.</em></h1>
+      <p class="sub">처음 배우는 분이 자주 헷갈리는 규칙과 기초 수법을, 직접 그린 판 그림과 함께 정리합니다. 궁금한 게임을 골라 읽거나, 무료 강의로 순서대로 배워 보세요.</p>
+      <p class="sub-ko">wowpia는 (주)인포게이트가 운영하며, 보드게임 앱 한수의 달인과 여러 앱·웹 서비스를 만듭니다.</p>
+      <!-- GAMES:START -->
+      <ul class="game-cards">
+        <li><h3>오목</h3><p class="count">가이드 3편</p><ul><li><a href="/blog/오목-렌주-차이/">오목과 렌주, 고모쿠는 무엇이 다를까 — 같은 다섯 줄, 다른 규칙</a></li><li><a href="/blog/ai-대국-복기/">AI와 대국하며 실력 늘리는 법 — 복기 습관 만들기</a></li></ul><a class="learn" href="https://omoki.wowpia.kr/learn/omok" target="_blank" rel="noopener">오목 무료 강의 32강 →</a></li>
+        <li><h3>장기</h3><p class="count">가이드 7편</p><ul><li><a href="/blog/장기-포-활용/">장기 포 잘 쓰는 법: 다리 만들기와 포 길 막기</a></li><li><a href="/blog/장기-기물-움직임/">장기 기물 움직임 정리: 궁·사·차·포·마·상·졸 한 번에 익히기</a></li></ul><a class="learn" href="https://omoki.wowpia.kr/learn/janggi" target="_blank" rel="noopener">장기 무료 강의 32강 →</a></li>
+        <li><h3>바둑</h3><p class="count">가이드 6편</p><ul><li><a href="/blog/바둑-기본-규칙/">바둑 규칙 처음부터 — 활로, 따내기, 착수금지, 패 정리</a></li><li><a href="/blog/바둑-사활-기초/">바둑 사활 기초 — 두 눈이 있어야 사는 이유와 기본 모양</a></li></ul><a class="learn" href="https://omoki.wowpia.kr/learn/baduk" target="_blank" rel="noopener">바둑 무료 강의 32강 →</a></li>
+        <li><h3>체스</h3><p class="count">가이드 6편</p><ul><li><a href="/blog/체스-규칙-특수규칙/">체스 말 움직임과 특수 규칙 3가지 — 캐슬링·앙파상·프로모션</a></li><li><a href="/blog/체스-무승부-규칙/">체스 무승부 규칙 정리 — 스테일메이트부터 50수 규칙까지</a></li></ul><a class="learn" href="https://omoki.wowpia.kr/learn/chess" target="_blank" rel="noopener">체스 무료 강의 32강 →</a></li>
+      </ul>
+      <!-- GAMES:END -->
       <div class="hero-actions">
-        <a href="#mobile" class="btn primary">서비스 둘러보기 →</a>
-        <a href="/infogate/" class="btn ghost">인포게이트 (회사 소개)</a>
+        <a href="#guides" class="btn primary">최신 가이드 보기 →</a>
+        <a href="/blog/" class="btn ghost">블로그 전체</a>
+        <a href="#apps" class="btn ghost">앱·서비스 둘러보기</a>
       </div>
     </div>
   </section>
 
+  <!-- 보드게임 가이드 최신 글 (build-blog.mjs 가 GUIDES 표시 사이를 채움) -->
+  <section class="section" id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>최신 <em>가이드.</em></h2>
+        </div>
+        <p class="cat-desc">오목·장기·바둑·체스를 처음 배우는 분을 위한 규칙과 기초 안내. wowpia가 직접 정리해 블로그에 올리고 있어요.</p>
+      </div>
+      <!-- GUIDES:START -->
+      <ul class="guide-list">
+        <li><time>2026-12-26</time><a href="/blog/장기-포-활용/">장기 포 잘 쓰는 법: 다리 만들기와 포 길 막기</a><p>장기 포는 넘을 기물인 &#39;다리&#39;가 있어야 힘을 써요. 내 포에 다리를 놓는 방법, 상대 포의 길을 끊는 방법, 포 장군을 푸는 순서, 포가 강해지고 약해지는 때를 예시와 함께 정리했어요.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/ai-대국-복기/">AI와 대국하며 실력 늘리는 법 — 복기 습관 만들기</a><p>AI와 여러 판을 둬도 실력이 제자리라면 복기 습관을 점검해 보세요. 진 판을 다시 보는 순서, 실수 노트 쓰는 법, 난이도를 단계적으로 올리는 방법을 정리했어요.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/바둑-기본-규칙/">바둑 규칙 처음부터 — 활로, 따내기, 착수금지, 패 정리</a><p>바둑을 처음 배우는 분을 위해 활로와 따내기, 착수금지, 패까지 기본 규칙을 순서대로 정리했어요. 그림으로 모양을 보며 실제 대국에서 헷갈리는 부분을 짚어 봅니다.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/바둑-사활-기초/">바둑 사활 기초 — 두 눈이 있어야 사는 이유와 기본 모양</a><p>바둑에서 돌이 사는 조건인 두 눈을 그림과 함께 설명해요. 가짜 눈을 구별하는 법, 일자 3집과 굽은 4집 같은 기본 모양의 급소, 초보가 자주 하는 실수까지 정리했어요.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/바둑-집-계산/">바둑 집 계산하는 법 — 한국식 계가 순서와 덤 6.5집</a><p>대국이 끝난 뒤 집을 어떻게 세는지 막막한 초보를 위해 한국식 계가 순서를 정리했어요. 집과 사석, 덤 6.5집의 의미, 중국식 계산과의 차이까지 예시로 설명합니다.</p></li>
+        <li><time>2026-12-23</time><a href="/blog/바둑-초보-원칙/">바둑 초보가 정석보다 먼저 알아야 할 원칙 6가지</a><p>정석을 외우기 전에 알아 두면 대국이 훨씬 편해지는 바둑 기본 원칙 6가지를 정리했어요. 귀부터 두는 이유, 단수 확인, 연결과 끊음, 약한 돌 돌보기를 예시와 함께 설명합니다.</p></li>
+      </ul>
+      <!-- GUIDES:END -->
+      <p style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn ghost" href="/blog/">블로그 전체 보기 →</a><a class="btn ghost" href="https://omoki.wowpia.kr/learn">한수의 달인 무료 강의 (네 게임 입문부터 고급까지 128강) →</a></p>
+    </div>
+  </section>
 
   <!-- Apps section -->
   <section class="section" id="apps">
@@ -562,29 +605,6 @@
         </article>
 
       </div>
-    </div>
-  </section>
-
-  <!-- 보드게임 가이드 최신 글 (build-blog.mjs 가 GUIDES 표시 사이를 채움) -->
-  <section class="section" id="guides">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <h2>Board game <em>guides.</em></h2>
-        </div>
-        <p class="cat-desc">오목·장기·바둑·체스를 처음 배우는 분을 위한 규칙과 기초 안내. wowpia가 직접 정리해 블로그에 올리고 있어요.</p>
-      </div>
-      <!-- GUIDES:START -->
-      <ul class="guide-list">
-        <li><time>2026-12-26</time><a href="/blog/장기-포-활용/">장기 포 잘 쓰는 법: 다리 만들기와 포 길 막기</a><p>장기 포는 넘을 기물인 &#39;다리&#39;가 있어야 힘을 써요. 내 포에 다리를 놓는 방법, 상대 포의 길을 끊는 방법, 포 장군을 푸는 순서, 포가 강해지고 약해지는 때를 예시와 함께 정리했어요.</p></li>
-        <li><time>2026-12-23</time><a href="/blog/ai-대국-복기/">AI와 대국하며 실력 늘리는 법 — 복기 습관 만들기</a><p>AI와 여러 판을 둬도 실력이 제자리라면 복기 습관을 점검해 보세요. 진 판을 다시 보는 순서, 실수 노트 쓰는 법, 난이도를 단계적으로 올리는 방법을 정리했어요.</p></li>
-        <li><time>2026-12-23</time><a href="/blog/바둑-기본-규칙/">바둑 규칙 처음부터 — 활로, 따내기, 착수금지, 패 정리</a><p>바둑을 처음 배우는 분을 위해 활로와 따내기, 착수금지, 패까지 기본 규칙을 순서대로 정리했어요. 그림으로 모양을 보며 실제 대국에서 헷갈리는 부분을 짚어 봅니다.</p></li>
-        <li><time>2026-12-23</time><a href="/blog/바둑-사활-기초/">바둑 사활 기초 — 두 눈이 있어야 사는 이유와 기본 모양</a><p>바둑에서 돌이 사는 조건인 두 눈을 그림과 함께 설명해요. 가짜 눈을 구별하는 법, 일자 3집과 굽은 4집 같은 기본 모양의 급소, 초보가 자주 하는 실수까지 정리했어요.</p></li>
-        <li><time>2026-12-23</time><a href="/blog/바둑-집-계산/">바둑 집 계산하는 법 — 한국식 계가 순서와 덤 6.5집</a><p>대국이 끝난 뒤 집을 어떻게 세는지 막막한 초보를 위해 한국식 계가 순서를 정리했어요. 집과 사석, 덤 6.5집의 의미, 중국식 계산과의 차이까지 예시로 설명합니다.</p></li>
-        <li><time>2026-12-23</time><a href="/blog/바둑-초보-원칙/">바둑 초보가 정석보다 먼저 알아야 할 원칙 6가지</a><p>정석을 외우기 전에 알아 두면 대국이 훨씬 편해지는 바둑 기본 원칙 6가지를 정리했어요. 귀부터 두는 이유, 단수 확인, 연결과 끊음, 약한 돌 돌보기를 예시와 함께 설명합니다.</p></li>
-      </ul>
-      <!-- GUIDES:END -->
-      <p style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn ghost" href="/blog/">블로그 전체 보기 →</a><a class="btn ghost" href="https://omoki.wowpia.kr/learn">한수의 달인 무료 강의 (네 게임 입문부터 고급까지 128강) →</a></p>
     </div>
   </section>
 
