@@ -230,7 +230,7 @@ function navHtml(activePage = 'blog', lang = 'ko') {
 function footerHtml() {
   return `<footer class="footer">
     <div>© ${new Date().getFullYear()} Info-Gate Inc. — wowpia</div>
-    <div><a href="/infogate/">회사 소개</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/inquiry/">문의</a> · <a href="https://wowpia.kr">wowpia.kr</a></div>
+    <div><a href="/infogate/">회사 소개</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/terms/">이용약관</a> · <a href="/inquiry/">문의</a> · <a href="https://wowpia.kr">wowpia.kr</a></div>
   </footer>`;
 }
 

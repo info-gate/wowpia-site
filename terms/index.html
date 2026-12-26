@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이용약관 · (주)인포게이트 Info-Gate Inc.</title>
+  <meta name="description" content="(주)인포게이트가 운영하는 웹사이트 wowpia.kr 이용약관입니다.">
+  <link rel="canonical" href="https://wowpia.kr/terms/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1e5aa8">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="이용약관 · (주)인포게이트">
+  <meta property="og:description" content="(주)인포게이트 웹사이트 wowpia.kr 이용약관.">
+  <meta property="og:url" content="https://wowpia.kr/terms/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --brand: #1e5aa8;
+      --brand-dark: #17457f;
+      --ink: #0F1419;
+      --ink-soft: #3A3F47;
+      --ink-mute: #7A828C;
+      --rule: #E5E5E0;
+      --bg: #FAFAF7;
+      --bg-alt: #F1F3F7;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Noto Sans KR', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    nav.site {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--rule);
+      background: rgba(250,250,247,0.92);
+      backdrop-filter: blur(8px);
+      position: sticky; top: 0; z-index: 10;
+    }
+    nav.site .wrap { max-width: 1100px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand-link { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand-link img { display: block; height: 34px; width: auto; }
+    .nav-back { color: var(--ink-soft); text-decoration: none; font-size: 13.5px; font-weight: 500; }
+    .nav-back:hover { color: var(--brand); }
+
+    /* Header */
+    header.doc { padding: 56px 0 32px; border-bottom: 1px solid var(--rule); }
+    .eyebrow {
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--brand);
+      margin-bottom: 12px;
+    }
+    header.doc h1 {
+      font-family: 'Fraunces', serif;
+      font-weight: 400;
+      font-size: clamp(32px, 5vw, 44px);
+      letter-spacing: -1px;
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    header.doc .meta { color: var(--ink-mute); font-size: 14px; margin-top: 12px; }
+    header.doc .meta strong { color: var(--ink-soft); font-weight: 600; margin-right: 6px; }
+    header.doc .meta span + span { margin-left: 20px; padding-left: 20px; border-left: 1px solid var(--rule); }
+    @media (max-width: 560px) {
+      header.doc .meta span + span { margin-left: 0; padding-left: 0; border-left: 0; display: block; margin-top: 6px; }
+    }
+
+    /* Content */
+    article { padding: 40px 0 60px; }
+    article h2 {
+      font-family: 'Fraunces', serif;
+      font-weight: 500;
+      font-size: 24px;
+      letter-spacing: -0.3px;
+      margin-top: 44px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--brand);
+      display: inline-block;
+    }
+    article h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+    article p, article li { font-size: 15px; color: var(--ink-soft); }
+    article p { margin-bottom: 12px; }
+    article ul, article ol { padding-left: 22px; margin-bottom: 14px; }
+    article li { margin-bottom: 6px; }
+    article strong { color: var(--ink); font-weight: 600; }
+    article a { color: var(--brand); text-decoration: none; border-bottom: 1px solid transparent; }
+    article a:hover { border-bottom-color: var(--brand); }
+
+    .apps-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 14px 0 18px;
+      font-size: 14px;
+    }
+    .apps-table th, .apps-table td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--rule); }
+    .apps-table th { background: var(--bg-alt); font-weight: 700; color: var(--ink); font-size: 12.5px; letter-spacing: 0.3px; }
+    .apps-table tr:last-child td { border-bottom: none; }
+    .apps-table code { font-family: 'Menlo','Consolas',monospace; font-size: 12.5px; color: var(--ink-soft); background: var(--bg-alt); padding: 2px 6px; border-radius: 4px; }
+
+    .callout {
+      background: var(--bg-alt);
+      border-left: 3px solid var(--brand);
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: var(--ink-soft);
+    }
+    .callout strong { color: var(--brand-dark); }
+
+    .contact-card {
+      background: #fff;
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin: 24px 0 8px;
+    }
+    .contact-card .row { display: flex; gap: 8px; padding: 6px 0; font-size: 14px; }
+    .contact-card .row .k { min-width: 140px; color: var(--ink-mute); font-weight: 600; font-size: 13px; }
+    .contact-card .row .v { color: var(--ink); }
+    .contact-card a { color: var(--brand); }
+    @media (max-width: 480px) {
+      .contact-card .row { flex-direction: column; gap: 2px; }
+    }
+
+    .history {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--rule);
+      font-size: 13px;
+      color: var(--ink-mute);
+    }
+    .history strong { color: var(--ink-soft); }
+
+    footer {
+      padding: 40px 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-mute);
+      border-top: 1px solid var(--rule);
+      background: #fff;
+    }
+    footer a { color: var(--ink-mute); text-decoration: underline; margin: 0 6px; }
+    footer a:hover { color: var(--brand); }
+
+    /* TOC */
+    .toc {
+      background: #fff;
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin: 24px 0 8px;
+      font-size: 14px;
+    }
+    .toc .toc-title { font-weight: 700; color: var(--ink); margin-bottom: 8px; font-size: 13px; letter-spacing: 0.5px; text-transform: uppercase; }
+    .toc ol { padding-left: 20px; margin: 0; columns: 2; column-gap: 30px; }
+    @media (max-width: 560px) { .toc ol { columns: 1; } }
+    .toc li { margin-bottom: 4px; color: var(--ink-soft); }
+    .toc a { color: var(--ink-soft); text-decoration: none; }
+    .toc a:hover { color: var(--brand); }
+  </style>
+</head>
+<body>
+
+  <nav class="site">
+    <div class="wrap">
+      <a href="/" class="brand-link" aria-label="Info-Gate Inc. Home">
+        <img src="../icons/infogate-logo.svg" alt="INFOGATE" width="150" height="34">
+      </a>
+      <a href="/infogate/" class="nav-back">← 회사 소개로</a>
+    </div>
+  </nav>
+
+  <header class="doc">
+    <div class="wrap">
+      <div class="eyebrow">Terms of Use · 이용약관</div>
+      <h1>wowpia.kr 웹사이트<br>이용약관</h1>
+      <div class="meta">
+        <span><strong>시행일:</strong>2026년 12월 26일</span>
+      </div>
+    </div>
+  </header>
+
+  <article>
+    <div class="wrap">
+      <div class="callout">
+        이 약관은 주식회사 인포게이트(이하 "회사")가 운영하는 웹사이트 <strong>wowpia.kr</strong>(블로그 포함, 이하 "사이트")를 이용할 때 적용됩니다. 회사의 각 앱·서비스(예: 한수의 달인 omoki.wowpia.kr)는 서비스마다 따로 공개한 이용약관을 따릅니다.
+      </div>
+
+      <h2 id="t1">제1조 (목적)</h2>
+      <p>이 약관은 회사가 사이트에서 제공하는 회사·서비스 소개, 블로그 글 등 정보 제공 서비스(이하 "서비스")의 이용 조건과 절차, 회사와 이용자의 권리·의무를 정하는 것을 목적으로 합니다.</p>
+
+      <h2 id="t2">제2조 (용어의 뜻)</h2>
+      <ul>
+        <li>"이용자"란 이 약관에 따라 사이트를 방문하여 서비스를 이용하는 모든 사람을 말합니다.</li>
+        <li>"콘텐츠"란 회사가 사이트에 게시한 글, 그림, 사진, 표, 디자인 등 모든 자료를 말합니다.</li>
+      </ul>
+
+      <h2 id="t3">제3조 (약관의 게시와 개정)</h2>
+      <ul>
+        <li>회사는 이 약관을 사이트 하단에 연결하여 누구나 볼 수 있도록 게시합니다.</li>
+        <li>회사는 관련 법령을 위반하지 않는 범위에서 이 약관을 개정할 수 있으며, 개정할 때는 시행일과 개정 내용을 시행일 7일 전부터 이 페이지에 알립니다. 이용자에게 불리한 개정은 30일 전부터 알립니다.</li>
+      </ul>
+
+      <h2 id="t4">제4조 (서비스의 제공과 변경)</h2>
+      <ul>
+        <li>사이트는 회원가입 없이 누구나 무료로 이용할 수 있습니다.</li>
+        <li>회사는 운영상·기술상 필요에 따라 서비스의 내용을 바꾸거나 일부를 중단할 수 있습니다.</li>
+        <li>사이트에는 광고(예: Google AdSense)가 게재될 수 있습니다. 광고와 관련된 정보 처리는 <a href="/privacy/#s13">개인정보처리방침 13항</a>을 따릅니다.</li>
+      </ul>
+
+      <h2 id="t5">제5조 (콘텐츠의 권리)</h2>
+      <ul>
+        <li>사이트의 콘텐츠에 대한 저작권과 그 밖의 권리는 회사 또는 정당한 권리자에게 있습니다.</li>
+        <li>이용자는 개인적·비영리 목적으로 콘텐츠를 열람할 수 있으며, 출처(wowpia.kr)와 링크를 밝히는 범위에서 일부를 인용할 수 있습니다.</li>
+        <li>회사의 사전 동의 없이 콘텐츠를 복제·배포·전송·수정하거나 상업적으로 이용해서는 안 됩니다.</li>
+      </ul>
+
+      <h2 id="t6">제6조 (이용자의 의무)</h2>
+      <p>이용자는 다음 행위를 해서는 안 됩니다.</p>
+      <ul>
+        <li>사이트의 정상적인 운영을 방해하는 행위 (자동화된 수단으로 과도하게 접속하는 행위 포함)</li>
+        <li>콘텐츠를 무단으로 대량 수집하거나 다른 사이트에 그대로 옮겨 게시하는 행위</li>
+        <li>광고를 부정하게 클릭하거나 클릭을 유도하는 행위</li>
+        <li>회사나 다른 사람의 권리를 침해하거나 명예를 훼손하는 행위</li>
+        <li>그 밖에 관련 법령에 어긋나는 행위</li>
+      </ul>
+
+      <h2 id="t7">제7조 (외부 링크)</h2>
+      <p>사이트에는 앱 스토어, 회사의 다른 서비스, 외부 사이트로 가는 링크가 있을 수 있습니다. 외부 사이트의 내용과 개인정보 처리는 해당 사이트의 약관과 방침을 따르며, 회사가 운영하지 않는 외부 사이트에 대해서는 회사가 책임지지 않습니다.</p>
+
+      <h2 id="t8">제8조 (정보의 정확성과 면책)</h2>
+      <ul>
+        <li>회사는 콘텐츠를 정확하게 작성하고 오류를 바로잡기 위해 노력합니다. 잘못된 내용을 발견하시면 아래 연락처로 알려 주세요.</li>
+        <li>사이트의 콘텐츠는 일반적인 정보 제공을 위한 것이며, 이용자가 콘텐츠를 참고하여 내린 판단의 결과에 대해 회사는 고의 또는 중대한 과실이 없는 한 책임을 지지 않습니다.</li>
+        <li>회사는 천재지변, 통신 장애 등 회사가 통제할 수 없는 사유로 서비스를 제공할 수 없는 경우 책임을 지지 않습니다.</li>
+      </ul>
+
+      <h2 id="t9">제9조 (개인정보 보호)</h2>
+      <p>회사는 관련 법령에 따라 이용자의 개인정보를 보호하며, 자세한 내용은 <a href="/privacy/">개인정보처리방침</a>을 따릅니다.</p>
+
+      <h2 id="t10">제10조 (준거법과 관할)</h2>
+      <p>이 약관은 대한민국 법령에 따라 해석하며, 서비스 이용과 관련하여 회사와 이용자 사이에 분쟁이 생기면 「민사소송법」에 따른 관할 법원에서 해결합니다.</p>
+
+      <h2 id="t11">문의</h2>
+      <p>주식회사 인포게이트 (Info-Gate Inc.) · 부산광역시 해운대구 센텀동로 51, 203호 · 사업자등록번호 617-86-11726<br>
+      이메일 <a href="mailto:wowpia0127@gmail.com">wowpia0127@gmail.com</a></p>
+
+      <div class="history">
+        <div><strong>개정 이력</strong></div>
+        <div>2026년 12월 26일 — 최초 제정 및 시행</div>
+      </div>
+    </div>
+  </article>
+
+  <footer>
+    <div class="wrap">
+      © 2013–2026 <strong>Info-Gate Inc.</strong> (주식회사 인포게이트) · 부산광역시 해운대구<br>
+      <a href="/infogate/">회사 소개</a> ·
+      <a href="/privacy/">개인정보처리방침</a> ·
+      <a href="/terms/">이용약관</a> ·
+      <a href="/inquiry/">개발 문의</a> ·
+      <a href="/wowpia/">wowpia</a> ·
+      <a href="mailto:wowpia0127@gmail.com">wowpia0127@gmail.com</a>
+    </div>
+  </footer>
+
+</body>
+</html>
