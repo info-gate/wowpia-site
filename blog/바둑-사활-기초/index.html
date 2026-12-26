@@ -117,6 +117,9 @@
       color: var(--ink-soft); font-style: italic; margin: 18px 0;
     }
     article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+    article figure.diagram { margin: 26px 0; }
+    article figure.diagram img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid var(--rule); }
+    article figcaption { margin: 10px auto 0; max-width: 560px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); text-align: center; }
 
     .post-list { list-style: none; padding: 0; }
     .post-list li {
@@ -164,10 +167,7 @@
 <p>활로와 따내기 규칙을 이미 알고 있다면 사활은 그 규칙을 조금 더 깊이 적용하는 것뿐이에요. 새로운 규칙이 생기는 게 아니라, 기존 규칙에서 자연스럽게 나오는 결과라는 점이 재미있는 부분이에요.</p>
 <h2>눈이란 무엇인가요</h2>
 <p><strong>눈</strong>은 내 돌로 둘러싸인 빈 점으로, 상대가 그 자리에 두면 곧바로 활로가 0이 되는 곳이에요. 착수금지 규칙 때문에 상대는 눈 안에 함부로 들어올 수 없어요.</p>
-<pre><code>・ ● ● ● ● ● ・
-● ● ・ ● ・ ● ●
-・ ● ● ● ● ● ・
-</code></pre>
+<figure class="diagram"><img src="/images/blog/%EB%B0%94%EB%91%91-%EC%82%AC%ED%99%9C-%EA%B8%B0%EC%B4%88/two-eyes.svg" alt="가운데 줄에 서로 떨어진 빈 점 두 개를 가진 흑 덩어리, 두 눈 모양" width="320" height="169" loading="lazy" decoding="async"><figcaption>세모 두 곳이 눈이에요. 백이 바깥을 모두 둘러싸도 두 눈에 동시에 둘 수 없어서 이 흑은 잡히지 않아요.</figcaption></figure>
 <p>위 그림의 흑 덩어리는 가운데 줄에 빈 점이 두 개 있어요. 두 빈 점 모두 위·아래·좌·우가 흑돌로 막혀 있으니 각각 하나의 눈이에요. 이 덩어리는 백이 아무리 바깥을 둘러싸도 잡히지 않아요.</p>
 <h2>왜 두 눈이어야 할까요</h2>
 <h3>눈이 하나일 때</h3>
@@ -176,10 +176,7 @@
 <p>눈이 두 개면 상황이 달라져요. 백이 한쪽 눈에 두더라도 흑에게는 다른 눈이 활로로 남아 있어요. 그러면 백돌은 흑을 따내지 못한 채 자기 활로만 0이 되니 착수금지가 돼요. 백은 두 눈에 동시에 둘 수 없으니, 흑 덩어리는 영원히 잡히지 않아요. 이것이 &quot;두 눈이면 산다&quot;는 말의 정확한 의미예요.</p>
 <h2>진짜 눈과 가짜 눈</h2>
 <p>눈처럼 보이지만 실제로는 눈이 아닌 경우가 있어요. 이것을 <strong>가짜 눈</strong>(옥집)이라고 불러요.</p>
-<pre><code>○ ● ・
-● ・ ●
-・ ● ○
-</code></pre>
+<figure class="diagram"><img src="/images/blog/%EB%B0%94%EB%91%91-%EC%82%AC%ED%99%9C-%EA%B8%B0%EC%B4%88/false-eye.svg" alt="흑돌 네 개에 둘러싸인 빈 점이지만 대각선 두 곳을 백이 차지해 가짜 눈이 된 모양" width="320" height="169" loading="lazy" decoding="async"><figcaption>가운데 세모는 눈처럼 보이지만, 대각선 두 곳에 백이 있어 둘레의 흑돌 네 개가 서로 이어지지 않은 가짜 눈이에요.</figcaption></figure>
 <p>가운데 빈 점은 흑돌 네 개에 둘러싸여 있어 눈처럼 보여요. 하지만 대각선 두 곳을 백이 차지하고 있어서, 주변 흑돌들이 서로 이어지지 않은 상태예요. 백이 바깥에서 흑돌 하나를 단수로 몰면 흑은 그 빈 점에 이어야 하고, 그 순간 눈이 사라져요.</p>
 <p>가짜 눈을 구별하는 간단한 기준은 이래요.</p>
 <table>
@@ -206,19 +203,12 @@
 <h2>기본 모양과 급소</h2>
 <p>두 눈을 만들 수 있는지는 <strong>안쪽 빈 공간의 모양</strong>에 따라 정해지는 경우가 많아요. 아래는 바깥이 상대 돌로 완전히 둘러싸여 있다고 가정했을 때의 기본 모양이에요.</p>
 <h3>일자 3집과 굽은 3집</h3>
-<pre><code>● ● ● ● ●
-● ・ ・ ・ ●
-● ● ● ● ●
-</code></pre>
+<figure class="diagram"><img src="/images/blog/%EB%B0%94%EB%91%91-%EC%82%AC%ED%99%9C-%EA%B8%B0%EC%B4%88/straight-three.svg" alt="바깥을 백이 둘러싼 흑의 일자 3집, 가운데 급소에 세모 표시" width="320" height="237" loading="lazy" decoding="async"><figcaption>일자 3집이에요. 세모 표시한 가운데가 급소예요. 흑이 먼저 두면 살고, 백이 먼저 두면 흑은 잡혀요.</figcaption></figure>
 <p>빈 점 세 개가 일자로 놓인 모양이에요. <strong>가운데가 급소</strong>예요. 흑이 먼저 가운데에 두면 양쪽에 눈이 하나씩 생겨 살고, 백이 먼저 가운데에 두면 흑은 눈을 하나밖에 만들 수 없어 죽어요. 세 칸이 ㄱ자로 꺾인 굽은 3집도 마찬가지로, 꺾인 모서리 점이 급소예요.</p>
 <h3>일자 4집과 굽은 4집</h3>
 <p>빈 점 네 개가 일자로 놓이면 급소가 두 군데 생겨요. 백이 한쪽을 차지하면 흑이 다른 쪽에 두어 두 눈을 만들 수 있으니, 이 모양은 <strong>손을 대지 않아도 살아 있어요.</strong> 중간에서 한 번 꺾인 굽은 4집도 같은 이유로 살아 있는 모양이에요. 다만 귀에서 생기는 특수한 굽은 4집은 예외가 있으니 나중에 따로 공부해 보세요.</p>
 <h3>네모 4집</h3>
-<pre><code>● ● ● ●
-● ・ ・ ●
-● ・ ・ ●
-● ● ● ●
-</code></pre>
+<figure class="diagram"><img src="/images/blog/%EB%B0%94%EB%91%91-%EC%82%AC%ED%99%9C-%EA%B8%B0%EC%B4%88/square-four.svg" alt="바깥을 백이 둘러싼 흑의 네모 4집, 빈 점 네 개가 2×2로 뭉친 모양" width="320" height="271" loading="lazy" decoding="async"><figcaption>네모 4집이에요. 흑이 먼저 두어도, 백이 먼저 두어도 두 눈을 만들 수 없어요.</figcaption></figure>
 <p>빈 점 네 개가 2×2 네모로 모인 모양은 <strong>누가 먼저 두어도 두 눈이 생기지 않아요.</strong> 흑이 어디에 두어도 남은 세 칸이 굽은 3집이 되고, 백이 그 급소를 차지할 수 있기 때문이에요. 공간이 네 칸이라도 모양이 뭉쳐 있으면 오히려 약하다는 좋은 예예요.</p>
 <h3>그 밖에 알아 둘 모양</h3>
 <ul>
@@ -227,6 +217,7 @@
 <li><strong>2×3 직사각형 여섯 칸</strong>: 대체로 살아 있는 모양이지만, 귀나 바깥 활로가 모자란 상황에서는 예외가 생길 수 있어요.</li>
 </ul>
 <p>정리하면, <strong>빈 공간이 길고 퍼져 있을수록 살기 쉽고, 뭉쳐 있을수록 급소 하나에 무너지기 쉬워요.</strong></p>
+<p><strong>직접 해 보기</strong> 앞의 일자 3집 그림처럼 흑 일자 3집을 놓고 바깥을 백으로 둘러싼 뒤, 한 번은 흑이 세모에 먼저 두고, 한 번은 백이 세모에 먼저 두어 끝까지 이어 두어 보세요. 같은 모양이라도 누가 먼저 급소를 차지하느냐에 따라 살고 죽는 것이 손으로 확인돼요.</p>
 <h2>자주 하는 실수</h2>
 <ul>
 <li><strong>눈 하나로 안심하기</strong>: 큰 집 하나는 두 눈을 만들 공간이 있을 때만 의미가 있어요. 상대가 안에 들어와 공간을 줄이면 한 눈으로 끝날 수 있어요.</li>

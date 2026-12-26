@@ -117,6 +117,9 @@
       color: var(--ink-soft); font-style: italic; margin: 18px 0;
     }
     article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+    article figure.diagram { margin: 26px 0; }
+    article figure.diagram img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid var(--rule); }
+    article figcaption { margin: 10px auto 0; max-width: 560px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); text-align: center; }
 
     .post-list { list-style: none; padding: 0; }
     .post-list li {
@@ -165,12 +168,15 @@
 <h2>2. 포가 넘을 기물(다리)을 생각하지 않아요</h2>
 <p>포는 기물 하나를 넘어야 움직이고 공격할 수 있어요. 초보 단계에서는 포 앞의 기물이 움직이면서 포가 갑자기 움직일 수 없게 되거나, 반대로 상대 포의 다리를 내가 만들어 주는 실수가 많아요.</p>
 <p><strong>예시:</strong> 같은 세로줄에 상대 포와 내 마가 있고, 그 사이는 비어 있다고 해 볼게요. 지금은 넘을 기물이 없어서 포가 마를 잡을 수 없어요. 그런데 내가 졸을 옆으로 옮겨 그 사이에 넣으면, 상대 포는 내 졸을 넘어 마를 잡을 수 있게 돼요. 사이에 기물이 정확히 하나가 되는 순간 포가 공격할 수 있기 때문에, 포가 있는 줄의 기물 수를 바꾸는 수는 늘 조심해야 해요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%9E%A5%EA%B8%B0-%EC%B4%88%EB%B3%B4-%EC%8B%A4%EC%88%98/cannon-bridge.svg" alt="상대 포와 내 마가 같은 세로줄에 있을 때, 내 졸을 그 사이로 옮기면 포가 졸을 넘어 마를 잡게 되는 모습을 두 그림으로 비교" width="392" height="786" loading="lazy" decoding="async"><figcaption>위: 사이가 비어 있어 포는 마를 잡지 못해요. 아래: 졸이 옆으로 들어가 다리가 생기자 포가 졸을 넘어 마를 잡을 수 있게 됐어요.</figcaption></figure>
 <p><strong>고치는 법:</strong> 기물을 움직이기 전에, 그 기물이 있던 줄과 새로 갈 줄에 포가 있는지 확인해요. 포가 있는 줄에서 기물 수가 &quot;하나&quot;가 되는 순간이 위험한 순간이에요.</p>
+<p><strong>직접 해 보기</strong> 위 그림의 첫 장면을 판에 놓고 포가 있는 세로줄의 기물 수를 세어 보세요. 졸을 옮기기 전에는 포와 마 사이가 비어 있고, 옮긴 뒤에는 하나가 돼요. 이번에는 졸 대신 포가 아닌 다른 기물을 그 자리에 넣어 봐도 포가 마를 노리게 되는지 확인해 보세요.</p>
 <h2>3. 마의 멱을 확인하지 않아요</h2>
 <p>마는 처음 곧게 가는 한 칸이 막히면 그 방향으로 갈 수 없어요. 이것을 놓치면 &quot;마로 잡을 수 있다&quot;고 생각하고 계획을 세웠다가 실제로는 갈 수 없어서 수순이 무너져요. 반대로 상대 마가 내 기물을 노리지 못한다고 생각했는데, 멱이 비어 있어서 기물을 잃기도 해요.</p>
 <p><strong>고치는 법:</strong> 마를 쓸 때와 상대 마를 볼 때 모두, <strong>마 바로 옆 네 칸</strong>에 무엇이 있는지 먼저 봐요. 상도 같은 방식으로 경로 두 곳을 확인하는 습관을 들이면 좋아요.</p>
 <h2>4. 궁성 안 대각선을 잊어요</h2>
 <p>궁성 안에는 대각선 길이 있고, 차·포·졸도 이 길을 쓸 수 있어요. 초보 단계에서는 직선 공격만 막다가 궁성 모서리에서 대각선으로 들어오는 차나 졸에 당하는 경우가 많아요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%9E%A5%EA%B8%B0-%EC%B4%88%EB%B3%B4-%EC%8B%A4%EC%88%98/palace-diagonal.svg" alt="상대 궁성 모서리에 들어간 차가 비어 있는 궁성 한가운데를 지나 대각선으로 궁을 노리는 모습" width="392" height="200" loading="lazy" decoding="async"><figcaption>궁성 한가운데가 비어 있으면 모서리의 차는 대각선을 따라 반대쪽 모서리의 궁에 장군을 부를 수 있어요.</figcaption></figure>
 <p><strong>고치는 법:</strong> 상대 기물이 내 궁성 모서리에 들어오면, 그 기물이 대각선으로 어디까지 갈 수 있는지 꼭 확인해요. 궁성 한가운데가 비어 있는지 아닌지에 따라 차와 포의 길이 달라져요.</p>
 <h2>5. 사와 궁을 이유 없이 움직여요</h2>
 <p>할 수가 마땅치 않을 때 사나 궁을 한 칸씩 옮기는 분이 많아요. 그런데 사가 자리를 비우면 상대 마나 차가 들어올 틈이 생기고, 궁이 궁성 구석으로 가면 피할 곳이 줄어들어요.</p>

@@ -185,6 +185,9 @@ const SHARED_CSS = `
       color: var(--ink-soft); font-style: italic; margin: 18px 0;
     }
     article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+    article figure.diagram { margin: 26px 0; }
+    article figure.diagram img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid var(--rule); }
+    article figcaption { margin: 10px auto 0; max-width: 560px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); text-align: center; }
 
     .post-list { list-style: none; padding: 0; }
     .post-list li {
@@ -249,8 +252,24 @@ function applyPronunciation(html, lang) {
   });
 }
 
+/** 본문 그림: `![alt](/images/...)` 바로 다음 줄의 한 줄 설명을 캡션으로 묶는다 (2026-12-26 AdSense 재심사 · 판 그림).
+ *  <p><img ...>\n설명</p> → <figure><img ... width height loading="lazy"><figcaption>설명</figcaption></figure>
+ *  width·height 는 로컬 SVG 의 값을 읽어 넣어 화면 밀림(CLS)을 막는다. */
+function wrapFigures(html) {
+  return html.replace(/<p><img src="([^"]+)" alt="([^"]*)">\n?([\s\S]*?)<\/p>/g, (_, src, alt, cap) => {
+    let size = '';
+    try {
+      const head = readFileSync(resolve(ROOT, '.' + decodeURI(src)), 'utf-8').slice(0, 400);
+      const w = head.match(/<svg[^>]* width="([\d.]+)"/), h = head.match(/<svg[^>]* height="([\d.]+)"/);
+      if (w && h) size = ` width="${Math.round(+w[1])}" height="${Math.round(+h[1])}"`;
+    } catch { /* 그림 파일이 없으면 크기 없이 */ }
+    const caption = cap.trim() ? `<figcaption>${cap.trim()}</figcaption>` : '';
+    return `<figure class="diagram"><img src="${src}" alt="${alt}"${size} loading="lazy" decoding="async">${caption}</figure>`;
+  });
+}
+
 function renderPost(post, allPosts) {
-  const html = applyPronunciation(marked.parse(preprocessMarkdown(post.content)), post.lang);
+  const html = wrapFigures(applyPronunciation(marked.parse(preprocessMarkdown(post.content)), post.lang));
   const dateStr = post.date.toISOString().slice(0, 10);
   const url = `${SITE_URL}${post.urlPath}`;
   const ogImage = post.cover || `${SITE_URL}/og-image.png`;

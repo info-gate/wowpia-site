@@ -117,6 +117,9 @@
       color: var(--ink-soft); font-style: italic; margin: 18px 0;
     }
     article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+    article figure.diagram { margin: 26px 0; }
+    article figure.diagram img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid var(--rule); }
+    article figcaption { margin: 10px auto 0; max-width: 560px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); text-align: center; }
 
     .post-list { list-style: none; padding: 0; }
     .post-list li {
@@ -204,7 +207,9 @@
 <li>흑 차례</li>
 </ul>
 <p>흑 킹은 체크를 받고 있지 않아요. 하지만 g8은 백 킹과 퀸이, g7은 둘 다, h7은 퀸이 공격하고 있어서 갈 칸이 없어요. 다른 흑 말도 없으니 스테일메이트예요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EB%AC%B4%EC%8A%B9%EB%B6%80-%EA%B7%9C%EC%B9%99/stalemate.svg" alt="흑 킹 h8, 백 킹 f7, 백 퀸 g6인 스테일메이트 국면, 흑 킹이 갈 수 없는 칸을 붉게 표시" width="400" height="400" loading="lazy" decoding="async"><figcaption>흑 차례인데 흑 킹은 체크를 받고 있지 않아요. 붉은 칸 세 곳은 모두 백이 공격하고 있어 갈 곳이 없으니 스테일메이트예요.</figcaption></figure>
 <p>체크메이트와 차이는 딱 하나, <strong>지금 체크를 받고 있느냐</strong>예요. 이기고 있는 쪽이 상대 킹을 너무 꽉 조이다가 이런 모양을 만드는 일이 많으니 주의해야 해요. 반대로 지고 있는 쪽에게는 마지막 희망이 되기도 해요.</p>
+<p><strong>직접 해 보기</strong> 위 배치를 판에 놓고 백 퀸을 g6에서 주변 칸으로 한 칸씩 옮겨 보면서, 흑 킹에게 갈 칸이 생기는지, 체크가 되는지 확인해 보세요. 예를 들어 퀸이 g7에 있으면 체크메이트가 돼요. 퀸 자리 하나로 스테일메이트와 체크메이트가 갈리는 것을 직접 볼 수 있어요.</p>
 <h2>2. 기물 부족 (체크메이트 불가능)</h2>
 <p>FIDE 규칙에서는 어떤 순서로 두어도 체크메이트가 나올 수 없는 국면을 <strong>데드 포지션</strong>이라고 하고, 이 경우 즉시 무승부가 돼요. 대표적인 예는 다음과 같아요.</p>
 <ul>
@@ -214,6 +219,7 @@
 <li>킹과 비숍 대 킹과 비숍, 단 두 비숍이 같은 색 칸에 있을 때</li>
 </ul>
 <p>헷갈리기 쉬운 경우가 <strong>킹과 나이트 두 개 대 킹</strong>이에요. 상대가 잘 막으면 메이트를 강제할 수는 없지만, 상대가 실수하면 메이트가 나오는 배치가 존재해요. 그래서 이 경우는 자동 무승부가 아니에요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EB%AC%B4%EC%8A%B9%EB%B6%80-%EA%B7%9C%EC%B9%99/two-knights.svg" alt="킹과 나이트 두 개가 흑 킹 a8을 체크메이트한 국면, 이런 배치가 있어서 자동 무승부가 아님" width="400" height="400" loading="lazy" decoding="async"><figcaption>킹과 나이트 두 개로도 이렇게 메이트가 되는 배치가 있어요. 막는 쪽이 실수해야 나오는 모양이지만, 가능성이 있으니 자동 무승부가 아니에요.</figcaption></figure>
 <h3>시간이 다 됐을 때와의 관계</h3>
 <p>시계를 쓰는 대국에서 한쪽 시간이 다 떨어지면 보통 그쪽이 져요. 하지만 상대가 어떤 순서로 두어도 체크메이트를 만들 수 없는 기물만 가지고 있다면, 시간이 다 떨어져도 무승부가 돼요. 예를 들어 내 시간이 다 됐는데 상대에게 킹만 남아 있다면 무승부예요.</p>
 <h2>3. 3회 동형 반복</h2>

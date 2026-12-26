@@ -117,6 +117,9 @@
       color: var(--ink-soft); font-style: italic; margin: 18px 0;
     }
     article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+    article figure.diagram { margin: 26px 0; }
+    article figure.diagram img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid var(--rule); }
+    article figcaption { margin: 10px auto 0; max-width: 560px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); text-align: center; }
 
     .post-list { list-style: none; padding: 0; }
     .post-list li {
@@ -206,6 +209,8 @@
 <p>그다음 보관한 사석을 <strong>상대의 집 안에 메워 넣어요.</strong> 예를 들어 흑이 백돌 5개를 잡았다면, 그 백돌 5개를 백 집 안의 빈 점에 놓아요. 그러면 백 집이 5집 줄어드는데, 이것은 흑 점수를 5 더한 것과 같은 효과예요. 이렇게 하면 집만 세면 되니 계산이 단순해져요.</p>
 <h3>3단계: 집 세기</h3>
 <p>집 모양을 반듯하게 다듬어 세기 쉽게 만들어요. 보통 10집 단위로 직사각형 모양이 되도록 돌을 옮겨 정리해요. 이때 집의 크기가 바뀌지 않도록 두 사람이 함께 확인하는 게 예의예요. 마지막으로 흑 집과 백 집을 세고, 백에 덤을 더해 비교하면 끝이에요.</p>
+<figure class="diagram"><img src="/images/blog/%EB%B0%94%EB%91%91-%EC%A7%91-%EA%B3%84%EC%82%B0/count-9x9.svg" alt="끝난 9줄 바둑판에서 흑 집과 백 집을 작은 네모로 표시하고, 흑 집 안의 죽은 백돌과 공배 한 곳을 표시한 그림" width="336" height="336" loading="lazy" decoding="async"><figcaption>검은 네모는 흑 집, 흰 네모는 백 집이에요. 세모 표시한 백돌은 흑 집 안의 죽은 돌이고, 엑스 표시 한 곳은 공배예요. 죽은 돌을 들어내면 흑 집 22, 백 집 35예요.</figcaption></figure>
+<p><strong>직접 해 보기</strong> 위 그림에서 검은 네모를 세어 보세요. 21개에 세모 백돌을 들어낸 자리 한 점을 더하면 흑 집 22예요. 흰 네모는 35개예요. 들어낸 백돌 한 점은 흑의 사석이 되니, 한국식으로는 흑이 집 22에 사석 1을 더하고, 백은 집 35에 덤을 더해 비교해요. 엑스 표시 공배는 어느 쪽 점수도 아니에요.</p>
 <h2>예시로 계산해 보기</h2>
 <p>19줄 대국이 끝나고 이런 결과가 나왔다고 해 볼게요.</p>
 <ul>

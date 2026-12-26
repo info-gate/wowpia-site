@@ -117,6 +117,9 @@
       color: var(--ink-soft); font-style: italic; margin: 18px 0;
     }
     article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+    article figure.diagram { margin: 26px 0; }
+    article figure.diagram img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid var(--rule); }
+    article figcaption { margin: 10px auto 0; max-width: 560px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); text-align: center; }
 
     .post-list { list-style: none; padding: 0; }
     .post-list li {
@@ -174,6 +177,7 @@
 <li>백: 룩 e1 (판의 다른 말은 이 장면과 관계없다고 가정)</li>
 </ul>
 <p>백이 Re8을 두면 체크메이트예요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EC%B2%B4%ED%81%AC%EB%A9%94%EC%9D%B4%ED%8A%B8-%ED%8C%A8%ED%84%B4/back-rank.svg" alt="백랭크 메이트, 백 룩이 e1에서 e8로 올라가 자기 폰 f7·g7·h7에 갇힌 흑 킹 g8을 메이트한 모습" width="400" height="400" loading="lazy" decoding="async"><figcaption>룩이 e1에서 e8로 올라가 체크해요. 붉은 칸은 흑 킹이 갈 수 없는 곳이에요. 앞은 자기 폰이 막고, 옆은 룩의 줄이에요.</figcaption></figure>
 <h3>왜 메이트일까</h3>
 <ul>
 <li><strong>피하기</strong>: 앞쪽 f7, g7, h7은 자기 폰이 막고 있어요. 옆의 f8은 룩이 공격하고, h8도 룩의 가로줄 위라서 갈 수 없어요.</li>
@@ -190,6 +194,7 @@
 <li>백: 킹 e6, 퀸 (어딘가에서 e7로 이동)</li>
 </ul>
 <p>백이 Qe7을 두면 체크메이트예요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EC%B2%B4%ED%81%AC%EB%A9%94%EC%9D%B4%ED%8A%B8-%ED%8C%A8%ED%84%B4/queen-king.svg" alt="퀸과 킹 메이트, 백 퀸이 흑 킹 e8 바로 앞 e7에 붙고 백 킹 e6이 퀸을 지키는 모습" width="400" height="400" loading="lazy" decoding="async"><figcaption>퀸이 흑 킹 바로 앞에 붙고, 백 킹이 그 퀸을 지켜요. 흑 킹은 붉은 칸 어디로도 못 가고 퀸도 잡을 수 없어요.</figcaption></figure>
 <h3>왜 메이트일까</h3>
 <ul>
 <li><strong>피하기</strong>: d8과 f8은 퀸이 대각선으로, d7과 f7은 퀸이 가로로 공격해요.</li>
@@ -205,12 +210,14 @@
 <li>백: 킹 e6, 룩 (어딘가에서 h8로 이동)</li>
 </ul>
 <p>백이 Rh8을 두면 체크메이트예요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EC%B2%B4%ED%81%AC%EB%A9%94%EC%9D%B4%ED%8A%B8-%ED%8C%A8%ED%84%B4/rook-king.svg" alt="룩과 킹 메이트, 두 킹이 e8과 e6에서 한 칸 띄우고 마주 보고 백 룩이 h8에서 맨 윗줄을 체크한 모습" width="400" height="400" loading="lazy" decoding="async"><figcaption>두 킹이 한 칸을 사이에 두고 마주 본 상태에서 룩이 가장자리 줄을 체크해요. d7·e7·f7은 백 킹이, d8·f8은 룩이 막아요.</figcaption></figure>
 <h3>왜 메이트일까</h3>
 <ul>
 <li><strong>피하기</strong>: d7, e7, f7은 백 킹이 공격해요. f8은 룩이 공격하고, d8은 룩의 가로줄이 킹을 지나 이어지는 칸이라 갈 수 없어요.</li>
 <li><strong>막기·잡기</strong>: 흑에게 다른 말이 없으니 불가능해요.</li>
 </ul>
 <p>룩 메이트의 요령은 <strong>두 킹이 같은 세로줄에서 한 칸 띄우고 마주 보게 만든 뒤</strong> 룩으로 가장자리 줄을 체크하는 거예요. 이렇게 킹끼리 마주 보는 관계를 &quot;오포지션&quot;이라고 불러요. 처음에는 룩으로 상대 킹이 움직일 수 있는 구역을 한 줄씩 줄여 나가고, 내 킹을 가까이 데려오는 순서로 연습해요.</p>
+<p><strong>직접 해 보기</strong> 이 그림을 판에 놓은 뒤 백 킹만 e6에서 d6이나 f6으로 옮기고 다시 Rh8 체크를 걸어 보세요. 흑 킹이 빠져나갈 칸이 생기는지 확인하면 &quot;두 킹이 마주 본다&quot;는 조건이 왜 필요한지 알 수 있어요.</p>
 <h2>패턴 4: 두 룩의 사다리 메이트</h2>
 <h3>배치</h3>
 <ul>
@@ -218,6 +225,7 @@
 <li>백: 룩 a7, 룩 (어딘가에서 h8로 이동)</li>
 </ul>
 <p>백이 Rh8을 두면 체크메이트예요. 이 경우에는 백 킹의 도움이 필요 없어요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EC%B2%B4%ED%81%AC%EB%A9%94%EC%9D%B4%ED%8A%B8-%ED%8C%A8%ED%84%B4/ladder.svg" alt="두 룩의 사다리 메이트, a7의 룩이 7번째 줄을 막고 h8의 룩이 8번째 줄의 흑 킹 d8을 체크한 모습" width="400" height="400" loading="lazy" decoding="async"><figcaption>a7 룩이 7번째 줄을 막고, h8 룩이 8번째 줄을 체크해요. 백 킹은 멀리 g1에 있어도 메이트예요.</figcaption></figure>
 <h3>왜 메이트일까</h3>
 <ul>
 <li>a7의 룩이 7번째 줄 전체를 막고 있어서 c7, d7, e7로 올라올 수 없어요.</li>
@@ -232,6 +240,7 @@
 <li>백: 나이트 (어딘가에서 f7로 이동)</li>
 </ul>
 <p>백이 Nf7을 두면 체크메이트예요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EC%B2%B4%ED%81%AC%EB%A9%94%EC%9D%B4%ED%8A%B8-%ED%8C%A8%ED%84%B4/smothered.svg" alt="스머더드 메이트, 자기 룩과 폰에 둘러싸인 흑 킹 h8을 백 나이트가 f7에서 체크한 모습" width="400" height="400" loading="lazy" decoding="async"><figcaption>흑 킹 둘레가 자기 룩과 폰으로 막혀 있어요. f7 나이트의 체크는 막을 수도 없고, g8 룩은 f7을 잡지 못해요.</figcaption></figure>
 <h3>왜 메이트일까</h3>
 <ul>
 <li><strong>피하기</strong>: g8, g7, h7이 모두 흑 자기 말로 막혀 있어요.</li>
