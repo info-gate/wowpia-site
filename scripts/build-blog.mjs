@@ -82,6 +82,8 @@ function loadPosts() {
       title: data.title || slug,
       description: data.description || '',
       date,
+      // updated: 내용을 크게 보강한 날 (sitemap lastmod · dateModified) · 없으면 date
+      updated: data.updated ? new Date(data.updated) : date,
       tags: data.tags || [],
       lang,
       // ko = /blog/{slug}/, 그 외 = /blog/{lang}/{slug}/
@@ -308,6 +310,7 @@ function renderPost(post, allPosts) {
     "description": post.description,
     "image": ogImage,
     "datePublished": post.date.toISOString(),
+    "dateModified": post.updated.toISOString(),
     "inLanguage": post.lang,
     "url": url,
     "publisher": { "@type": "Organization", "name": "wowpia", "url": SITE_URL },
@@ -485,7 +488,7 @@ function renderSitemap(posts) {
       : '';
     return `  <url>
     <loc>${SITE_URL}${p.urlPath}</loc>
-    <lastmod>${p.date.toISOString().slice(0, 10)}</lastmod>
+    <lastmod>${p.updated.toISOString().slice(0, 10)}</lastmod>
 ${xhtmlLinks}  </url>`;
   });
 

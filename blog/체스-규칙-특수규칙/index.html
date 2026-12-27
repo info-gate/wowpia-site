@@ -23,6 +23,7 @@
   "description": "체스를 처음 배울 때 헷갈리는 여섯 가지 말의 움직임과 캐슬링·앙파상·프로모션 세 가지 특수 규칙을 칸 이름 예시와 함께 차근차근 정리했어요.",
   "image": "https://wowpia.kr/og-image.png",
   "datePublished": "2026-12-23T00:00:00.000Z",
+  "dateModified": "2026-12-28T00:00:00.000Z",
   "inLanguage": "ko",
   "url": "https://wowpia.kr/blog/체스-규칙-특수규칙/",
   "publisher": {
@@ -291,6 +292,25 @@
 <li>캐슬링 조건 다섯 가지를 상황별로 직접 만들어 보세요. 예를 들어 흑 비숍을 a6에 놓으면 f1을 공격하니 백은 짧은 캐슬링을 할 수 없어요.</li>
 <li>앙파상은 e5 백 폰과 d7, f7 흑 폰만 두고 여러 번 반복해 보면 금방 손에 익어요.</li>
 </ol>
+<h2>스스로 확인하기</h2>
+<p>규칙을 읽은 뒤 실제 판에서 바로 떠올릴 수 있는지 세 장면으로 확인해 보세요. 답은 각 그림 아래에 있어요.</p>
+<h3>1. 어느 쪽으로 캐슬링할 수 있을까</h3>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EA%B7%9C%EC%B9%99-%ED%8A%B9%EC%88%98%EA%B7%9C%EC%B9%99/q-castle.svg" alt="스스로 확인하기 1, 백 킹 e1·룩 a1·h1이 그대로 있고 흑 비숍이 a6에 있는 판" width="400" height="400" loading="lazy" decoding="async"><figcaption>백 차례예요. 백은 짧은 캐슬링(O-O)과 긴 캐슬링(O-O-O) 중 어느 쪽을 할 수 있을까요?</figcaption></figure>
+<p><strong>답: 긴 캐슬링만 할 수 있어요.</strong> a6의 흑 비숍이 b5·c4·d3·e2를 지나 f1까지 대각선으로 공격하고 있어요. 짧은 캐슬링에서 킹은 f1을 지나가야 하니 할 수 없어요. 긴 캐슬링에서 킹이 지나는 d1과 도착하는 c1은 아무도 공격하지 않으니 할 수 있어요.</p>
+<h3>2. e5 폰으로 둘 수 있는 수는</h3>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EA%B7%9C%EC%B9%99-%ED%8A%B9%EC%88%98%EA%B7%9C%EC%B9%99/q-enpassant.svg" alt="스스로 확인하기 2, 백 폰 e5 옆에 흑 폰 f5가 막 두 칸 올라온 판" width="400" height="400" loading="lazy" decoding="async"><figcaption>흑이 방금 f7에서 f5로 두 칸 올렸어요. 백 차례에 e5 폰으로 할 수 있는 수는 무엇일까요?</figcaption></figure>
+<p><strong>답: e6으로 한 칸 전진하거나, 앙파상으로 f5 폰을 잡으며 f6으로 갈 수 있어요(exf6).</strong> 흑 폰이 처음 자리에서 두 칸 와서 e5 바로 옆에 섰기 때문이에요. 이번 수에 다른 수(예를 들어 킹 이동)를 두면, 다음 차례에는 더 이상 앙파상을 할 수 없어요.</p>
+<h3>3. e4 폰은 무엇을 잡을 수 있을까</h3>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%EA%B7%9C%EC%B9%99-%ED%8A%B9%EC%88%98%EA%B7%9C%EC%B9%99/q-pawn.svg" alt="스스로 확인하기 3, 백 폰 e4 앞에 흑 폰 e5, 대각선 d5에 흑 나이트가 있는 판" width="400" height="400" loading="lazy" decoding="async"><figcaption>백 차례예요. e4 폰은 e5 폰과 d5 나이트 중 무엇을 잡을 수 있을까요?</figcaption></figure>
+<p><strong>답: d5 나이트만 잡을 수 있어요(exd5).</strong> 폰은 앞으로 가지만 잡는 것은 대각선 앞 한 칸이에요. 바로 앞의 e5 폰은 잡을 수 없고, 앞이 막혀서 e4 폰은 전진도 못 해요.</p>
+<h2>온라인으로 둘 때 특수 규칙은 어떻게 두나</h2>
+<p>판을 손으로 옮기는 대면 대국과 달리, 체스 앱에서는 보통 이렇게 둬요.</p>
+<ul>
+<li><strong>캐슬링</strong>: 킹을 두 칸 옆으로 옮기면 룩이 자동으로 따라와요. 조건이 맞지 않으면 그 칸으로 옮겨지지 않아요.</li>
+<li><strong>앙파상</strong>: 가능한 순간에만 대각선 칸이 둘 수 있는 칸으로 표시돼요. 바로 그 차례에 두지 않으면 사라져요.</li>
+<li><strong>프로모션</strong>: 폰이 끝줄에 닿으면 퀸·룩·비숍·나이트 중 하나를 고르는 창이 떠요. 습관처럼 퀸만 누르기 전에 스테일메이트가 되지 않는지 한 번 확인해 보세요.</li>
+</ul>
+<p>앱이 규칙을 대신 지켜 주니 실수는 줄지만, &quot;왜 이 칸으로 못 가지?&quot;가 생기면 이 글의 조건을 떠올려 보면 대부분 답이 나와요.</p>
 <h2>자주 묻는 질문</h2>
 <h3>캐슬링은 한 게임에 몇 번 할 수 있나요?</h3>
 <p>한 번이에요. 캐슬링하면 킹이 움직인 것이므로 그 뒤로는 어느 쪽으로도 다시 할 수 없어요.</p>
