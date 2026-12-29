@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>체스 킹과 폰 엔드게임 기초: 오포지션과 사각형 규칙 — wowpia</title>
+  <meta name="description" content="체스에서 킹과 폰만 남았을 때 알아야 할 사각형 규칙, 핵심 칸, 오포지션을 실제 칸 배치로 설명해요. 폰을 승급시키는 쪽과 막는 쪽의 요령, 스테일메이트와 루크 폰 무승부까지 정리했어요.">
+  <link rel="canonical" href="https://wowpia.kr/blog/체스-킹-폰-엔드게임/">
+  <link rel="alternate" hreflang="ko" href="https://wowpia.kr/blog/체스-킹-폰-엔드게임/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="체스 킹과 폰 엔드게임 기초: 오포지션과 사각형 규칙">
+  <meta property="og:description" content="체스에서 킹과 폰만 남았을 때 알아야 할 사각형 규칙, 핵심 칸, 오포지션을 실제 칸 배치로 설명해요. 폰을 승급시키는 쪽과 막는 쪽의 요령, 스테일메이트와 루크 폰 무승부까지 정리했어요.">
+  <meta property="og:url" content="https://wowpia.kr/blog/체스-킹-폰-엔드게임/">
+  <meta property="og:image" content="https://wowpia.kr/og-image.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-29T00:00:00.000Z">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "체스 킹과 폰 엔드게임 기초: 오포지션과 사각형 규칙",
+  "description": "체스에서 킹과 폰만 남았을 때 알아야 할 사각형 규칙, 핵심 칸, 오포지션을 실제 칸 배치로 설명해요. 폰을 승급시키는 쪽과 막는 쪽의 요령, 스테일메이트와 루크 폰 무승부까지 정리했어요.",
+  "image": "https://wowpia.kr/og-image.png",
+  "datePublished": "2026-12-29T00:00:00.000Z",
+  "dateModified": "2026-12-29T00:00:00.000Z",
+  "inLanguage": "ko",
+  "url": "https://wowpia.kr/blog/체스-킹-폰-엔드게임/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "wowpia",
+    "url": "https://wowpia.kr"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "wowpia 편집팀 · Info-Gate Inc.",
+    "url": "https://wowpia.kr/infogate/"
+  }
+}
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#1D9E75">
+  <style>
+    :root {
+      --bg: #FAFAF7; --ink: #0F1419; --ink-soft: #3A3F47; --ink-mute: #7A828C;
+      --rule: #E5E5E0; --accent: #1D9E75; --accent-dark: #157A5A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink);
+      font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+
+    .nav {
+      max-width: 760px; margin: 0 auto; padding: 24px 24px 16px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-brand {
+      font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600;
+      color: var(--ink); text-decoration: none;
+    }
+    .nav-brand em { color: var(--accent); font-style: italic; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 32px 24px 80px; }
+
+    .post-meta {
+      color: var(--ink-mute); font-size: 13px; margin-bottom: 8px;
+      display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    }
+    .post-meta time { font-family: 'JetBrains Mono', monospace; }
+    .post-meta .tag {
+      padding: 2px 8px; background: var(--rule); border-radius: 4px;
+      font-size: 11px; font-weight: 600; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.4px;
+    }
+
+    article h1 {
+      font-family: 'Fraunces', serif; font-size: 38px; line-height: 1.2;
+      margin-bottom: 8px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em;
+    }
+    article .post-desc {
+      font-size: 18px; color: var(--ink-soft); margin: 8px 0 32px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--rule); line-height: 1.5;
+    }
+    article h2 {
+      font-family: 'Fraunces', serif; font-size: 26px; margin: 36px 0 12px;
+      font-weight: 600; color: var(--ink);
+    }
+    article h3 { font-size: 20px; margin: 28px 0 10px; font-weight: 600; }
+    article p { margin-bottom: 18px; color: var(--ink); }
+    article ul, article ol { margin-bottom: 18px; padding-left: 24px; }
+    article li { margin-bottom: 6px; }
+    article code {
+      background: #F1F0EA; padding: 2px 6px; border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent-dark);
+    }
+    article pre {
+      /* 밝은 배경: 바둑·오목 그림에서 ● 흑 / ○ 백 이 제 색으로 보이게 */
+      background: #F6F4EC; color: #1A1D22; border: 1px solid var(--rule); padding: 18px; border-radius: 8px;
+      margin: 18px 0; overflow-x: auto;
+    }
+    article pre code { background: transparent; color: inherit; padding: 0; font-size: 16px; line-height: 1.5; }
+    article table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 15px; display: block; overflow-x: auto; }
+    article th, article td { border: 1px solid var(--rule); padding: 8px 12px; text-align: left; vertical-align: top; }
+    article th { background: #F1F0EA; font-weight: 600; }
+    article blockquote {
+      border-left: 3px solid var(--accent); padding-left: 18px;
+      color: var(--ink-soft); font-style: italic; margin: 18px 0;
+    }
+    article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+    article figure.diagram { margin: 26px 0; }
+    article figure.diagram img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid var(--rule); }
+    article figcaption { margin: 10px auto 0; max-width: 560px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); text-align: center; }
+
+    .post-list { list-style: none; padding: 0; }
+    .post-list li {
+      padding: 24px 0; border-bottom: 1px solid var(--rule);
+    }
+    .post-list li:last-child { border-bottom: none; }
+    .post-list a {
+      text-decoration: none; color: inherit; display: block;
+    }
+    .post-list a:hover .post-title { color: var(--accent); }
+    .post-title {
+      font-family: 'Fraunces', serif; font-size: 22px; line-height: 1.3;
+      margin: 6px 0; color: var(--ink); transition: color 0.15s;
+    }
+    .post-card-desc { color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
+
+    .footer {
+      max-width: 760px; margin: 0 auto; padding: 32px 24px;
+      border-top: 1px solid var(--rule); color: var(--ink-mute); font-size: 13px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }</style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">wow<em>pia</em></a>
+    <div class="nav-links">
+      <a href="/" >Home</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      
+    </div>
+  </nav>
+  <main class="container">
+    <article>
+      <div class="post-meta">
+        <time datetime="2026-12-29">2026-12-29</time>
+        <span class="byline">글 · <a href="/infogate/">wowpia 편집팀 ((주)인포게이트)</a></span>
+        <span class="tag">체스</span><span class="tag">엔드게임</span><span class="tag">오포지션</span><span class="tag">사각형 규칙</span><span class="tag">체스입문</span>
+        
+      </div>
+      <h1>체스 킹과 폰 엔드게임 기초: 오포지션과 사각형 규칙</h1>
+      <p class="post-desc">체스에서 킹과 폰만 남았을 때 알아야 할 사각형 규칙, 핵심 칸, 오포지션을 실제 칸 배치로 설명해요. 폰을 승급시키는 쪽과 막는 쪽의 요령, 스테일메이트와 루크 폰 무승부까지 정리했어요.</p>
+      <p><strong>핵심 요약</strong> 킹과 폰만 남은 끝판은 수가 적어 보여도 한 수 차이로 승패가 갈려요. 상대 킹이 폰을 따라잡을 수 있는지는 <strong>사각형 규칙</strong>으로 바로 셀 수 있고, 킹이 폰을 도와 승급시킬 수 있는지는 <strong>핵심 칸</strong>과 <strong>오포지션</strong>으로 판단해요. 막는 쪽은 폰 앞에 킹을 세우고 상대 킹과 마주 서는 것이 기본이고, 이기는 쪽은 스테일메이트를 조심해야 해요.</p>
+<h2>끝판에서는 킹도 싸우는 기물이에요</h2>
+<p>중반까지 킹은 숨겨야 하는 기물이지만, 퀸과 룩이 사라진 끝판에서는 킹이 직접 폰을 지키고 상대 폰을 막는 역할을 해요. 킹과 폰만 남았다면 <strong>킹을 먼저 판 가운데와 폰 근처로 데려오는 것</strong>이 출발점이에요. 폰부터 밀면 킹의 도움 없이 혼자 잡히는 경우가 많아요.</p>
+<h2>사각형 규칙: 킹이 폰을 따라잡을 수 있을까</h2>
+<p>내 킹이 멀리 있고 폰 혼자 승급 칸으로 달릴 때, 상대 킹이 따라잡을 수 있는지를 수를 일일이 세지 않고 판단하는 방법이에요.</p>
+<ol>
+<li>폰이 있는 칸에서 승급 칸까지 세로로 줄을 그어요.</li>
+<li>그 길이를 한 변으로 하는 정사각형을 상대 킹 쪽으로 그려요.</li>
+<li>수비하는 쪽 차례라면, 상대 킹이 <strong>한 수 만에 사각형 안으로 들어갈 수 있을 때</strong> 폰을 따라잡아요. 폰 쪽 차례라면 상대 킹이 <strong>이미 사각형 안에</strong> 있어야 따라잡을 수 있어요.</li>
+</ol>
+<h3>예시</h3>
+<ul>
+<li>백: 킹 h1, 폰 b4</li>
+<li>흑: 킹 g5</li>
+</ul>
+<p>폰 b4의 사각형은 b4, b8, f8, f4를 네 모서리로 하는 정사각형이에요. 흑 킹 g5는 그 바깥에 있어요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%ED%82%B9-%ED%8F%B0-%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/square-rule.svg" alt="사각형 규칙 예시, 백 폰 b4에서 b8까지를 한 변으로 하는 정사각형(b4·b8·f8·f4)과 그 바깥의 흑 킹 g5" width="400" height="400" loading="lazy" decoding="async"><figcaption>초록 사각형이 b4 폰의 사각형이에요. 흑 킹 g5는 바깥에 있어서, 백 차례면 폰이 승급하고 흑 차례면 Kf5로 사각형에 들어가 따라잡아요.</figcaption></figure>
+<p><strong>백 차례라면</strong> 폰이 이겨요. 1.b5 Kf5 2.b6 Ke6 3.b7 Kd7 4.b8=Q 순서로, 흑 킹은 d7까지밖에 오지 못해서 b8에 닿지 않아요.</p>
+<p><strong>흑 차례라면</strong> 흑이 따라잡아요. 1...Kf5로 사각형 안에 들어간 뒤 2.b5 Ke5 3.b6 Kd6 4.b7 Kc7 5.b8=Q+ Kxb8로 새 퀸을 바로 잡아요.</p>
+<p>한 가지 예외만 기억하세요. 처음 자리(백은 2번째 줄, 흑은 7번째 줄)에 있는 폰은 두 칸 전진할 수 있으므로, <strong>한 칸 앞에 있다고 생각하고</strong> 사각형을 그려야 해요. 또 상대 킹의 길을 자기 말이 막고 있으면 이 규칙이 맞지 않을 수 있어요.</p>
+<p><strong>직접 해 보기</strong> 위 배치를 판에 놓고 백 차례로 한 번, 흑 차례로 한 번 본문 수순을 그대로 두어 보세요. 그다음 흑 킹을 g5에서 f5로 옮겨 사각형 안에서 시작하면, 백 차례여도 흑 킹이 폰을 따라잡는지 직접 확인해 보세요.</p>
+<h2>핵심 칸: 킹이 여기 서면 폰이 승급해요</h2>
+<p>킹이 폰을 도울 수 있는 거리라면, 다음으로 볼 것은 <strong>핵심 칸</strong>이에요. 공격하는 킹이 핵심 칸에 서면, 폰이 잡히지 않는 한 누구 차례든 승급시킬 수 있어요.</p>
+<p>a·h줄이 아닌 폰이 4번째 줄 이하(흑은 5번째 줄 이상)에 있을 때, 핵심 칸은 <strong>폰보다 두 줄 앞에 있는 세 칸</strong>이에요.</p>
+<table>
+<thead>
+<tr>
+<th>백 폰 위치</th>
+<th>핵심 칸</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>e2, e3, e4</td>
+<td>e2는 d4·e4·f4, e3는 d5·e5·f5, e4는 d6·e6·f6</td>
+</tr>
+<tr>
+<td>c4</td>
+<td>b6, c6, d6</td>
+</tr>
+</tbody></table>
+<p>그래서 이기려는 쪽의 목표는 &quot;폰을 미는 것&quot;이 아니라 **&quot;내 킹을 핵심 칸에 올리는 것&quot;**이고, 막는 쪽의 목표는 &quot;상대 킹이 핵심 칸에 들어오지 못하게 하는 것&quot;이에요.</p>
+<h2>오포지션: 킹끼리 마주 서기</h2>
+<p>두 킹이 같은 세로줄(또는 가로줄)에서 <strong>한 칸을 사이에 두고</strong> 마주 보는 상태를 오포지션이라고 해요. 킹은 서로 붙을 수 없으니, 이때 <strong>둘 차례인 쪽이 물러서거나 옆으로 비켜야</strong> 해요. 그래서 상대가 둘 차례인 쪽을 &quot;오포지션을 가졌다&quot;고 말해요.</p>
+<h3>예시</h3>
+<ul>
+<li>백: 킹 e5, 폰 e4</li>
+<li>흑: 킹 e7</li>
+</ul>
+<p>폰 e4의 핵심 칸은 d6, e6, f6인데, 셋 다 흑 킹 e7 바로 옆이라 지금은 백 킹이 들어갈 수 없어요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%ED%82%B9-%ED%8F%B0-%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/opposition.svg" alt="오포지션 예시, 백 킹 e5·폰 e4와 흑 킹 e7이 한 칸을 사이에 두고 마주 선 모습, 핵심 칸 d6·e6·f6 표시" width="400" height="400" loading="lazy" decoding="async"><figcaption>두 킹이 e6을 사이에 두고 마주 섰어요. 옅은 초록 칸이 e4 폰의 핵심 칸이에요. 흑 차례라면 흑이 비켜야 해서 백 킹이 핵심 칸에 들어가요.</figcaption></figure>
+<p><strong>흑 차례라면</strong> 백이 이겨요. 흑 킹이 어느 쪽으로 움직이든 핵심 칸 하나가 비기 때문이에요. 예를 들어 1...Kd7이면 2.Kf6으로 반대쪽 핵심 칸에 들어가요. 이어서 2...Kd6 3.e5+ Kd7 4.Kf7으로 e8 칸까지 지키고, 5.e6, 6.e7, 7.e8=Q로 승급해요.</p>
+<p><strong>백 차례라면</strong> 비겨요. 1.Kd5에는 1...Kd7, 1.Kf5에는 1...Kf7처럼 흑이 계속 같은 줄에서 마주 서면 백 킹이 핵심 칸에 들어가지 못해요. 백이 폰을 밀어도 마지막에는 아래의 스테일메이트 모양이 되거나 폰을 잃게 돼요.</p>
+<p>같은 배치에서 <strong>누구 차례냐만 바뀌어도 결과가 달라진다</strong>는 점이 킹과 폰 끝판의 핵심이에요.</p>
+<h2>막는 쪽의 요령</h2>
+<ol>
+<li><strong>폰 앞을 막아요.</strong> 수비 킹은 폰이 지나갈 세로줄 앞에 서는 것이 기본이에요.</li>
+<li><strong>물러설 때는 똑바로 뒤로 물러서요.</strong> 옆으로 비키면 상대 킹이 앞으로 들어오기 쉬워요. 똑바로 물러서야 다음 수에 다시 마주 설 수 있어요.</li>
+<li><strong>마지막 줄에서는 스테일메이트를 노려요.</strong> 아래 모양을 알아 두면 지는 줄 알았던 판을 비길 수 있어요.</li>
+</ol>
+<h3>스테일메이트로 비기는 모양</h3>
+<ul>
+<li>백: 킹 e6, 폰 e7</li>
+<li>흑: 킹 e8, 흑 차례</li>
+</ul>
+<p>흑 킹이 갈 수 있는 칸을 하나씩 보면, d8과 f8은 e7 폰이 공격하고, d7과 f7은 백 킹이 공격하고, e7의 폰은 백 킹이 지키고 있어요. 흑 킹은 체크를 받고 있지 않은데 둘 수 있는 수가 없으니 <strong>스테일메이트로 무승부</strong>예요. 무승부가 되는 여러 경우는 <a href="https://wowpia.kr/blog/체스-무승부-규칙/">체스 무승부 규칙</a>에 따로 정리해 두었어요.</p>
+<figure class="diagram"><img src="/images/blog/%EC%B2%B4%EC%8A%A4-%ED%82%B9-%ED%8F%B0-%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84/stalemate-defense.svg" alt="막는 쪽이 비기는 모양, 백 킹 e6·폰 e7과 흑 킹 e8에서 흑 차례인 스테일메이트" width="400" height="400" loading="lazy" decoding="async"><figcaption>흑 차례인데 체크는 아니고, d8·f8은 폰이, d7·f7은 백 킹이 막고, e7 폰은 백 킹이 지켜요. 스테일메이트로 비겨요.</figcaption></figure>
+<h2>루크 폰은 특히 비기기 쉬워요</h2>
+<p>a줄이나 h줄 폰(루크 폰)은 판 가장자리에 있어서 공격하는 킹이 옆으로 돌아 들어갈 공간이 한쪽뿐이에요. 그래서 수비 킹이 <strong>승급 칸 구석</strong>(예: 백 h폰이면 h8)에 들어가 버리면, 백 킹과 폰만으로는 흑 킹을 내보낼 수 없어서 대개 비기게 돼요.</p>
+<p>예를 들어 백 킹 g6, 폰 h7, 흑 킹 h8에서 흑 차례라면, g8은 폰이 공격하고 g7은 백 킹이 공격하며 h7 폰은 백 킹이 지키고 있어서 흑은 둘 수가 없어요. 이것도 스테일메이트예요. 위의 핵심 칸 표가 a·h줄 폰에는 그대로 맞지 않는 이유이기도 해요.</p>
+<h2>자주 하는 실수</h2>
+<ul>
+<li><strong>킹보다 폰을 먼저 밀기</strong>: 폰이 앞서 나가면 킹이 핵심 칸에 들어갈 길이 오히려 좁아져요.</li>
+<li><strong>오포지션을 그냥 내주기</strong>: 마주 선 상태에서 생각 없이 킹을 움직이면 상대에게 핵심 칸을 열어 줘요.</li>
+<li><strong>스테일메이트를 만들기</strong>: 이기는 쪽이 마지막 줄에서 상대 킹의 수를 모두 빼앗는 경우가 많아요. 폰을 밀기 전에 상대 킹이 움직일 칸이 남는지 확인하세요.</li>
+<li><strong>사각형을 셀 때 두 칸 전진을 잊기</strong>: 처음 자리의 폰은 한 칸 앞에서 세야 해요.</li>
+<li><strong>루크 폰도 똑같이 이길 거라고 생각하기</strong>: 수비 킹이 구석에 들어가면 대개 비겨요.</li>
+</ul>
+<h2>연습 방법</h2>
+<ol>
+<li><strong>차례 바꿔 두기</strong>: 위의 백 킹 e5·폰 e4, 흑 킹 e7 배치를 판에 놓고 한 번은 흑 차례, 한 번은 백 차례로 끝까지 두어 보세요. 결과가 왜 달라지는지 손으로 익히는 것이 중요해요.</li>
+<li><strong>사각형 눈대중</strong>: 폰과 상대 킹만 아무 곳에 놓고, 수를 두기 전에 &quot;따라잡는다/못 잡는다&quot;를 먼저 말한 뒤 실제로 두어 확인해 보세요.</li>
+<li><strong>수비 쪽 연습</strong>: 이기는 쪽보다 막는 쪽을 맡아 비기는 연습을 하면 오포지션 감각이 빨리 늘어요.</li>
+</ol>
+<h2>자주 묻는 질문</h2>
+<h3>오포지션은 세로줄에서만 생기나요?</h3>
+<p>가로줄이나 대각선에서도 생기고, 세 칸이나 다섯 칸을 사이에 둔 먼 오포지션도 있어요. 처음에는 세로줄에서 한 칸을 사이에 둔 모양부터 익히고, 익숙해지면 다른 모양으로 넓혀 가면 돼요.</p>
+<h3>킹과 폰 하나 대 킹이면 항상 이기나요?</h3>
+<p>아니에요. 위 예시처럼 누구 차례인지, 킹이 핵심 칸에 들어갈 수 있는지에 따라 비기는 경우가 많아요. 루크 폰이라면 비길 가능성이 더 커요.</p>
+<h3>폰은 꼭 퀸으로 승급해야 하나요?</h3>
+<p>FIDE 규칙에서는 같은 색의 퀸, 룩, 비숍, 나이트 중 하나를 고를 수 있어요. 대부분 퀸을 고르지만, 퀸으로 바꾸면 스테일메이트가 되는 드문 경우에는 다른 기물을 고르기도 해요.</p>
+<p>AI와 체스를 두며 연습하고 싶다면 <a href="https://omoki.wowpia.kr/" target="_blank" rel="noopener noreferrer">한수의 달인</a>에서 해 볼 수 있어요.</p>
+
+      <aside class="learn-box">
+        <p class="learn-title">체스, 그림과 연습 문제로 차근차근</p>
+        <p class="learn-desc">한수의 달인 '배우기'에서 입문부터 고급까지 32강을 무료로 볼 수 있어요. 한 강은 3~5분이면 끝나요.</p>
+        <a class="learn-link" href="https://omoki.wowpia.kr/learn/chess" target="_blank" rel="noopener">강의 보러 가기 →</a>
+      </aside>
+    </article>
+  </main>
+  <footer class="footer">
+    <div>© 2026 Info-Gate Inc. — wowpia</div>
+    <div><a href="/infogate/">회사 소개</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/terms/">이용약관</a> · <a href="/inquiry/">문의</a> · <a href="https://wowpia.kr">wowpia.kr</a></div>
+  </footer>
+  <style>
+    .byline { font-size: 13px; color: var(--ink-mute); }
+    .byline a { color: inherit; }
+    .learn-box { margin: 40px 0 8px; padding: 20px 22px; border: 1px solid var(--rule); border-radius: 12px; background: #fff; }
+    .learn-box .learn-title { margin: 0; font-weight: 700; font-size: 17px; color: var(--ink); }
+    .learn-box .learn-desc { margin: 6px 0 12px; font-size: 15px; color: var(--ink-soft); line-height: 1.6; }
+    .learn-box .learn-link { font-weight: 600; }
+    .pron-word { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; background: #e0f2fe; color: #0369a1; border-radius: 4px; cursor: pointer; font-weight: 600; transition: background 0.15s, transform 0.1s; user-select: none; }
+    .pron-word:hover { background: #bae6fd; }
+    .pron-word:active { transform: scale(0.98); }
+    .pron-word.playing { background: #1d9e75; color: #fff; }
+    .pron-icon { font-size: 0.85em; opacity: 0.7; }
+  </style>
+  <script>
+    (function() {
+      if (!('speechSynthesis' in window)) return;
+      document.querySelectorAll('.pron-word').forEach(el => {
+        const speak = () => {
+          const word = el.dataset.word;
+          if (!word) return;
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(word);
+          u.lang = 'en-US';
+          u.rate = 0.9;
+          el.classList.add('playing');
+          u.onend = () => el.classList.remove('playing');
+          u.onerror = () => el.classList.remove('playing');
+          window.speechSynthesis.speak(u);
+        };
+        el.addEventListener('click', speak);
+        el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); speak(); } });
+      });
+    })();
+  </script>
+</body>
+</html>
