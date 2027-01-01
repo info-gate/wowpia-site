@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9줄 바둑으로 시작하기 — 작은 판에서 배우는 순서 — wowpia</title>
+  <meta name="description" content="바둑을 처음 배울 때 9줄 판이 왜 편한지, 첫 수는 어디에 두면 되는지, 한 판의 흐름과 끝난 판을 알아보는 법, 13줄로 넘어갈 시점까지 단계별로 정리했어요.">
+  <link rel="canonical" href="https://wowpia.kr/blog/9줄-바둑-시작/">
+  <link rel="alternate" hreflang="ko" href="https://wowpia.kr/blog/9줄-바둑-시작/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="9줄 바둑으로 시작하기 — 작은 판에서 배우는 순서">
+  <meta property="og:description" content="바둑을 처음 배울 때 9줄 판이 왜 편한지, 첫 수는 어디에 두면 되는지, 한 판의 흐름과 끝난 판을 알아보는 법, 13줄로 넘어갈 시점까지 단계별로 정리했어요.">
+  <meta property="og:url" content="https://wowpia.kr/blog/9줄-바둑-시작/">
+  <meta property="og:image" content="https://wowpia.kr/og-image.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2027-01-01T00:00:00.000Z">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "9줄 바둑으로 시작하기 — 작은 판에서 배우는 순서",
+  "description": "바둑을 처음 배울 때 9줄 판이 왜 편한지, 첫 수는 어디에 두면 되는지, 한 판의 흐름과 끝난 판을 알아보는 법, 13줄로 넘어갈 시점까지 단계별로 정리했어요.",
+  "image": "https://wowpia.kr/og-image.png",
+  "datePublished": "2027-01-01T00:00:00.000Z",
+  "dateModified": "2027-01-01T00:00:00.000Z",
+  "inLanguage": "ko",
+  "url": "https://wowpia.kr/blog/9줄-바둑-시작/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "wowpia",
+    "url": "https://wowpia.kr"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "wowpia 편집팀 · Info-Gate Inc.",
+    "url": "https://wowpia.kr/infogate/"
+  }
+}
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#1D9E75">
+  <style>
+    :root {
+      --bg: #FAFAF7; --ink: #0F1419; --ink-soft: #3A3F47; --ink-mute: #7A828C;
+      --rule: #E5E5E0; --accent: #1D9E75; --accent-dark: #157A5A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink);
+      font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+
+    .nav {
+      max-width: 760px; margin: 0 auto; padding: 24px 24px 16px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-brand {
+      font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600;
+      color: var(--ink); text-decoration: none;
+    }
+    .nav-brand em { color: var(--accent); font-style: italic; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 32px 24px 80px; }
+
+    .post-meta {
+      color: var(--ink-mute); font-size: 13px; margin-bottom: 8px;
+      display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    }
+    .post-meta time { font-family: 'JetBrains Mono', monospace; }
+    .post-meta .tag {
+      padding: 2px 8px; background: var(--rule); border-radius: 4px;
+      font-size: 11px; font-weight: 600; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.4px;
+    }
+
+    article h1 {
+      font-family: 'Fraunces', serif; font-size: 38px; line-height: 1.2;
+      margin-bottom: 8px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em;
+    }
+    article .post-desc {
+      font-size: 18px; color: var(--ink-soft); margin: 8px 0 32px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--rule); line-height: 1.5;
+    }
+    article h2 {
+      font-family: 'Fraunces', serif; font-size: 26px; margin: 36px 0 12px;
+      font-weight: 600; color: var(--ink);
+    }
+    article h3 { font-size: 20px; margin: 28px 0 10px; font-weight: 600; }
+    article p { margin-bottom: 18px; color: var(--ink); }
+    article ul, article ol { margin-bottom: 18px; padding-left: 24px; }
+    article li { margin-bottom: 6px; }
+    article code {
+      background: #F1F0EA; padding: 2px 6px; border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent-dark);
+    }
+    article pre {
+      /* 밝은 배경: 바둑·오목 그림에서 ● 흑 / ○ 백 이 제 색으로 보이게 */
+      background: #F6F4EC; color: #1A1D22; border: 1px solid var(--rule); padding: 18px; border-radius: 8px;
+      margin: 18px 0; overflow-x: auto;
+    }
+    article pre code { background: transparent; color: inherit; padding: 0; font-size: 16px; line-height: 1.5; }
+    article table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 15px; display: block; overflow-x: auto; }
+    article th, article td { border: 1px solid var(--rule); padding: 8px 12px; text-align: left; vertical-align: top; }
+    article th { background: #F1F0EA; font-weight: 600; }
+    article blockquote {
+      border-left: 3px solid var(--accent); padding-left: 18px;
+      color: var(--ink-soft); font-style: italic; margin: 18px 0;
+    }
+    article img { max-width: 100%; height: auto; border-radius: 8px; margin: 18px 0; }
+    article figure.diagram { margin: 26px 0; }
+    article figure.diagram img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid var(--rule); }
+    article figcaption { margin: 10px auto 0; max-width: 560px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); text-align: center; }
+
+    .post-list { list-style: none; padding: 0; }
+    .post-list li {
+      padding: 24px 0; border-bottom: 1px solid var(--rule);
+    }
+    .post-list li:last-child { border-bottom: none; }
+    .post-list a {
+      text-decoration: none; color: inherit; display: block;
+    }
+    .post-list a:hover .post-title { color: var(--accent); }
+    .post-title {
+      font-family: 'Fraunces', serif; font-size: 22px; line-height: 1.3;
+      margin: 6px 0; color: var(--ink); transition: color 0.15s;
+    }
+    .post-card-desc { color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
+
+    .footer {
+      max-width: 760px; margin: 0 auto; padding: 32px 24px;
+      border-top: 1px solid var(--rule); color: var(--ink-mute); font-size: 13px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }</style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="/">wow<em>pia</em></a>
+    <div class="nav-links">
+      <a href="/" >Home</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      
+    </div>
+  </nav>
+  <main class="container">
+    <article>
+      <div class="post-meta">
+        <time datetime="2027-01-01">2027-01-01</time>
+        <span class="byline">글 · <a href="/infogate/">wowpia 편집팀 ((주)인포게이트)</a></span>
+        <span class="tag">바둑</span><span class="tag">9줄 바둑</span><span class="tag">바둑 입문</span><span class="tag">바둑 공부</span><span class="tag">소형 바둑판</span>
+        
+      </div>
+      <h1>9줄 바둑으로 시작하기 — 작은 판에서 배우는 순서</h1>
+      <p class="post-desc">바둑을 처음 배울 때 9줄 판이 왜 편한지, 첫 수는 어디에 두면 되는지, 한 판의 흐름과 끝난 판을 알아보는 법, 13줄로 넘어갈 시점까지 단계별로 정리했어요.</p>
+      <p><strong>핵심 요약</strong> 9줄 바둑은 19줄 바둑을 작게 줄인 연습용 판이 아니라, 규칙이 똑같은 진짜 바둑이에요. 점이 81개뿐이라 한 판이 짧고, 두는 수마다 결과가 금방 드러나서 무엇을 잘못했는지 알아보기 쉬워요. 이 글은 9줄 판의 생김새, 첫 수 둘 곳, 한 판이 흘러가는 순서, 끝난 판을 알아보는 법, 다음 단계로 넘어갈 때까지를 차례로 안내해요.</p>
+<h2>왜 9줄 판으로 시작할까요</h2>
+<p>19줄 판에는 점이 361개 있어요. 처음 배우는 사람에게는 어디에 두어야 할지 막막할 만큼 넓은 공간이에요. 한 판을 끝까지 두는 데 시간도 오래 걸려서, 규칙을 익히기도 전에 지치기 쉬워요.</p>
+<p>9줄 판은 점이 81개라 판 전체가 한눈에 들어와요. 장점을 정리하면 이래요.</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>9줄 판</th>
+<th>19줄 판</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>점의 수</td>
+<td>81개</td>
+<td>361개</td>
+</tr>
+<tr>
+<td>한 판 길이</td>
+<td>짧은 편</td>
+<td>긴 편</td>
+</tr>
+<tr>
+<td>싸움이 시작되는 시점</td>
+<td>몇 수 만에 바로</td>
+<td>포석 뒤에 천천히</td>
+</tr>
+<tr>
+<td>실수의 결과</td>
+<td>바로 드러남</td>
+<td>한참 뒤에 드러나기도 함</td>
+</tr>
+</tbody></table>
+<p>특히 마지막 줄이 중요해요. 큰 판에서는 초반 실수가 수십 수 뒤에야 결과로 나타나서 원인을 찾기 어려운데, 9줄에서는 몇 수 안에 돌이 잡히거나 집이 줄어드는 것이 보여요. 원인과 결과가 가까이 붙어 있으니 배우는 속도가 빨라요.</p>
+<h2>9줄 판의 생김새</h2>
+<p>9줄 판에는 보통 점 다섯 개가 굵게 찍혀 있어요. 한가운데 점을 <strong>천원</strong>이라 부르고, 네 귀에서 각각 가로세로 세 번째 줄이 만나는 점을 <strong>화점</strong>이라고 불러요. 화점은 돌을 놓는 위치를 쉽게 찾도록 돕는 표시일 뿐, 특별한 규칙이 있는 자리는 아니에요.</p>
+<figure class="diagram"><img src="/images/blog/9%EC%A4%84-%EB%B0%94%EB%91%91-%EC%8B%9C%EC%9E%91/star-points.svg" alt="9줄 바둑판의 천원과 네 화점, 흑이 천원에 백이 오른쪽 위 화점에 둔 모습" width="336" height="336" loading="lazy" decoding="async"><figcaption>굵은 점 다섯 개가 천원(가운데)과 화점(네 귀)이에요. 흑은 천원, 백은 오른쪽 위 화점에 두었어요.</figcaption></figure>
+<p>위 그림은 흑이 천원에 두고, 백이 오른쪽 위 화점에 둔 모습이에요. 나머지 화점 세 곳은 왼쪽 위, 왼쪽 아래, 오른쪽 아래에서 같은 방식으로 찾으면 돼요.</p>
+<h3>9줄에서 줄의 의미</h3>
+<p>19줄에서는 3선과 4선을 많이 쓰지만, 9줄에서는 사정이 조금 달라요. 3선에 둔 돌은 이미 판의 가장자리에서 중앙 근처까지 닿고, 천원도 네 귀와 가까워요. 그래서 9줄에서는 귀·변·중앙의 구분이 흐려지고, <strong>한 수가 판 전체에 영향을 주는 느낌</strong>이 강해요.</p>
+<p>반대로 1선과 2선은 9줄에서도 초반에 두기엔 너무 낮아요. &quot;판이 작으니 구석부터 지키자&quot;는 생각으로 2선에 두면 집이 거의 생기지 않아요.</p>
+<h2>첫 수는 어디에 둘까요</h2>
+<p>처음에는 두 곳만 기억하면 충분해요.</p>
+<ul>
+<li><strong>천원</strong>: 판 한가운데라 네 방향 어디로든 손을 뻗을 수 있어요. 9줄에서는 천원이 귀와 가까워서 중앙에 두는 것이 큰 판보다 덜 손해예요.</li>
+<li><strong>화점(귀의 3·3 자리)</strong>: 귀를 차지하면서 양쪽 변으로 넓혀 가기 쉬운 자리예요.</li>
+</ul>
+<p>어느 쪽이 정답이라고 정할 필요는 없어요. 몇 판은 천원으로, 몇 판은 화점으로 시작해 보면서 판이 어떻게 달라지는지 비교해 보는 것이 공부가 돼요.</p>
+<h2>한 판은 이렇게 흘러가요</h2>
+<p>9줄 한 판은 대략 세 단계로 나눌 수 있어요.</p>
+<h3>1단계: 자리 잡기</h3>
+<p>처음 몇 수 동안은 서로 넓은 곳을 차지해요. 9줄에서는 이 단계가 아주 짧아서, 네 수에서 여섯 수 정도 지나면 돌끼리 맞닿기 시작해요.</p>
+<h3>2단계: 끊고 잇는 싸움</h3>
+<p>돌이 맞닿으면 상대 돌을 끊어 약하게 만들거나, 내 돌을 이어 튼튼하게 만드는 싸움이 벌어져요. 9줄에서 승부가 주로 갈리는 곳이 여기예요. 매 수마다 &quot;단수에 걸린 돌이 있나&quot;, &quot;끊길 자리가 있나&quot;를 확인하는 습관이 이 단계에서 길러져요.</p>
+<h3>3단계: 경계선 마무리</h3>
+<p>싸움이 정리되면 내 집과 상대 집 사이의 경계를 1선, 2선까지 마무리해요. 이 단계를 끝내기라고 불러요. 작은 판에서는 한두 집 차이로 승부가 갈리는 일이 많아서, 경계선을 끝까지 꼼꼼히 막는 연습이 큰 도움이 돼요.</p>
+<h2>끝난 판은 어떻게 알아볼까요</h2>
+<p>초보 때 자주 헷갈리는 것이 &quot;이 판이 끝난 건가&quot;예요. 아래는 끝난 9줄 판의 한 예예요.</p>
+<figure class="diagram"><img src="/images/blog/9%EC%A4%84-%EB%B0%94%EB%91%91-%EC%8B%9C%EC%9E%91/finished.svg" alt="경계선이 위에서 아래까지 맞붙어 끝난 9줄 바둑판, 흑 집과 백 집을 작은 네모로 표시" width="336" height="336" loading="lazy" decoding="async"><figcaption>흑과 백의 경계선이 빈틈없이 맞붙어 끝난 판이에요. 검은 네모가 흑 집 25, 흰 네모가 백 집 34예요.</figcaption></figure>
+<p>흑 돌은 맨 위에서 맨 아래까지 끊김 없이 이어져 왼쪽을 감싸고, 백 돌도 똑같이 이어져 오른쪽을 감싸고 있어요. 두 경계선이 빈틈 없이 맞붙어 있어서 어느 쪽도 더 이상 집을 늘리거나 줄일 곳이 없어요. 이런 상태가 되면 서로 차례를 넘기고 집을 세요.</p>
+<p>빈 점을 세어 보면 흑 쪽이 25개, 백 쪽이 34개예요. 실제 승패는 따낸 돌과 덤까지 넣어 계산하는데, 그 순서는 <a href="https://wowpia.kr/blog/바둑-집-계산/">바둑 집 계산하는 법</a>에서 따로 정리해 두었어요.</p>
+<p>반대로 두 경계선 사이에 아직 빈 점이 남아 있거나, 한쪽 돌이 끊길 수 있는 틈이 있다면 판은 아직 끝나지 않은 거예요.</p>
+<p><strong>직접 해 보기</strong> 위 그림을 9줄 판에 그대로 놓고 흑 쪽 빈 점과 백 쪽 빈 점을 줄마다 세어 보세요. 흑 25, 백 34가 나오면 맞게 센 거예요. 경계선 돌 하나를 빼 보고 어느 쪽 집이 열리는지 살펴보는 것도 좋은 연습이에요.</p>
+<h2>배우는 순서 다섯 단계</h2>
+<ol>
+<li><strong>따내기 놀이</strong>: 9줄 판에서 돌을 먼저 몇 개 따내는 쪽이 이기는 방식으로 활로와 단수를 익혀요.</li>
+<li><strong>9줄 정식 대국</strong>: 집을 세는 진짜 바둑을 두어요. 처음에는 끝까지 두고 직접 세어 보는 것이 중요해요.</li>
+<li><strong>같은 상대와 여러 판</strong>: 같은 상대와 연달아 두면 내가 어떤 장면에서 자주 지는지 보여요.</li>
+<li><strong>접바둑으로 균형 맞추기</strong>: 실력 차이가 크면 약한 쪽이 돌을 몇 개 먼저 놓고 시작해요. 몇 개를 놓을지는 서로 정하면 돼요.</li>
+<li><strong>13줄로 넘어가기</strong>: 9줄에서 판이 끝나는 시점을 스스로 알 수 있고, 계가도 혼자 해낼 수 있다면 13줄로 넓혀 볼 때예요.</li>
+</ol>
+<h2>자주 하는 실수</h2>
+<ul>
+<li><strong>판이 작다고 2선부터 두기</strong>: 집이 생기지 않는 자리예요. 초반에는 3선과 천원 근처를 먼저 생각하세요.</li>
+<li><strong>상대 진영에 너무 일찍 들어가기</strong>: 9줄에서는 들어간 돌이 살 공간이 좁아요. 내 돌이 튼튼한지 먼저 확인하세요.</li>
+<li><strong>경계선이 덜 막혔는데 차례 넘기기</strong>: 빈 점이 남았는지, 끊길 틈이 있는지 확인한 뒤 끝내세요.</li>
+<li><strong>이긴 판만 기억하기</strong>: 진 판에서 돌이 처음 잡힌 장면을 다시 놓아 보면 배울 것이 더 많아요.</li>
+</ul>
+<h2>연습 방법</h2>
+<p>하루에 9줄 세 판을 목표로 해 보세요. 한 판이 끝날 때마다 &quot;어느 수에서 형세가 기울었나&quot;를 한 곳만 찾아보는 거예요. 길게 복기할 필요는 없어요. 한 곳만 찾아도 다음 판에서 같은 실수를 덜 하게 돼요. 익숙해지면 천원 시작과 화점 시작을 번갈아 두며 차이를 느껴 보세요.</p>
+<h2>자주 묻는 질문</h2>
+<h3>9줄 바둑만 계속 두어도 실력이 늘까요?</h3>
+<p>단수, 끊고 잇기, 사활처럼 바둑의 기본 싸움은 9줄에서 충분히 익힐 수 있어요. 다만 넓은 판을 나누는 감각은 13줄과 19줄에서 더 잘 길러지니, 어느 정도 익숙해지면 판을 넓혀 보세요.</p>
+<h3>9줄에서도 덤이 있나요?</h3>
+<p>네, 9줄에서도 먼저 두는 흑이 유리하기 때문에 백에게 덤을 줘요. 몇 집을 주는지는 대회나 서비스마다 다르게 정하기도 하니, 두는 곳의 규칙을 확인하세요.</p>
+<h3>9줄 판이 없으면 어떻게 하나요?</h3>
+<p>19줄 판에 가로세로 9줄만 쓰기로 정하고 두어도 돼요. 경계가 헷갈리면 바깥쪽 줄에 종이테이프를 붙여 표시하면 편해요.</p>
+<p>AI와 바둑을 두며 연습하고 싶다면 <a href="https://omoki.wowpia.kr/" target="_blank" rel="noopener noreferrer">한수의 달인</a>에서 해 볼 수 있어요.</p>
+
+      <aside class="learn-box">
+        <p class="learn-title">바둑, 그림과 연습 문제로 차근차근</p>
+        <p class="learn-desc">한수의 달인 '배우기'에서 입문부터 고급까지 32강을 무료로 볼 수 있어요. 한 강은 3~5분이면 끝나요.</p>
+        <a class="learn-link" href="https://omoki.wowpia.kr/learn/baduk" target="_blank" rel="noopener">강의 보러 가기 →</a>
+      </aside>
+    </article>
+  </main>
+  <footer class="footer">
+    <div>© 2027 Info-Gate Inc. — wowpia</div>
+    <div><a href="/infogate/">회사 소개</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/terms/">이용약관</a> · <a href="/inquiry/">문의</a> · <a href="https://wowpia.kr">wowpia.kr</a></div>
+  </footer>
+  <style>
+    .byline { font-size: 13px; color: var(--ink-mute); }
+    .byline a { color: inherit; }
+    .learn-box { margin: 40px 0 8px; padding: 20px 22px; border: 1px solid var(--rule); border-radius: 12px; background: #fff; }
+    .learn-box .learn-title { margin: 0; font-weight: 700; font-size: 17px; color: var(--ink); }
+    .learn-box .learn-desc { margin: 6px 0 12px; font-size: 15px; color: var(--ink-soft); line-height: 1.6; }
+    .learn-box .learn-link { font-weight: 600; }
+    .pron-word { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; background: #e0f2fe; color: #0369a1; border-radius: 4px; cursor: pointer; font-weight: 600; transition: background 0.15s, transform 0.1s; user-select: none; }
+    .pron-word:hover { background: #bae6fd; }
+    .pron-word:active { transform: scale(0.98); }
+    .pron-word.playing { background: #1d9e75; color: #fff; }
+    .pron-icon { font-size: 0.85em; opacity: 0.7; }
+  </style>
+  <script>
+    (function() {
+      if (!('speechSynthesis' in window)) return;
+      document.querySelectorAll('.pron-word').forEach(el => {
+        const speak = () => {
+          const word = el.dataset.word;
+          if (!word) return;
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(word);
+          u.lang = 'en-US';
+          u.rate = 0.9;
+          el.classList.add('playing');
+          u.onend = () => el.classList.remove('playing');
+          u.onerror = () => el.classList.remove('playing');
+          window.speechSynthesis.speak(u);
+        };
+        el.addEventListener('click', speak);
+        el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); speak(); } });
+      });
+    })();
+  </script>
+</body>
+</html>
